@@ -1,19 +1,23 @@
 # GTA V Tips and Tricks
 
-- The GTA V game port is `6672`; unfortunately, I don't have any clue what the other ports mean.
-- Most of the time, when joining a new session, the host is typically the player whose "First Seen" field in the connected players output shows the oldest date and time.
+- In GTA V on PC, when you join a session, the host is typically the player with the oldest date and time in the **"Last Rejoin"** field of the **connected players list**. However, this becomes inaccurate if the host disconnects.
+- In GTA V default game port is 6672. Unfortunately, the purpose of the other ports remains unclear.
 
-# Obtaining / Resolving someones IP address
+# Obtaining / Resolving Someone's IP Address
 
-- If somebody joins the session, you can obtain their IP address from the most recent entry in "connected players" list.
-- If somebody leaves the session, you can obtain their IP address from the most recent entry in "disconnected players" list.
-- One way to obtain someone's IP address is by saving all entries from the "connected players" list during the current session.  
-  Save each IPs under the in-game username(s) you are tracking in the `UserIP Databases\Searchlist.ini` file.  
-  In a future session, if you receive a notification from the searchlist database and the person you're searching for is in your session, it confirms that you have successfully obtained their IP address.
-- A similar method to the above one is that you can notice when someone has been flagged as disconnected and reconnected to your session by monitoring the "Rejoins" field.  
-  This can help you track a player who has been seen in another session, or joined your session again.
-- You can invite them to your private lobby; in this case, the only IP address displayed will be that of your victim.
-- Analyzing country information can pinpoint the victim if only one person matches their country.  
-  You can view someone's country if they have publicly provided it on their Rockstar Games Social Club profile.  
-  To do so, visit this address: https://socialclub.rockstargames.com/member/Player_Username/ and replace 'Player_Username' with their actual username.
-- If you're playing on PC and want to obtain someone's IP address, if they are indexed on this website, you can try using [gtaresolver.com](https://gtaresolver.com/) website to resolve someone's IP address from their in-game username.
+- When a player joins your session, their IP address can be obtained from the most recent entry in the **connected players list**, based on their **"Last Rejoin"** field.
+- When a player leaves your session, their IP address can be obtained from the most recent entry in the **disconnected players list**, based on their **"Last Seen"** field.
+- You can track a player by saving all IP addresses from the **connected players list** during your current session.
+  - Add each IP address alongside the corresponding in-game username to the `UserIP Databases\Searchlist.ini` file.
+  - In future sessions, if the **Searchlist database** notifies you that this tracked player is in your session, and you see the targeted in-game username, it confirms that the IP address has been successfully recorded.
+  - You can then update the `UserIP Databases\Searchlist.ini` file to remove any other IP addresses associated with the targeted in-game username.
+- A similar method to the above one is to monitor the **"Rejoins"** field to detect when a player has disconnected and rejoined your session.
+  This can help you track a player who was previously seen in another session or has returned to yours.
+- You can invite them to your private sesion; in this case, the only IP address from the **connected players list** displayed will be that of your victim.
+- Analyzing country information can help identify a player if only one person in the session matches that country in the sniffer.
+  - You can check a player's country if they have publicly shared it on their Rockstar Games Social Club profile.
+  To do so, visit: [https://socialclub.rockstargames.com/member/Player_Username/](https://socialclub.rockstargames.com/member/Player_Username/) and replace `Player_Username` with their actual username.
+  - Another method is to subtly ask the player about their country.  
+  For example: *"This community is so diverse! Where are you from?"*  
+  This makes the question feel casual and natural, encouraging them to share.  
+- If you're playing GTA V on PC, you can try using the [gtaresolver.com](https://gtaresolver.com/) website to resolve their IP address from their in-game username, provided their username is indexed on the site.
