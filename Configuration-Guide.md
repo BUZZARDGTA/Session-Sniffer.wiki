@@ -141,7 +141,7 @@ Valid values include any number greater than or equal to 3.
 * `<DISCORD_PRESENCE>`  
 Determine if you want or not to enable Discord presence.
 
-* UPDATER_CHANNEL=Stable
+* `<UPDATER_CHANNEL>`
 Choose whether you want early access to new features.
 Setting it to Alpha allows you to receive updates before others but may introduce minor bugs.
 The default is Stable.
