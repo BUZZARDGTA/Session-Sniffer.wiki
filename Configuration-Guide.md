@@ -36,6 +36,7 @@ GUI_FIELD_DISCONNECTED_PLAYERS_SORTED_BY=Last Seen
 GUI_DISCONNECTED_PLAYERS_TIMER=10.0
 GUI_DISCONNECTED_PLAYERS_COUNTER=6
 DISCORD_PRESENCE=True
+UPDATER_CHANNEL=Stable
 ```
 
 To edit the script settings, open the `Settings.ini` file.  
@@ -139,6 +140,11 @@ Valid values include any number greater than or equal to 3.
 
 * `<DISCORD_PRESENCE>`  
 Determine if you want or not to enable Discord presence.
+
+* UPDATER_CHANNEL=Stable
+Choose whether you want early access to new features.
+Setting it to Alpha allows you to receive updates before others but may introduce minor bugs.
+The default is Stable.
 
 </details>
 
