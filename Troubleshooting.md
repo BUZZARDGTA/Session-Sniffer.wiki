@@ -6,12 +6,12 @@ When the scanner is stuck (no IPs detected), it typically indicates one of the f
 - The configuration for the script may not be set up correctly.  
   Please refer to [Script Settings Configuration](SCRIPT_CONFIGURATION.md#script-settings-configuration) for detailed instructions.
 - As mentioned just below in [Some players are undetected](#some-players-are-undetected), any of the following may be causing the issue:
-  - **In GTA V**, if you're using a mod menu, you might have the "Force Relay Connection" feature enabled, which is typically found in the "Protections" menu.
+  - **In GTA Online**, if you're using a mod menu, you might have the "Force Relay Connection" feature enabled, which is typically found in the "Protections" menu.
   - P2P traffic might be blocked by your firewall, VPN, or even ISP.
 
 # Some players are undetected
 
-- **In GTA V**, some players may occasionally go undetected, but it's important to note that this issue is not specific to the script as the same players may also be undetected by mod menus username IP resolving.  
+- **In GTA Online**, some players may occasionally go undetected, but it's important to note that this issue is not specific to the script as the same players may also be undetected by mod menus username IP resolving.  
   This happens because players may be connected through the dedicated game servers (details are not fully known), or they might be connected via someone else's connection as a "relay" (specifics remain unclear).  
   Additionally, on PC, some players may use features like "Force Relay Connections", which are only available through mod menus, to mask their presence by forcing their connection through the dedicated game server.
 - Certain firewalls, VPNs, or even some rare Internet Service Providers (ISPs) can also block Peer-To-Peer (P2P) traffic, resulting in very few or no packets being sniffed from these players.
