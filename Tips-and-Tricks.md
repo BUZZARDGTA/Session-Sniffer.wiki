@@ -1,7 +1,7 @@
-# GTA V Tips and Tricks
+# GTA Online Tips and Tricks
 
-- In GTA V on PC, when you join a session, the host is typically the player with the oldest date and time in the **"Last Rejoin"** field of the **connected players list**. However, this becomes inaccurate if the host disconnects.
-- In GTA V default game port is 6672. Unfortunately, the purpose of the other ports remains unclear.
+- In GTA Online on PC, when you join a session, the host is typically the player with the oldest date and time in the **"Last Rejoin"** field of the **connected players list**. However, this becomes inaccurate if the host disconnects.
+- In GTA Online and Red Dead Online, the default game port is 6672. However, the purpose of the other ports remains unclear.
 
 # Obtaining / Resolving Someone's IP Address
 
@@ -20,4 +20,4 @@
   - Another method is to subtly ask the player about their country.  
   For example: *"This community is so diverse! Where are you from?"*  
   This makes the question feel casual and natural, encouraging them to share.  
-- If you're playing GTA V on PC, you can try using the [gtaresolver.com](https://gtaresolver.com/) website to resolve their IP address from their in-game username, provided their username is indexed on the site.
+- If you're playing GTA Online on PC, you can try using the [gtaresolver.com](https://gtaresolver.com/) website to resolve their IP address from their in-game username, provided their username is indexed on the site.
