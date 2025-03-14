@@ -4,8 +4,8 @@ When the scanner is stuck (no IPs detected), it typically indicates one of the f
 
 - You are not currently in an online session with at least one other player.
 - The configuration for the script may not be set up correctly.  
-  Please refer to [Script Settings Configuration](SCRIPT_CONFIGURATION.md#script-settings-configuration) for detailed instructions.
-- As mentioned just below in [Some players are undetected](#some-players-are-undetected), any of the following may be causing the issue:
+  Please refer to [Script Settings Configuration](https://github.com/BUZZARDGTA/Session-Sniffer/wiki/Configuration-Guide#script-settings-configuration) for detailed instructions.
+- As mentioned just below in [Some players are undetected](), any of the following may be causing the issue:
   - **In GTA Online**, if you're using a mod menu, you might have the "Force Relay Connection" feature enabled, which is typically found in the "Protections" menu.
   - P2P traffic might be blocked by your firewall, VPN, or even ISP.
 
@@ -25,8 +25,8 @@ To mitigate this, it is recommended to close all other P2P applications while us
 
 Additionally, you can enhance the filtering process by setting `<CAPTURE_BLOCK_THIRD_PARTY_SERVERS>` to `True` in your `Settings.ini` file.  
 You can also adjust `<CAPTURE_PROGRAM_PRESET>` to correspond to the program you are scanning.  
-These configurations help minimize the display of unrelated IPs.
-Read [📖 Settings Details](SCRIPT_CONFIGURATION.md#editing-settings) for more informations about these settings.
+These configurations help minimize the display of unrelated IPs.  
+Read [📖 Settings Details](https://github.com/BUZZARDGTA/Session-Sniffer/wiki/Configuration-Guide#editing-settings) for more informations about these settings.
 
 Furthermore, if none of these solutions worked, you can manually block IPs by editing the `<CAPTURE_PREPEND_CUSTOM_CAPTURE_FILTER>` or `<CAPTURE_PREPEND_CUSTOM_DISPLAY_FILTER>`.
 For example:
