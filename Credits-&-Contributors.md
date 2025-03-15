@@ -13,4 +13,4 @@
 [@Grub4K](https://github.com/Grub4K) - Helped setting up the GitHub Action build workflow.  
 [@sintrode](https://github.com/sintrode) - Helped fixing a bug from the GitHub Action build workflow, where it incorrectly identified the release as a pre-release even though it wasn't.  
 [@Yeshi](https://github.com/Yeshi0) - Helped improving runner code in the `update-version-info` step from the GitHub Action build workflow.  
-[@2jang](https://github.com/2jang) - Helped fixing ARP parsing issues (https://github.com/BUZZARDGTA/Session-Sniffer/issues/7 and https://github.com/BUZZARDGTA/Session-Sniffer/pull/8)
+[@2jang](https://github.com/2jang) - Helped fixing ARP parsing issues ([cached arp issue #7](https://github.com/BUZZARDGTA/Session-Sniffer/issues/7) and [ Fixing interface_name AttributeError #8 ](https://github.com/BUZZARDGTA/Session-Sniffer/pull/8))
