@@ -5,7 +5,7 @@ When the scanner is stuck (no IPs detected), it typically indicates one of the f
 - You are not currently in an online session with at least one other player.
 - The configuration for the script may not be set up correctly.  
   Please refer to [Script Settings Configuration](https://github.com/BUZZARDGTA/Session-Sniffer/wiki/Configuration-Guide#script-settings-configuration) for detailed instructions.
-- As mentioned just below in [Some players are undetected](), any of the following may be causing the issue:
+- As mentioned just below in [Some players are undetected](#some-players-are-undetected), any of the following may be causing the issue:
   - **In GTA Online**, if you're using a mod menu, you might have the "Force Relay Connection" feature enabled, which is typically found in the "Protections" menu.
   - P2P traffic might be blocked by your firewall, VPN, or even ISP.
 
