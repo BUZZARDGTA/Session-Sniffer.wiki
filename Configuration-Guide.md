@@ -1,11 +1,8 @@
 # Script Settings Configuration
 
-Before proceeding, ensure you are using Windows 10 or above.
+Before proceeding, ensure you are using Windows 10 (x64) or above.
 
-Additionally, make sure you have [Wireshark](https://www.wireshark.org/) (v4.2.10) installed on your system.
-
-Furthermore, for packet sniffing functionality, you'll require either [Npcap](https://nmap.org/npcap/) or [Winpcap](https://www.winpcap.org/).  
-It's worth noting that this step can be omitted as [Npcap](https://nmap.org/npcap/) is already included by default within the [Wireshark](https://www.wireshark.org/) installation.
+Additionally, for packet sniffing functionality, you'll require to install [Npcap](https://nmap.org/npcap/) driver.  
 
 ## Editing Settings
 
@@ -36,6 +33,7 @@ GUI_FIELD_DISCONNECTED_PLAYERS_SORTED_BY=Last Seen
 GUI_DISCONNECTED_PLAYERS_TIMER=10.0
 GUI_DISCONNECTED_PLAYERS_COUNTER=6
 DISCORD_PRESENCE=True
+SHOW_DISCORD_POPUP=False
 UPDATER_CHANNEL=Stable
 ```
 
@@ -140,6 +138,9 @@ Valid values include any number greater than or equal to 3.
 
 * `<DISCORD_PRESENCE>`  
 Determine if you want or not to enable Discord presence.
+
+* `<SHOW_DISCORD_POPUP>`  
+Determine if you want or not to display a popup message about the Discord server.
 
 * `<UPDATER_CHANNEL>`
 Choose whether you want early access to new features.
