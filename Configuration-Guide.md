@@ -144,7 +144,7 @@ Determine if you want or not to display a popup message about the Discord server
 
 * `<UPDATER_CHANNEL>`
 Choose whether you want early access to new features.
-Setting it to Alpha allows you to receive updates before others but may introduce minor bugs.
+Setting it to RC allows you to receive updates before others but may introduce minor bugs.
 The default is Stable.
 
 </details>
