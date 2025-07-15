@@ -2,12 +2,12 @@
 
 - When you join a session, the host is typically the player with the oldest date and time in the **"Last Rejoin"** field of the **connected players list**. However, this becomes inaccurate if the host disconnects.
 - The default game port is 6672. However, the purpose of the other ports remains unclear.
-- To obtain a player's IP address, you can sort the connected player list by **PPS** (Packets Per Second) or **PPM** (Packets Per Minute), then spectate them using **TV** or lock onto them with the **Orbital Cannon's auto-targeting** feature.  
-  If their **PPS** value increases while being spectated or targeted, it confirms which IP belongs to them.  
-  The same principle applies if you're simply near them in-game — their PPS value will spike due to increased data exchange.  
-  **Note:** This method is not foolproof and requires some experience to interpret the data correctly and use it effectively.
+
+---
 
 # Obtaining / Resolving Someone's IP Address
+
+## Applies to Any Game or Service Using P2P
 
 - When a player joins your session, their IP address can be obtained from the most recent entry in the **connected players list**, based on their **"Last Rejoin"** field.
 - When a player leaves your session, their IP address can be obtained from the most recent entry in the **disconnected players list**, based on their **"Last Seen"** field.
@@ -15,12 +15,19 @@
   - Add each IP address alongside the corresponding in-game username to the `UserIP Databases\Searchlist.ini` file.
   - In future sessions, if the **Searchlist database** notifies you that this tracked player is in your session, and you see the targeted in-game username, it confirms that the IP address has been successfully recorded.
   - You can then update the `UserIP Databases\Searchlist.ini` file to remove any other IP addresses associated with the targeted in-game username.
-- A similar method to the above one is to monitor the **"Rejoins"** field to detect when a player has disconnected and rejoined your session.
-  This can help you track a player who was previously seen in another session or has returned to yours.
-- You can invite them to your private sesion; in this case, the only IP address from the **connected players list** displayed will be that of your victim.
-- Analyzing country information can help identify a player if only one person in the session matches that country in the sniffer.
-  - You can check a player's country if they have publicly shared it on their Rockstar Games Social Club profile.
+- A similar method is to monitor the **"Rejoins"** field to detect when a player has disconnected and rejoined your session. This can help you track a player who was previously seen in another session or has returned to yours.
+- You can invite them to your private session; in this case, the only IP address from the **connected players list** displayed will be that of your target.
+- Analyzing country information can help identify a player if only one person in the session matches that country in the sniffer.  
+  If the country isn't obvious, you can try subtly asking them in a casual way — for example: *"This community is so diverse! Where are you from?"*  
+  This approach feels natural and may encourage them to share, helping you confirm which IP belongs to them.
+
+---
+
+## Specific to GTA/RDR Online
+
+- You can check a player's country if they have publicly shared it on their Rockstar Games Social Club profile.
   To do so, visit: [https://socialclub.rockstargames.com/member/Player_Username/](https://socialclub.rockstargames.com/member/Player_Username/) and replace `Player_Username` with their actual username.
-  - Another method is to subtly ask the player about their country.  
-  For example: *"This community is so diverse! Where are you from?"*  
-  This makes the question feel casual and natural, encouraging them to share.  
+- You can sort the connected player list by **PPS** (Packets Per Second) or **PPM** (Packets Per Minute), then spectate them using **TV** or lock onto them with the **Orbital Cannon's auto-targeting** feature.  
+  If their **PPS** value increases while being spectated or targeted, it confirms which IP belongs to them.  
+  The same principle applies if you're simply near them in-game — their PPS value will spike due to increased data exchange.  
+  **Note:** This method is not foolproof and requires some experience to interpret the data correctly and use it effectively.
