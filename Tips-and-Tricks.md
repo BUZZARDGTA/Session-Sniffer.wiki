@@ -1,7 +1,11 @@
-# GTA Online Tips and Tricks
+# GTA/RDR Online Tips and Tricks
 
-- In GTA Online on PC, when you join a session, the host is typically the player with the oldest date and time in the **"Last Rejoin"** field of the **connected players list**. However, this becomes inaccurate if the host disconnects.
-- In GTA Online and Red Dead Online, the default game port is 6672. However, the purpose of the other ports remains unclear.
+- When you join a session, the host is typically the player with the oldest date and time in the **"Last Rejoin"** field of the **connected players list**. However, this becomes inaccurate if the host disconnects.
+- The default game port is 6672. However, the purpose of the other ports remains unclear.
+- To obtain a player's IP address, you can sort the connected player list by **PPS** (Packets Per Second) or **PPM** (Packets Per Minute), then spectate them using **TV** or lock onto them with the **Orbital Cannon's auto-targeting** feature.  
+  If their **PPS** value increases while being spectated or targeted, it confirms which IP belongs to them.  
+  The same principle applies if you're simply near them in-game — their PPS value will spike due to increased data exchange.  
+  **Note:** This method is not foolproof and requires some experience to interpret the data correctly and use it effectively.
 
 # Obtaining / Resolving Someone's IP Address
 
