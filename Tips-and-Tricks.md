@@ -20,4 +20,3 @@
   - Another method is to subtly ask the player about their country.  
   For example: *"This community is so diverse! Where are you from?"*  
   This makes the question feel casual and natural, encouraging them to share.  
-- If you're playing GTA Online on PC, you can try using the [gtaresolver.com](https://gtaresolver.com/) website to resolve their IP address from their in-game username, provided their username is indexed on the site.
