@@ -93,12 +93,10 @@ Valid values include any number greater than or equal to 3.
 
 * `<CAPTURE_PREPEND_CUSTOM_CAPTURE_FILTER>`  
 **For advanced users**; Allows you to specify a custom Tshark capture filter that will be prepended to the script’s internal one.  
-🚫 Do not wrap your filter in outer parentheses — the script will do that automatically when combining filters.  
 Learn more: [Wireshark Capture Filters](https://wiki.wireshark.org/CaptureFilters) / [Tshark Capture Filters](https://tshark.dev/capture/capture_filters/)
 
 * `<CAPTURE_PREPEND_CUSTOM_DISPLAY_FILTER>`  
 **For advanced users**; Allows you to specify a custom Tshark display filter that will be prepended to the script’s internal one.  
-🚫 Do not wrap your filter in outer parentheses — the script will do that automatically when combining filters.  
 Learn more: [Wireshark Display Filters](https://wiki.wireshark.org/DisplayFilters) / [Tshark Display Filters](https://tshark.dev/analyze/packet_hunting/packet_hunting/)
 
 * `<GUI_SESSIONS_LOGGING>`  
