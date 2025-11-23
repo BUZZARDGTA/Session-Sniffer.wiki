@@ -46,29 +46,21 @@ For detailed explanations of each setting, **click to expand below:**
 <details>
 <summary>📖 Settings Details (Click to Expand/Collapse)</summary>
 
-* `<CAPTURE_TSHARK_PATH>`  
-The full path to your "tshark.exe" executable.  
-If not set, it will attempt to detect tshark from your Wireshark installation.
-
-* `<CAPTURE_NETWORK_INTERFACE_CONNECTION_PROMPT>`  
-Allows you to skip the network interface selection by automatically  
-using the `<CAPTURE_INTERFACE_NAME>`, `<CAPTURE_IP_ADDRESS>` and `<CAPTURE_MAC_ADDRESS>` settings.
-
 * `<CAPTURE_INTERFACE_NAME>`  
 The network interface from which packets will be captured.
 
 * `<CAPTURE_IP_ADDRESS>`  
 The IP address of a network interface on your computer from which packets will be captured.  
-If the `<CAPTURE_ARP>` setting is enabled, it can be from any device on your home network.
+If the `<CAPTURE_ARP_SPOOFING>` setting is enabled, it can be from any device on your home network.
 Valid example value: "x.x.x.x"
 
 * `<CAPTURE_MAC_ADDRESS>`  
 The MAC address of a network interface on your computer from which packets will be captured.  
-If the `<CAPTURE_ARP>` setting is enabled, it can be from any device on your home network.  
+If the `<CAPTURE_ARP_SPOOFING>` setting is enabled, it can be from any device on your home network.  
 Valid example value: "xx:xx:xx:xx:xx:xx" or "xx-xx-xx-xx-xx-xx"
 
-* `<CAPTURE_ARP>`  
-Allows you to capture from devices located outside your computer but within your home network, such as gaming consoles.
+* `<CAPTURE_ARP_SPOOFING>`  
+Allows you to capture from devices located outside your computer but within your home network, such as gaming consoles and smartphones.
 
 * `<CAPTURE_BLOCK_THIRD_PARTY_SERVERS>`  
 Determine if you want or not to block the annoying IP ranges from servers that shouldn't be detected.
@@ -79,10 +71,6 @@ Supported program presets are only "GTA5" and "Minecraft".
 Note that Minecraft only supports Bedrock Edition.  
 Please also note that Minecraft have only been tested on PCs.  
 I do not have information regarding it's functionality on consoles.
-
-* `<CAPTURE_VPN_MODE>`  
-Setting this to False will add filters to exclude unrelated IPs from the output.  
-However, if you are scanning trough a VPN `<CAPTURE_INTERFACE_NAME>`, you have to set it to True.
 
 * `<CAPTURE_OVERFLOW_TIMER>`  
 This timer represents the duration between the timestamp of a captured packet and the current time.  
@@ -97,6 +85,16 @@ Learn more: [Wireshark Capture Filters](https://wiki.wireshark.org/CaptureFilter
 **For advanced users**; Allows you to specify a custom Tshark display filter that will be prepended to the script’s internal one.  
 Learn more: [Wireshark Display Filters](https://wiki.wireshark.org/DisplayFilters) / [Tshark Display Filters](https://tshark.dev/analyze/packet_hunting/packet_hunting/)
 
+* `<GUI_INTERFACE_SELECTION_AUTO_CONNECT>`  
+Allows you to skip the network interface selection by automatically  
+using the `<CAPTURE_INTERFACE_NAME>`, `<CAPTURE_IP_ADDRESS>` and `<CAPTURE_MAC_ADDRESS>` settings.
+
+* `<GUI_INTERFACE_SELECTION_HIDE_INACTIVE>`  
+Hides inactive network interfaces from the interface selection dialog.
+
+* `<GUI_INTERFACE_SELECTION_HIDE_ARP>`  
+Hides external devices from the interface selection dialog when ARP spoofing is disabled.
+
 * `<GUI_SESSIONS_LOGGING>`  
 Determine if you want to log the gui session's output to the "Sessions Logging" folder.  
 It is synced with the gui tables output and contains all fields.
@@ -104,31 +102,32 @@ It is synced with the gui tables output and contains all fields.
 * `<GUI_RESET_PORTS_ON_REJOINS>`  
 When a player rejoins, clear their previously detected ports list.
 
-* `<GUI_FIELDS_TO_HIDE>`  
+* `<GUI_CONNECTED_FIELDS_TO_HIDE>`  
 Specifies a list of fields you wish to hide from the output.  
 It can only hides field names that are not essential to the script's functionality.  
 Valid values include any of the following field names:
 ["Last Port", "Intermediate Ports", "First Port", "Continent", "Country", "Region", "R. Code", "City", "District", "ZIP Code", "Lat", "Lon", "Time Zone", "Offset", "Currency", "Organization", "ISP", "ASN / ISP", "AS", "ASN", "Mobile", "VPN", "Hosting"]
 
-* `<GUI_DATE_FIELDS_SHOW_ELAPSED_TIME>`  
-Shows or not the elapsed time from which a player has been captured in "First Seen", "Last Rejoin" and "Last Seen" fields.
+* `<GUI_DISCONNECTED_FIELDS_TO_HIDE>`  
+Specifies a list of fields you wish to hide from the output.  
+It can only hides field names that are not essential to the script's functionality.  
+Valid values include any of the following field names:
+["Last Port", "Intermediate Ports", "First Port", "Continent", "Country", "Region", "R. Code", "City", "District", "ZIP Code", "Lat", "Lon", "Time Zone", "Offset", "Currency", "Organization", "ISP", "ASN / ISP", "AS", "ASN", "Mobile", "VPN", "Hosting"]
 
 * `<GUI_DATE_FIELDS_SHOW_DATE>`  
 Shows or not the date from which a player has been captured in "First Seen", "Last Rejoin" and "Last Seen" fields.
 
-* `<GUI_FIELD_SHOW_CONTINENT_CODE>`  
-Specify whether to display the continent's ISO 2-letter code in parentheses next to the continent name.
+* `<GUI_DATE_FIELDS_SHOW_TIME>`  
+Shows or not the time from which a player has been captured in "First Seen", "Last Rejoin" and "Last Seen" fields.
+
+* `<GUI_DATE_FIELDS_SHOW_ELAPSED>`  
+Shows or not the elapsed time from which a player has been captured in "First Seen", "Last Rejoin" and "Last Seen" fields.
 
 * `<GUI_FIELD_SHOW_COUNTRY_CODE>`  
 Specify whether to display the country's ISO 2-letter code in parentheses next to the country name.
 
-* `<GUI_FIELD_CONNECTED_PLAYERS_SORTED_BY>`  
-Specifies the fields from the connected players by which you want the output data to be sorted.  
-Valid values include any field names. For example: Last Rejoin
-
-* `<GUI_FIELD_DISCONNECTED_PLAYERS_SORTED_BY>`  
-Specifies the fields from the disconnected players by which you want the output data to be sorted.  
-Valid values include any field names. For example: Last Seen
+* `<GUI_FIELD_SHOW_CONTINENT_CODE>`  
+Specify whether to display the continent's ISO 2-letter code in parentheses next to the continent name.
 
 * `<GUI_DISCONNECTED_PLAYERS_TIMER>`  
 The duration after which a player will be moved as disconnected on the console if no packets are received within this time.  
@@ -141,8 +140,8 @@ Determine if you want or not to enable Discord presence.
 Determine if you want or not to display a popup message about the Discord server.
 
 * `<UPDATER_CHANNEL>`
-Choose whether you want early access to new features.
-Setting it to RC allows you to receive updates before others but may introduce minor bugs.
+Choose whether you want early access to new features.  
+Setting it to RC allows you to receive updates before others but may introduce minor bugs.  
 The default is Stable.
 
 </details>
