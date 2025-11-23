@@ -156,8 +156,8 @@ Additionally, ensure that in the `Settings.ini` file, the setting `<GUI_INTERFAC
 In order to scan for a console (PS3/PS4/PS5 and Xbox 360/Xbox One/Xbox Series X), you'll need to follow these steps:
 
 1. Open the `Settings.ini` file.
-2. If not already done, set `<GUI_INTERFACE_SELECTION_AUTO_CONNECT>` to `False` value, so that it forces entering the "Capture network interface selection" screen at script's startup. (you can disable it later)
-3. Enable the `<CAPTURE_ARP>` setting by setting its value to `True`. (This setting allows you to view all currently connected external devices within your local network in the script's "Capture network interface selection" screen)
+2. If not already done, set `<GUI_INTERFACE_SELECTION_AUTO_CONNECT>` to `False` value, so that it forces entering the "Capture Network Interface Selection" screen at script's startup. (you can disable it later)
+3. Enable the `<CAPTURE_ARP_SPOOFING>` setting by setting its value to `True`. (This setting allows you to view all currently connected external devices within your local network in the script's "Capture network interface selection" screen)
 4. Ensure that your console is currently running and **connected to internet through your PC's internet connection (Wired / Hotspot)**.
 5. Start the script and wait for it to enter the "Capture network interface selection" screen.
 6. Then, you'll need to identify the console's IP and MAC Address and select it accordingly.
