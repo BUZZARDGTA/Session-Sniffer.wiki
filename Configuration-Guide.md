@@ -149,7 +149,7 @@ The default is Stable.
 ## Scan trough a VPN
 
 When using a VPN, make sure that you scan from your actual VPN interface.  
-Additionally, ensure that in the `Settings.ini` file, the setting `<CAPTURE_NETWORK_INTERFACE_CONNECTION_PROMPT>` is set to `True` value.
+Additionally, ensure that in the `Settings.ini` file, the setting `<GUI_INTERFACE_SELECTION_AUTO_CONNECT>` is set to `False` value.
 
 ## Scan for a console
 
