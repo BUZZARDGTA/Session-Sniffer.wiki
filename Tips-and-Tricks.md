@@ -1,7 +1,8 @@
 # GTA/RDR Online Tips and Tricks
 
 - When you join a session, the host is typically the player with the oldest date and time in the **"Last Rejoin"** field of the **connected players list**. However, this becomes inaccurate if the host disconnects.
-- The default game port is 6672. However, the purpose of the other ports remains unclear.
+- The default game port for players is 6672; however, the purpose of the other ports remains unclear.
+- When a player exhibits unusually high PPS, Bandwidth, and BPS, it typically indicates that the player is acting as a network relay. In practical terms, this means that network traffic from one or more other players is being routed through that player, effectively causing two or more players to be connected via a single client.
 
 ---
 
