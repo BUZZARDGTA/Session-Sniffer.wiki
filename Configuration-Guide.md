@@ -35,7 +35,8 @@ SHOW_DISCORD_POPUP=True
 UPDATER_CHANNEL=Stable
 ```
 
-To edit the script settings, open the `Settings.ini` file.  
+To edit the script settings, open the `Settings.ini` file located at:  
+`%AppData%\Session-Sniffer\Settings.ini`  
 This file is created upon the first script launch and automatically updates thereafter.
 
 Please note that any changes made to the file will take effect only after restarting the script.  
@@ -149,13 +150,13 @@ The default is Stable.
 ## Scan trough a VPN
 
 When using a VPN, make sure that you scan from your actual VPN interface.  
-Additionally, ensure that in the `Settings.ini` file, the setting `<GUI_INTERFACE_SELECTION_AUTO_CONNECT>` is set to `False` value.
+Additionally, ensure that in the `Settings.ini` file located at `%AppData%\Session-Sniffer\Settings.ini`, the setting `<GUI_INTERFACE_SELECTION_AUTO_CONNECT>` is set to `False` value.
 
 ## Scan for a console
 
 In order to scan for a console (PS3/PS4/PS5 and Xbox 360/Xbox One/Xbox Series X), you'll need to follow these steps:
 
-1. Open the `Settings.ini` file.
+1. Open the `Settings.ini` file located at `%AppData%\Session-Sniffer\Settings.ini`.
 2. If not already done, set `<GUI_INTERFACE_SELECTION_AUTO_CONNECT>` to `False` value, so that it forces entering the "Capture Network Interface Selection" screen at script's startup.
 3. Enable the `<CAPTURE_ARP_SPOOFING>` setting by setting its value to `True`. (This setting allows you to view all currently connected external devices within your local network in the script's "Capture network interface selection" screen)
 4. Ensure that your console is currently running and **connected to internet through your PC's internet connection (Wired / Hotspot)**.

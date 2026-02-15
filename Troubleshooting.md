@@ -23,7 +23,7 @@ Efforts have been made to to minimize this occurrence by optimizing the `CAPTURE
 If you have other Peer-To-Peer (P2P) applications running, such as a BitTorrent client, they may contribute to this issue.  
 To mitigate this, it is recommended to close all other P2P applications while using the script.
 
-Additionally, you can enhance the filtering process by setting `<CAPTURE_BLOCK_THIRD_PARTY_SERVERS>` to `True` in your `Settings.ini` file.  
+Additionally, you can enhance the filtering process by setting `<CAPTURE_BLOCK_THIRD_PARTY_SERVERS>` to `True` in your settings file (`%AppData%\Session-Sniffer\Settings.ini`).  
 You can also adjust `<CAPTURE_PROGRAM_PRESET>` to correspond to the program you are scanning.  
 These configurations help minimize the display of unrelated IPs.  
 Read [📖 Settings Details](https://github.com/BUZZARDGTA/Session-Sniffer/wiki/Configuration-Guide#editing-settings) for more informations about these settings.
