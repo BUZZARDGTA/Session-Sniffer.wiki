@@ -24,7 +24,7 @@ python -m venv --upgrade-deps .venv
 **3. Install the project and its dependencies**
 
 ```bat
-.venv\Scripts\pip install .
+.venv\Scripts\pip install -e .
 ```
 
 **4. Run the application**
