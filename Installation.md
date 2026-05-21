@@ -18,6 +18,4 @@ The easiest way to get started is to download the pre-built executable.
 4. Select the network interface you want to sniff from.
 5. Enjoy!
 
-> For issues or questions, please visit our [Discord server](https://discord.gg/hMZ7MsPX7G).
-
 ---
