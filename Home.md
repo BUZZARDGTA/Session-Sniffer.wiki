@@ -10,6 +10,22 @@ This wiki helps you get started, configure the script, troubleshoot any issues a
 
 ***
 
+# ⬇️ Installation
+
+Get up and running in minutes:  
+- **[Installation](Installation)**  
+  Download the latest release and install Session Sniffer.
+
+---
+
+# 🔨 Building from Source
+
+Prefer to run or build the application from source?  
+- **[Building from Source](Building-from-Source)**  
+  Run from source with a virtual environment, or build the executable manually with PyInstaller.
+
+---
+
 # ⚙️ Configuration Guide
 
 Customize the script to suit your needs:  
