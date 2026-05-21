@@ -1,13 +1,3 @@
-***
-
-<div align="center">
-
-**How to download and install Session Sniffer.**
-
-</div>
-
-***
-
 # ⬇️ Download & Install
 
 The simplest way to get Session Sniffer running is to grab the latest pre-built release — no Python or dependencies required.

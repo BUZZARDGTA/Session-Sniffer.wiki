@@ -1,13 +1,3 @@
-***
-
-<div align="center">
-
-**How to run Session Sniffer from source or build it manually.**
-
-</div>
-
-***
-
 # 🐍 Running from Source (using a virtual environment)
 
 Use this method if you want to run the application directly from the Python source code.
