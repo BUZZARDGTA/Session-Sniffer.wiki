@@ -4,10 +4,7 @@ Use this method if you want to run the application directly from the Python sour
 
 ## Prerequisites
 
-- **OS**: Windows 10 or 11 (x64)
-- **[Python 3.14](https://www.python.org/downloads/)** (exactly `>=3.14,<3.15`)
-- **[Git](https://git-scm.com/downloads)**
-- **[Npcap](https://nmap.org/npcap/)** installed on your system
+See the [Requirements](https://github.com/BUZZARDGTA/Session-Sniffer#%EF%B8%8F-requirements) section in the README.
 
 ## Steps
 
@@ -44,7 +41,7 @@ Use this method to produce a standalone `Session_Sniffer.exe` from the source co
 
 ## Prerequisites
 
-- Same as [Running from Source](#-running-from-source-using-a-virtual-environment) above.
+See the [Requirements](https://github.com/BUZZARDGTA/Session-Sniffer#%EF%B8%8F-requirements) section in the README.
 
 ## Steps
 
