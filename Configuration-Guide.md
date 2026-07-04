@@ -425,7 +425,7 @@ Looky System is tailored for GTA Online and is only active when the GTA5 Feature
 * **Game Version**: Customize if you want to query both, legacy, or enhanced game client databases.
 
 ### 4. Save and Apply
-* Click **Save** to save the configuration to your `Settings.ini` file.
+* Click **Save** to save and apply the configuration.
 
 # UserIP INI databases Configuration
 
