@@ -112,7 +112,7 @@ showing outdated player data and missing live connections until traffic subsides
 
 RTCP packets can reveal IPs of third-party services such as Discord voice servers.
 Enable this to hide those IPs; disable to see them in the session table.  
-  Default: `False`
+  Default: `True`
 
 * **Block SSDP** (INI: `CAPTURE_FILTER_BLOCK_SSDP`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
