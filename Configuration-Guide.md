@@ -406,7 +406,6 @@ To configure and enable Looky System:
 Looky System is tailored for GTA Online and is only active when the GTA5 Feature Set is enabled.
 * Go to **Settings ➔ Capture**.
 * Under the **General** group, change **Feature Set** to `GTA5`.
-* *(Note: Changing this setting requires a capture restart if you are currently sniffing).*
 
 ### 2. Enter your API Key
 * Go to the **Looky System** tab in the Settings dialog.
