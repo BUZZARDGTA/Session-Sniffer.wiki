@@ -394,7 +394,7 @@ Looky System is a paid third-party IP-to-player lookup service that enables auto
 
 To use the Looky System integration, you need a valid Bearer Token (API Key):
 * Visit the official Looky System website at [https://looky-gta.cc/](https://looky-gta.cc/).
-* Or purchase access/get details via their official [Discord Server](https://discord.gg/XqggW7QpFg).
+* Or purchase access/get details via their official [Discord Server](https://discord.com/invite/umZ4yXRVfE).
 
 ---
 
