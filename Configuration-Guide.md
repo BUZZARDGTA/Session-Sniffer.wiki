@@ -13,22 +13,19 @@ CAPTURE_IP_ADDRESS=192.168.1.158
 CAPTURE_MAC_ADDRESS=34:5A:60:62:B3:C7
 CAPTURE_ARP_SPOOFING=False
 CAPTURE_BLOCK_THIRD_PARTY_SERVERS=True
-CAPTURE_PROGRAM_PRESET=None
+CAPTURE_FEATURE_SET=None
 CAPTURE_OVERFLOW_TIMER=3.0
 CAPTURE_PREPEND_CUSTOM_CAPTURE_FILTER=None
-CAPTURE_PREPEND_CUSTOM_DISPLAY_FILTER=None
 GUI_INTERFACE_SELECTION_AUTO_CONNECT=False
 GUI_INTERFACE_SELECTION_HIDE_INACTIVE=True
-GUI_INTERFACE_SELECTION_HIDE_ARP=False
+GUI_INTERFACE_SELECTION_HIDE_NEIGHBOURS=False
 GUI_SESSIONS_LOGGING=True
 GUI_RESET_PORTS_ON_REJOINS=True
-GUI_CONNECTED_FIELDS_TO_HIDE=('PPM', 'Middle Ports', 'First Port', 'Continent', 'R. Code', 'City', 'District', 'ZIP Code', 'Lat', 'Lon', 'Time Zone', 'Offset', 'Currency', 'Organization', 'ISP', 'AS', 'ASN')
-GUI_DISCONNECTED_FIELDS_TO_HIDE=('PPM', 'Middle Ports', 'First Port', 'Continent', 'R. Code', 'City', 'District', 'ZIP Code', 'Lat', 'Lon', 'Time Zone', 'Offset', 'Currency', 'Organization', 'ISP', 'AS', 'ASN')
-GUI_DATE_FIELDS_SHOW_DATE=False
-GUI_DATE_FIELDS_SHOW_TIME=False
-GUI_DATE_FIELDS_SHOW_ELAPSED=True
-GUI_FIELD_SHOW_COUNTRY_CODE=True
-GUI_FIELD_SHOW_CONTINENT_CODE=True
+GUI_COLUMNS_CONNECTED_SHOWN=('Packets', 'PPS', 'Min Packet Length', 'Avg Packet Length', 'Max Packet Length', 'Bandwidth', 'BPS', 'Hostname', 'Last Port', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')
+GUI_COLUMNS_DISCONNECTED_SHOWN=('T. Session Time', 'Session Time', 'Packets', 'Min Packet Length', 'Avg Packet Length', 'Max Packet Length', 'Bandwidth', 'Hostname', 'Last Port', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')
+GUI_COLUMNS_DATETIME_SHOW_DATE=False
+GUI_COLUMNS_DATETIME_SHOW_TIME=False
+GUI_COLUMNS_DATETIME_SHOW_ELAPSED_TIME=True
 GUI_DISCONNECTED_PLAYERS_TIMER=10.0
 DISCORD_PRESENCE=True
 SHOW_DISCORD_POPUP=True
@@ -66,25 +63,21 @@ Allows you to capture from devices located outside your computer but within your
 * `<CAPTURE_BLOCK_THIRD_PARTY_SERVERS>`  
 Determine if you want or not to block the annoying IP ranges from servers that shouldn't be detected.
 
-* `<CAPTURE_PROGRAM_PRESET>`  
-A program preset that will help capturing the right packets for your program.  
-Supported program presets are only "GTA5" and "Minecraft".  
+* `<CAPTURE_FEATURE_SET>`  
+A Feature Set that will help capturing the right packets for your program or game.  
+Supported Feature Sets are only "GTA5" and "Minecraft".  
 Note that Minecraft only supports Bedrock Edition.  
 Please also note that Minecraft have only been tested on PCs.  
 I do not have information regarding it's functionality on consoles.
 
 * `<CAPTURE_OVERFLOW_TIMER>`  
 This timer represents the duration between the timestamp of a captured packet and the current time.  
-When this timer is reached, the tshark process will be restarted.  
+When this timer is reached, the packet capture process will be restarted.  
 Valid values include any number greater than or equal to 3.
 
 * `<CAPTURE_PREPEND_CUSTOM_CAPTURE_FILTER>`  
-**For advanced users**; Allows you to specify a custom Tshark capture filter that will be prepended to the script’s internal one.  
-Learn more: [Wireshark Capture Filters](https://wiki.wireshark.org/CaptureFilters) / [Tshark Capture Filters](https://tshark.dev/capture/capture_filters/)
-
-* `<CAPTURE_PREPEND_CUSTOM_DISPLAY_FILTER>`  
-**For advanced users**; Allows you to specify a custom Tshark display filter that will be prepended to the script’s internal one.  
-Learn more: [Wireshark Display Filters](https://wiki.wireshark.org/DisplayFilters) / [Tshark Display Filters](https://tshark.dev/analyze/packet_hunting/packet_hunting/)
+**For advanced users**; Allows you to specify a custom BPF capture filter that will be prepended to the script’s internal one.  
+Learn more: [Wireshark Capture Filters (BPF)](https://wiki.wireshark.org/CaptureFilters)
 
 * `<GUI_INTERFACE_SELECTION_AUTO_CONNECT>`  
 Allows you to skip the network interface selection by automatically  
@@ -93,42 +86,32 @@ using the `<CAPTURE_INTERFACE_NAME>`, `<CAPTURE_IP_ADDRESS>` and `<CAPTURE_MAC_A
 * `<GUI_INTERFACE_SELECTION_HIDE_INACTIVE>`  
 Hides inactive network interfaces from the interface selection dialog.
 
-* `<GUI_INTERFACE_SELECTION_HIDE_ARP>`  
+* `<GUI_INTERFACE_SELECTION_HIDE_NEIGHBOURS>`  
 Hides external devices from the interface selection dialog when ARP spoofing is disabled.
 
 * `<GUI_SESSIONS_LOGGING>`  
 Determine if you want to log the gui session's output to the "Sessions Logging" folder.  
-It is synced with the gui tables output and contains all fields.
+It is synced with the gui tables output and contains all columns.
 
 * `<GUI_RESET_PORTS_ON_REJOINS>`  
 When a player rejoins, clear their previously detected ports list.
 
-* `<GUI_CONNECTED_FIELDS_TO_HIDE>`  
-Specifies a list of fields you wish to hide from the output.  
-It can only hides field names that are not essential to the script's functionality.  
-Valid values include any of the following field names:
-["Last Port", "Intermediate Ports", "First Port", "Continent", "Country", "Region", "R. Code", "City", "District", "ZIP Code", "Lat", "Lon", "Time Zone", "Offset", "Currency", "Organization", "ISP", "ASN / ISP", "AS", "ASN", "Mobile", "VPN", "Hosting"]
+* `<GUI_COLUMNS_CONNECTED_SHOWN>`  
+Specifies a list of columns to show in the output.  
+It can only show column names that are available for connected players.
 
-* `<GUI_DISCONNECTED_FIELDS_TO_HIDE>`  
-Specifies a list of fields you wish to hide from the output.  
-It can only hides field names that are not essential to the script's functionality.  
-Valid values include any of the following field names:
-["Last Port", "Intermediate Ports", "First Port", "Continent", "Country", "Region", "R. Code", "City", "District", "ZIP Code", "Lat", "Lon", "Time Zone", "Offset", "Currency", "Organization", "ISP", "ASN / ISP", "AS", "ASN", "Mobile", "VPN", "Hosting"]
+* `<GUI_COLUMNS_DISCONNECTED_SHOWN>`  
+Specifies a list of columns to show in the output.  
+It can only show column names that are available for disconnected players.
 
-* `<GUI_DATE_FIELDS_SHOW_DATE>`  
-Shows or not the date from which a player has been captured in "First Seen", "Last Rejoin" and "Last Seen" fields.
+* `<GUI_COLUMNS_DATETIME_SHOW_DATE>`  
+Shows or not the date from which a player has been captured in "First Seen", "Last Rejoin" and "Last Seen" columns.
 
-* `<GUI_DATE_FIELDS_SHOW_TIME>`  
-Shows or not the time from which a player has been captured in "First Seen", "Last Rejoin" and "Last Seen" fields.
+* `<GUI_COLUMNS_DATETIME_SHOW_TIME>`  
+Shows or not the time from which a player has been captured in "First Seen", "Last Rejoin" and "Last Seen" columns.
 
-* `<GUI_DATE_FIELDS_SHOW_ELAPSED>`  
-Shows or not the elapsed time from which a player has been captured in "First Seen", "Last Rejoin" and "Last Seen" fields.
-
-* `<GUI_FIELD_SHOW_COUNTRY_CODE>`  
-Specify whether to display the country's ISO 2-letter code in parentheses next to the country name.
-
-* `<GUI_FIELD_SHOW_CONTINENT_CODE>`  
-Specify whether to display the continent's ISO 2-letter code in parentheses next to the continent name.
+* `<GUI_COLUMNS_DATETIME_SHOW_ELAPSED_TIME>`  
+Shows or not the elapsed time from which a player has been captured in "First Seen", "Last Rejoin" and "Last Seen" columns.
 
 * `<GUI_DISCONNECTED_PLAYERS_TIMER>`  
 The duration after which a player will be moved as disconnected on the console if no packets are received within this time.  
@@ -163,7 +146,7 @@ In order to scan for a console (PS3/PS4/PS5 and Xbox 360/Xbox One/Xbox Series X)
 5. Start the script and wait for it to enter the "Capture network interface selection" screen.
 6. Then, you'll need to identify the console's IP and MAC Address and select it accordingly.
 
-## Resolving Country, City and ASN / ISP IP Lookup fields
+## Resolving Country, City and ASN / ISP IP Lookup columns
 
 The script relies on the free [MaxMind’s GeoLite2 databases](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data) to resolve these informations.  
 Upon startup, it automatically attempts to check for updates and downloads the latest version from the [PrxyHunter/GeoLite2](https://github.com/PrxyHunter/GeoLite2) repository.
@@ -175,11 +158,48 @@ Then you will need to place the database files into the existing `GeoLite2 Datab
 Please note that I am not allowed to publicly distribute their databases in my project due to their strict [license](https://www.maxmind.com/en/site-license-overview).  
 You must obtain it directly from [MaxMind](https://www.maxmind.com/) website.
 
-## Resolving other IP Lookup fields
+## Resolving other IP Lookup columns
 
 The script relies on the free [IP-API website](https://ip-api.com/) to resolve these informations.  
 No action is required, as the script handles this process seamlessly.  
 It allows up to 1500 IP resolutions per minute.
+
+# Looky System Configuration
+
+Looky System is a paid third-party IP-to-player lookup service that enables automatic GTA Online (PC) username resolution in Session Sniffer.
+
+---
+
+## 🔑 Obtaining an API Key
+
+To use the Looky System integration, you need a valid Bearer Token (API Key):
+* Visit the official Looky System website at [https://looky-gta.cc/](https://looky-gta.cc/).
+* Or purchase access/get details via their official [Discord Server](https://discord.gg/XqggW7QpFg).
+
+---
+
+## ⚙️ Configuration Steps
+
+To configure and enable Looky System:
+
+### 1. Enable the GTA5 Feature Set
+Looky System is tailored for GTA Online and is only active when the GTA5 Feature Set is enabled.
+* Go to **Settings ➔ Capture**.
+* Under the **General** group, change **Feature Set** to `GTA5`.
+* *(Note: Changing this setting requires a capture restart if you are currently sniffing).*
+
+### 2. Enter your API Key
+* Go to the **Looky System** tab in the Settings dialog.
+* Check **Enable Looky System** (this is the master toggle).
+* Paste your token into the **API Key** text box.
+* Once pasted, the application will automatically run a background check to verify your token and display your subscription details, Rockstar ID, and API Access status in the **Account Information** panel.
+
+### 3. Adjust Additional Options
+* **Auto-resolve Usernames**: Keep this checked to automatically look up player names in the background when their IP is detected and display them in the sniffer's **Usernames** column.
+* **Game Version**: Customize if you want to query both, legacy, or enhanced game client databases.
+
+### 4. Save and Apply
+* Click **Save** to save the configuration to your `Settings.ini` file.
 
 # UserIP INI databases Configuration
 

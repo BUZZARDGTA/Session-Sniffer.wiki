@@ -24,16 +24,15 @@ If you have other Peer-To-Peer (P2P) applications running, such as a BitTorrent 
 To mitigate this, it is recommended to close all other P2P applications while using the script.
 
 Additionally, you can enhance the filtering process by setting `<CAPTURE_BLOCK_THIRD_PARTY_SERVERS>` to `True` in your settings file (`%AppData%\Session-Sniffer\Settings.ini`).  
-You can also adjust `<CAPTURE_PROGRAM_PRESET>` to correspond to the program you are scanning.  
+You can also adjust `<CAPTURE_FEATURE_SET>` to correspond to the program or game you are scanning.  
 These configurations help minimize the display of unrelated IPs.  
 Read [📖 Settings Details](https://github.com/BUZZARDGTA/Session-Sniffer/wiki/Configuration-Guide#editing-settings) for more informations about these settings.
 
-Furthermore, if none of these solutions worked, you can manually block IPs by editing the `<CAPTURE_PREPEND_CUSTOM_CAPTURE_FILTER>` or `<CAPTURE_PREPEND_CUSTOM_DISPLAY_FILTER>`.
+Furthermore, if none of these solutions worked, you can manually block IPs by editing the `<CAPTURE_PREPEND_CUSTOM_CAPTURE_FILTER>`.
 For example:
 
 ```ini
 <CAPTURE_PREPEND_CUSTOM_CAPTURE_FILTER> = "not net 10.0.0.0/24 and not (host 10.0.0.1 or host 10.0.0.2)"
-<CAPTURE_PREPEND_CUSTOM_DISPLAY_FILTER> = "ip.addr != 10.0.0.0/24 and not (ip.addr >= 10.0.0.0 and ip.addr <= 10.0.0.255) and not (ip.addr == 10.0.0.1 or ip.addr == 10.0.0.2)"
 ```
 
-This capture and display filter serves as an example and demonstrates various ways to block an IP, multiple IPs, or an IP range/CIDR.
+This capture filter serves as an example and demonstrates various ways to block an IP, multiple IPs, or an IP range/CIDR.

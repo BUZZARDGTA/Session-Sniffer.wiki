@@ -1,6 +1,6 @@
 # GTA/RDR Online Tips and Tricks
 
-- When you join a session, the host is typically the player with the oldest date and time in the **"Last Rejoin"** field of the **connected players list**. However, this becomes inaccurate if the host disconnects.
+- When you join a session, the host is typically the player with the oldest date and time in the **"Last Rejoin"** column of the **connected players list**. However, this becomes inaccurate if the host disconnects.
 - The default game port for players is 6672; however, the purpose of the other ports remains unclear.
 - When a player exhibits unusually high PPS, Bandwidth, and BPS, it typically indicates that the player is acting as a network relay. In practical terms, this means that network traffic from one or more other players is being routed through that player, effectively causing two or more players to be connected via a single client.
 
@@ -10,13 +10,13 @@
 
 ## Applies to Any Game or Service Using P2P
 
-- When a player joins your session, their IP address can be obtained from the most recent entry in the **connected players list**, based on their **"Last Rejoin"** field.
-- When a player leaves your session, their IP address can be obtained from the most recent entry in the **disconnected players list**, based on their **"Last Seen"** field.
+- When a player joins your session, their IP address can be obtained from the most recent entry in the **connected players list**, based on their **"Last Rejoin"** column.
+- When a player leaves your session, their IP address can be obtained from the most recent entry in the **disconnected players list**, based on their **"Last Seen"** column.
 - You can track a player by saving all IP addresses from the **connected players list** during your current session.
   - Add each IP address alongside the corresponding in-game username to the `UserIP Databases\Searchlist.ini` file.
   - In future sessions, if the **Searchlist database** notifies you that this tracked player is in your session, and you see the targeted in-game username, it confirms that the IP address has been successfully recorded.
   - You can then update the `UserIP Databases\Searchlist.ini` file to remove any other IP addresses associated with the targeted in-game username.
-- A similar method is to monitor the **"Rejoins"** field to detect when a player has disconnected and rejoined your session. This can help you track a player who was previously seen in another session or has returned to yours.
+- A similar method is to monitor the **"Rejoins"** column to detect when a player has disconnected and rejoined your session. This can help you track a player who was previously seen in another session or has returned to yours.
 - You can invite them to your private session; in this case, the only IP address from the **connected players list** displayed will be that of your target.
 - Analyzing country information can help identify a player if only one person in the session matches that country in the sniffer.  
   If the country isn't obvious, you can try subtly asking them in a casual way — for example: *"This community is so diverse! Where are you from?"*  
