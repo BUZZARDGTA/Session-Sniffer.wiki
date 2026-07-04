@@ -21,8 +21,8 @@
 
 The following tools were essential during development, testing, or validation of various features:
 
-- [**Wireshark**](https://www.wireshark.org/) — Network protocol analyzer used for inspecting and validating packet behavior.
 - [**Npcap**](https://npcap.com/) — Packet capture driver required for raw packet inspection and low‑level network operations.
-- [**paping**](https://github.com/MicrosoftArchive/paping) — Utility used for TCP-based ping tests during debugging and connectivity validation.
 - [**arpspoof**](https://github.com/alandau/arpspoof) — A lightweight Windows tool that helps redirect network traffic so external devices on the local network can be sniffed.
+- [**Wireshark**](https://www.wireshark.org/) — Utilizing their `manuf` database for MAC address manufacturer resolution.
+- [**paping**](https://github.com/MicrosoftArchive/paping) — Utility used for TCP-based ping tests during debugging and connectivity validation.
 
