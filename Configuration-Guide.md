@@ -1,8 +1,6 @@
 # Script Settings Configuration
 
-Before proceeding, ensure you are using Windows 10 (x64) or above.
 
-Additionally, for packet sniffing functionality, you'll require to install [Npcap](https://nmap.org/npcap/) driver.  
 
 ## Editing Settings
 
