@@ -447,57 +447,47 @@ By default, these lists are generated the first time the script runs:
 Throughout these INI files, any text following a `;` or `#` symbol is treated as a comment.  
 This allows you to add notes or explanations without affecting the script's functionality.
 
-In the folder named `UserIP Databases` add any *.ini files for the script to read.  
-To create these files, follow these guidelines:
+You can create, import, export, and delete UserIP database files, as well as customize their settings and manage entries, directly within the application using the **UserIP Manager** (accessed via **Settings -> UserIP Manager** or by right-clicking any player in the table). These database files are stored inside the `UserIP Databases` directory in the script folder.
 
 ## UserIP Settings
 
-These are settings specific for each UserIP database files configuration.
+These are settings specific to each UserIP database's configuration. You can customize them using the visual editor inside the **UserIP Manager**.
 
-For detailed explanations of each UserIP database settings, **click to expand below:**
+For detailed explanations of each UserIP database setting, **click to expand below:**
 
 <details>
 <summary>📖 UserIP Database Settings Details (Click to Expand/Collapse)</summary>
 
 * `<ENABLED>`  
-Determine if you want or not to enable this UserIP database.
+Determine if you want to enable this UserIP database.  
+Default: `True`
 
 * `<COLOR>`  
-Determine which color will be applied on the script's output for these users.
-Valid values are either one of the following colors:  
-[https://doc.qt.io/qtforpython-5/PySide2/QtGui/QColorConstants.html#svg-colors](https://doc.qt.io/qtforpython-5/PySide2/QtGui/QColorConstants.html#svg-colors)
-
-* `<NOTIFICATIONS>`  
-Determine if you want or not to display a notification when a user is detected.
-
-* `<VOICE_NOTIFICATIONS>`  
-This setting determines the voice that will play when a user is detected or when they disconnect.  
-Valid values are either `Male` or `Female`.  
-Set it to `False` to disable this setting.
+Determine which color will be applied to these users in the GUI tables. Valid values include any standard SVG color name (e.g., `RED`, `GREEN`, `BLUE`).
 
 * `<LOG>`  
-Determine if you want or not to log the user in the UserIP logging file.
+Determine if you want to log these users to the UserIP logging file when they are detected.  
+Default: `True`
+
+* `<NOTIFICATIONS>`  
+Determine if you want to display a notification dialog when a user from this database is detected.  
+Default: `True`
+
+* `<VOICE_NOTIFICATIONS>`  
+The voice that will play when a user is detected or disconnects.  
+Allowed values: `Male`, `Female`, `False` (disable).  
+Default: `False`
 
 * `<PROTECTION>`  
-Determine if you want or not a protection when a user is found.  
-Valid values include any of the following protections:  
-`Suspend_Process`, `Exit_Process`, `Restart_Process`, `Shutdown_PC`, `Restart_PC`  
-Set it to `False` value to disable this setting.
-
-* `<PROTECTION_PROCESS_PATH>`  
-The file path of the process that will be used for the `<PROTECTION>` setting.  
-Please note that UWP apps are not supported.
-
-* `<PROTECTION_RESTART_PROCESS_PATH>`  
-The file path of the process that will be started when  
-the `<PROTECTION>` setting is set to the `Restart_Process` value.  
-Please note that UWP apps are not supported.
+Trigger a protection action when a user is found.  
+Allowed values: `Suspend_Process`, `False` (disable).  
+Default: `False`
 
 * `<PROTECTION_SUSPEND_PROCESS_MODE>`  
-Specifies the duration (in seconds) for which the `<PROTECTION_PROCESS_PATH>` process will be suspended when `<PROTECTION>` is set to `Suspend_Process`.  
-    * Floating-point number: Specify a duration in seconds (e.g., 2.5 for 2.5 seconds).  
-    * `Auto`: Keep the process suspended as long as the IP is detected in the session.  
-    * `Manual`: Suspend the process indefinitely until the user manually resumes it.
+Specifies the duration (in seconds) for which the process (configured in the app settings) will be suspended when `PROTECTION` is set to `Suspend_Process`.  
+- **Number**: Specify a duration in seconds (e.g., `5` or `8`).  
+- **Auto**: Keep the process suspended as long as the IP is detected in the session.  
+- **Manual**: Suspend the process indefinitely until manually resumed.  
 
 </details>
 
