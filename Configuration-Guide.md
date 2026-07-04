@@ -71,7 +71,7 @@ For detailed explanations of each setting, **click to expand below:**
   Unlock specific tools and exclusive features tailored for the selected software/game.
   - **GTA5**: Unlocks exclusive features for Grand Theft Auto V, including:
     - **Session Host Detection**: Automatically detects and highlights the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ Session ➔ Session Host Detection**)*
-    - **Player Username Resolver**: Connects to the Looky System API to automatically look up and display in-game Rockstar usernames for player IPs in the table. *(Enable path: **Settings ➔ Preferences ➔ Looky System ➔ Enable Looky System & Auto-resolve Usernames**)*  
+    - **Player Username Resolver**: Connects to the Looky System API to automatically look up and display in-game Rockstar usernames for player IPs in the table. *(Enable path: **Settings ➔ Preferences ➔ Looky System ➔ Auto-resolve Usernames**)*  
   Allowed values: `None, GTA5`.  
   Default: `None`
 
@@ -479,7 +479,7 @@ Default: `False`
 Specifies the duration (in seconds) for which the process (configured in the app settings) will be suspended when `PROTECTION` is set to `Suspend_Process`.  
 - **Number**: Specify a duration in seconds (e.g., `5` or `8`).  
 - **Auto**: Keep the process suspended as long as the IP is detected in the session.  
-- **Manual**: Suspend the process indefinitely until manually resumed.  
+- **Manual**: Suspend for a fixed number of seconds (defaults to 60) without smart resume behavior. You can also specify an exact duration, e.g., `Manual(5)`.  
 
 </details>
 
