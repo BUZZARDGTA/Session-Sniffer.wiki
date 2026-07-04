@@ -147,7 +147,7 @@ Enable this to hide those IPs; disable to see them in the session table.
 
 * **Sessions Logging** (INI: `GUI_SESSIONS_LOGGING`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ General***  
-  Log session data to the Sessions Logging folder.  
+  Log session data to the `%LocalAppData%\Session-Sniffer\Logging\Sessions\` folder.  
   Default: `True`
 
 * **Reset Ports on Rejoins** (INI: `GUI_RESET_PORTS_ON_REJOINS`)  
@@ -371,7 +371,7 @@ Upon startup, it automatically checks for updates and downloads the latest versi
 
 If this repository becomes unavailable, you must manually download the following databases: `GeoLite2-ASN.mmdb`, `GeoLite2-City.mmdb`, and `GeoLite2-Country.mmdb`.  
 To do this, sign up for a free GeoLite2 account on the official [MaxMind](https://www.maxmind.com/) website.  
-Once downloaded, place the files into the `GeoLite2 Databases` folder within the application directory.
+Once downloaded, place the files into the `%LocalAppData%\Session-Sniffer\GeoLite2 Databases\` folder.
 
 > [!NOTE]
 > MaxMind's strict [license](https://www.maxmind.com/en/site-license-overview) prevents public distribution of these databases, so they must be obtained directly from their website.
