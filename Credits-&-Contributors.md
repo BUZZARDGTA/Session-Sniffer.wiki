@@ -6,6 +6,8 @@
 - @Butters333 — Gave me new ideas for things to code:
   - The ability to hide the date or time, allowing users to display only the elapsed time, date, time, or any combination of these columns, depending on their preference.
   - Support for displaying any IP lookup columns.
+- @-R4mb0_ — Helping with testing the Looky System features and other testings of the pre-release app features in general.  
+
 
 # Contributors
 
