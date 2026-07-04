@@ -356,18 +356,18 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Default: `None`
 </details>
 
-## Scan trough a VPN
+## Scan through a VPN
 
 When using a VPN, make sure that you scan from your actual VPN interface.  
-Additionally, ensure that in the `Settings.ini` file located at `%AppData%\Session-Sniffer\Settings.ini`, the setting `<GUI_INTERFACE_SELECTION_AUTO_CONNECT>` is set to `False` value.
+Additionally, ensure that in the preferences dialog (**Settings -> Preferences -> Launcher**), the **Auto Connect** option is unchecked (set `GUI_INTERFACE_SELECTION_AUTO_CONNECT` to `False`).
 
-## Scan for a console
+## Scan for a console or mobile device
 
-In order to scan for a console (PS3/PS4/PS5 and Xbox 360/Xbox One/Xbox Series X), you'll need to follow these steps:
+In order to scan for a console (PS3/PS4/PS5, Xbox 360/Xbox One/Xbox Series X|S, Nintendo Switch) or a mobile device (Android, iOS), you'll need to follow these steps:
 
-1. Open the `Settings.ini` file located at `%AppData%\Session-Sniffer\Settings.ini`.
-2. If not already done, set `<GUI_INTERFACE_SELECTION_AUTO_CONNECT>` to `False` value, so that it forces entering the "Capture Network Interface Selection" screen at script's startup.
-3. Enable the `<CAPTURE_ARP_SPOOFING>` setting by setting its value to `True`. (This setting allows you to view all currently connected external devices within your local network in the script's "Capture network interface selection" screen)
+1. Open the **Preferences** dialog (**Settings -> Preferences**).
+2. Select the **Launcher** tab and ensure **Auto Connect** is unchecked (set `GUI_INTERFACE_SELECTION_AUTO_CONNECT` to `False`), forcing the interface selection screen to appear at startup.
+3. Select the **Capture** tab and check **ARP Spoofing** (set `CAPTURE_ARP_SPOOFING` to `True`). (This allows you to view all currently connected external devices within your local network in the interface selection screen)
 4. Ensure that your console is currently running and **connected to internet through your PC's internet connection (Wired / Hotspot)**.
 5. Start the script and wait for it to enter the "Capture network interface selection" screen.
 6. Then, you'll need to identify the console's IP and MAC Address and select it accordingly.
