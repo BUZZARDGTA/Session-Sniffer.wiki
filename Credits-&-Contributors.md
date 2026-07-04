@@ -3,7 +3,7 @@
 - [@\_txshia\_](https://instagram.com/_txshia_) — Testings of the script on Xbox One console.  
 - @anonymous — Testings of the script on PS5 console.
 - @Rosalyn — Giving me the force and motivation.  
-- @Butters333 — Gived me new ideas for things to code:
+- @Butters333 — Gave me new ideas for things to code:
   - The ability to hide the date or time, allowing users to display only the elapsed time, date, time, or any combination of these columns, depending on their preference.
   - Support for displaying any IP lookup columns.
 
