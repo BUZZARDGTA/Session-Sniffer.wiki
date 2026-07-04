@@ -361,7 +361,7 @@ In order to scan for a console (PS3/PS4/PS5, Xbox 360/Xbox One/Xbox Series X|S, 
 2. Select the **Launcher** tab and ensure **Auto Connect** is unchecked (set `GUI_INTERFACE_SELECTION_AUTO_CONNECT` to `False`), forcing the interface selection screen to appear at startup.
 3. Select the **Capture** tab and check **ARP Spoofing** (set `CAPTURE_ARP_SPOOFING` to `True`). (This allows you to view all currently connected external devices within your local network in the interface selection screen)
 4. Ensure that your console is currently running and **connected to internet through your PC's internet connection (Wired / Hotspot)**.
-5. Start the script and wait for it to enter the "Capture network interface selection" screen.
+5. Launch the application and wait until the interface selection screen appears.
 6. Then, you'll need to identify the console's IP and MAC Address and select it accordingly.
 
 ## Resolving Country, City and ASN / ISP IP Lookup columns
