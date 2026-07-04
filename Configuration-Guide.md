@@ -44,7 +44,6 @@ For detailed explanations of each setting, **click to expand below:**
   Allowed values: `Stable, Pre-release`.  
   Default: `Stable`
 
-
 ### Capture Settings
 
 * **Interface Name** (INI: `CAPTURE_INTERFACE_NAME`)  
@@ -146,7 +145,6 @@ Enable this to hide those IPs; disable to see them in the session table.
   Exclude LLMNR (Link-Local Multicast Name Resolution) packets from capture (port 5355). These are Windows local network name resolution broadcasts unrelated to gaming sessions.  
   Default: `True`
 
-
 ### Session Settings
 
 * **Sessions Logging** (INI: `GUI_SESSIONS_LOGGING`)  
@@ -188,7 +186,6 @@ Enable this to hide those IPs; disable to see them in the session table.
   *Path: **Settings ➔ Preferences ➔ Session ➔ Disconnected Players***  
   Seconds of inactivity before a player is marked disconnected.  
   Default: `10`
-
 
 ### Columns Settings
 
@@ -232,7 +229,6 @@ Enable this to hide those IPs; disable to see them in the session table.
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Geo***  
   Append two-letter code to continent names.  
   Default: `True`
-
 
 ### Discord Settings
 
@@ -303,7 +299,6 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Columns shown in the disconnected-players webhook table.  
   Default: `('Usernames', 'IP Address', 'Country', 'Last Port', 'Packets', 'Session Time', 'Last Seen')`
 
-
 ### Web Server Settings
 
 * **Enable Web Server** (INI: `WEBSERVER_ENABLED`)  
@@ -330,7 +325,6 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   *Path: **Settings ➔ Preferences ➔ Web Server ➔ Authentication***  
   Optional HTTP Basic Auth password. Authentication is enabled only when both username and password are set.  
   Default: `None`
-
 
 ### Looky System Settings
 
@@ -444,8 +438,6 @@ By default, these lists are generated the first time the script runs:
 * Randomlist.ini: Highlights users in white while suppressing notifications about them.
 * Searchlist.ini: Highlights users in white and tracks whose IPs you are searching for.
 
-Throughout these INI files, any text following a `;` or `#` symbol is treated as a comment.  
-This allows you to add notes or explanations without affecting the script's functionality.
 
 You can create, import, export, and delete UserIP database files, as well as customize their settings and manage entries, directly within the application using the **UserIP Manager** (accessed via **Settings -> UserIP Manager** or by right-clicking any player in the table). These database files are stored inside the `UserIP Databases` directory in the script folder.
 
@@ -493,25 +485,9 @@ Specifies the duration (in seconds) for which the process (configured in the app
 
 ## UserIP Entries
 
-You need to list the entries under the `[UserIP]` section of the INI file in this format:  
-`<USERNAME>=<IP>`
+UserIP databases and the UserIP Manager support single IP addresses, IP ranges, and CIDR blocks:
 
-## Example UserIP file
+- **Single IP Address**: `<USERNAME>=<IP>` (e.g., `username=192.168.1.100`)
+- **IP Range**: `<USERNAME>=<IP_START>-<IP_END>` (e.g., `username=192.168.1.1-192.168.1.50`)
+- **CIDR Block**: `<USERNAME>=<SUBNET>/<MASK>` (e.g., `username=192.168.1.0/24`)
 
-```
-[Settings]
-ENABLED=True
-COLOR=RED
-LOG=True
-NOTIFICATIONS=True
-VOICE_NOTIFICATIONS=Male
-PROTECTION=Suspend_Process
-PROTECTION_PROCESS_PATH=C:\Program Files\Epic Games\GTAVEnhanced\GTA5_Enhanced.exe
-PROTECTION_RESTART_PROCESS_PATH=C:\Program Files\Epic Games\GTAVEnhanced\GTA5_Enhanced.exe
-PROTECTION_SUSPEND_PROCESS_MODE=8
-
-[UserIP]
-username1=0.0.0.0
-username2=127.0.0.1
-username3=255.255.255.255
-```
