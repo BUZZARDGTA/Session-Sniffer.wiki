@@ -191,12 +191,12 @@ Enable this to hide those IPs; disable to see them in the session table.
 * **Connected Shown Columns** (INI: `GUI_COLUMNS_CONNECTED_SHOWN`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Toggle Columns***  
   Columns shown in the connected-players table.  
-  Default: `('Packets', 'PPS', 'Min Packet Length', 'Avg Packet Length', 'Max Packet Length', 'Bandwidth', 'BPS', 'Hostname', 'Last Port', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')`
+  Default: `('Packets', 'PPS', 'Bandwidth', 'BPS', 'Hostname', 'Last Port', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')`
 
 * **Disconnected Shown Columns** (INI: `GUI_COLUMNS_DISCONNECTED_SHOWN`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Toggle Columns***  
   Columns shown in the disconnected-players table.  
-  Default: `('T. Session Time', 'Session Time', 'Packets', 'Min Packet Length', 'Avg Packet Length', 'Max Packet Length', 'Bandwidth', 'Hostname', 'Last Port', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')`
+  Default: `('T. Session Time', 'Session Time', 'Packets', 'Bandwidth', 'Hostname', 'Last Port', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')`
 
 * **Show Date** (INI: `GUI_COLUMNS_DATETIME_SHOW_DATE`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Datetime***  
