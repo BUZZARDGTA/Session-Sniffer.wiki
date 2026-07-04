@@ -28,7 +28,7 @@
 
 - You can check a player's country if they have publicly shared it on their Rockstar Games Social Club profile.
   To do so, visit: [https://socialclub.rockstargames.com/member/Player_Username/](https://socialclub.rockstargames.com/member/Player_Username/) and replace `Player_Username` with their actual username.
-- You can sort the connected player list by **PPS** (Packets Per Second) or **PPM** (Packets Per Minute), then spectate them using **TV** or lock onto them with the **Orbital Cannon's auto-targeting** feature.  
-  If their **PPS** value increases while being spectated or targeted, it confirms which IP belongs to them.  
-  The same principle applies if you're simply near them in-game — their PPS value will spike due to increased data exchange.  
-  **Note:** This method is not foolproof and requires some experience to interpret the data correctly and use it effectively.
+- You can identify a specific player's IP by spectating them (using **TV** or the **Orbital Cannon**) or by physically approaching them in-game.  
+  Because the game sends more data to render players who are near you or being spectated, their network traffic will reliably spike.  
+  - **Automated Method (Recommended):** If you have the **GTA5** Feature Set enabled, navigate to **Toolbar ➔ GTA5 ➔ Player Resolver** and use the **Player Identifier** tab. It will automatically baseline the session's traffic and detect these spikes for you.
+  - **Manual Method:** Sort the connected players list by **PPS** (Packets Per Second) and watch for the value to jump when you spectate or approach the target. *(Note: This manual method requires some experience to interpret the data correctly).*

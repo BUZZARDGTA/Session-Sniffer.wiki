@@ -70,6 +70,7 @@ For detailed explanations of each setting, **click to expand below:**
   - **GTA5**: Unlocks exclusive features for Grand Theft Auto V, including:
     - **Session Host Detection**: Automatically detects and highlights the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ Session ➔ Session Host Detection**)*
     - **Player Username Resolver**: Connects to the Looky System API to automatically look up and display in-game Rockstar usernames for player IPs in the table. *(Enable path: **Settings ➔ Preferences ➔ Looky System ➔ Auto-resolve Usernames**)*  
+    - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ GTA5 ➔ Player Resolver**) containing a High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
   Allowed values: `None, GTA5`.  
   Default: `None`
 
