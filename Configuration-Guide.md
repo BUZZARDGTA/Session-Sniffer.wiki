@@ -77,7 +77,7 @@ Valid values include any number greater than or equal to 3.
 
 * `<CAPTURE_PREPEND_CUSTOM_CAPTURE_FILTER>`  
 **For advanced users**; Allows you to specify a custom BPF capture filter that will be prepended to the script’s internal one.  
-Learn more: [Wireshark Capture Filters (BPF)](https://wiki.wireshark.org/CaptureFilters)
+Learn more: [BPF Syntax Reference](https://www.tcpdump.org/manpages/pcap-filter.7.html)
 
 * `<GUI_INTERFACE_SELECTION_AUTO_CONNECT>`  
 Allows you to skip the network interface selection by automatically  
