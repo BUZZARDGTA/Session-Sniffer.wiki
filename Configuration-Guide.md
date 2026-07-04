@@ -350,8 +350,8 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 ## Scan through a VPN
 
-When using a VPN, make sure that you scan from your actual VPN interface.  
-Additionally, ensure that in the preferences dialog (**Settings -> Preferences -> Launcher**), the **Auto Connect** option is unchecked (set `GUI_INTERFACE_SELECTION_AUTO_CONNECT` to `False`).
+When using a VPN, ensure you select your VPN's specific network interface for scanning.  
+You must also uncheck **Auto Connect** in the preferences dialog (**Settings ➔ Preferences ➔ Launcher**) so you can manually select the correct interface at startup.
 
 ## Scan for a console or mobile device
 
@@ -360,27 +360,27 @@ In order to scan for a console (PS3/PS4/PS5, Xbox 360/Xbox One/Xbox Series X|S, 
 1. Open the **Preferences** dialog (**Settings -> Preferences**).
 2. Select the **Launcher** tab and ensure **Auto Connect** is unchecked (set `GUI_INTERFACE_SELECTION_AUTO_CONNECT` to `False`), forcing the interface selection screen to appear at startup.
 3. Select the **Capture** tab and check **ARP Spoofing** (set `CAPTURE_ARP_SPOOFING` to `True`). (This allows you to view all currently connected external devices within your local network in the interface selection screen)
-4. Ensure that your console is currently running and **connected to internet through your PC's internet connection (Wired / Hotspot)**.
+4. Ensure your console is turned on and **connected to the internet through your PC's connection (Wired / Hotspot)**.
 5. Launch the application and wait until the interface selection screen appears.
-6. Then, you'll need to identify the console's IP and MAC Address and select it accordingly.
+6. Identify the console's IP and MAC address in the list and select it.
 
 ## Resolving Country, City and ASN / ISP IP Lookup columns
 
-The script relies on the free [MaxMind’s GeoLite2 databases](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data) to resolve this information.  
-Upon startup, it automatically attempts to check for updates and downloads the latest version from the [PrxyHunter/GeoLite2](https://github.com/PrxyHunter/GeoLite2) repository.
+The application uses the free [MaxMind GeoLite2 databases](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data) to resolve this information.  
+Upon startup, it automatically checks for updates and downloads the latest versions from the [PrxyHunter/GeoLite2](https://github.com/PrxyHunter/GeoLite2) repository.
 
-In the event that this repository is deleted, you will need to manually download the following MaxMind GeoLite2 databases: `GeoLite2-ASN.mmdb`, `GeoLite2-City.mmdb` and `GeoLite2-Country.mmdb`.  
-You can obtain copies of these databases by signing up for GeoLite2 on the [MaxMind](https://www.maxmind.com/) official website and downloading them from there.  
-Then you will need to place the database files into the existing `GeoLite2 Databases` folder within the script's directory.
+If this repository becomes unavailable, you must manually download the following databases: `GeoLite2-ASN.mmdb`, `GeoLite2-City.mmdb`, and `GeoLite2-Country.mmdb`.  
+To do this, sign up for a free GeoLite2 account on the official [MaxMind](https://www.maxmind.com/) website.  
+Once downloaded, place the files into the `GeoLite2 Databases` folder within the application directory.
 
-Please note that I am not allowed to publicly distribute their databases in my project due to their strict [license](https://www.maxmind.com/en/site-license-overview).  
-You must obtain it directly from [MaxMind](https://www.maxmind.com/) website.
+> [!NOTE]
+> MaxMind's strict [license](https://www.maxmind.com/en/site-license-overview) prevents public distribution of these databases, so they must be obtained directly from their website.
 
 ## Resolving other IP Lookup columns
 
-The script relies on the free [IP-API website](https://ip-api.com/) to resolve this information.  
-No action is required, as the script handles this process seamlessly.  
-It allows up to 1500 IP resolutions per minute.
+The application uses the free [IP-API service](https://ip-api.com/) to resolve this information.  
+No configuration is required; this process is handled automatically in the background.  
+The service allows up to 1,500 IP resolutions per minute.
 
 # Looky System Configuration
 
