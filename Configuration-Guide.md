@@ -91,6 +91,11 @@ Under heavy traffic the sniffer will keep falling further behind real time,
 showing outdated player data and missing live connections until traffic subsides or you restart manually.  
   Default: `3`
 
+* **PS3 Name Resolver** (INI: `CAPTURE_PS3_NAME_RESOLVER`)  
+  *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
+  Extract and resolve PSN usernames directly from PS3 game packet payloads and display them in the Usernames column.  
+  Default: `False`
+
 * **Third-Party Providers** (INI: `CAPTURE_BLOCK_THIRD_PARTY_SERVERS`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   Select which third-party server IP ranges to exclude from capture.  
@@ -147,9 +152,20 @@ Enable this to hide those IPs; disable to see them in the session table.
 ### Session Settings
 
 * **Sessions Logging** (INI: `GUI_SESSIONS_LOGGING`)  
-  *Path: **Settings ➔ Preferences ➔ Session ➔ General***  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Sessions Logging***  
   Log session data to the `%LocalAppData%\Session-Sniffer\Logging\Sessions\` folder.  
   Default: `True`
+
+* **Delete Empty Files** (INI: `GUI_SESSIONS_LOGGING_DELETE_EMPTY_FILES`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Sessions Logging***  
+  Automatically delete session log files with no players found.  
+  Default: `False`
+
+* **Delete Empty Folders** (INI: `GUI_SESSIONS_LOGGING_DELETE_EMPTY_FOLDERS`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Sessions Logging***  
+  Automatically delete empty year, month, or day log folders.  
+  Default: `False`
+
 
 * **Reset Ports on Rejoins** (INI: `GUI_RESET_PORTS_ON_REJOINS`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ General***  
