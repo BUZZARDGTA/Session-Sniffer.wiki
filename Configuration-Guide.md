@@ -356,7 +356,7 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Game Version** (INI: `LOOKY_GAME_VERSION`)  
   *Path: **Settings ➔ Preferences ➔ Looky System ➔ General***  
-  Version filter applied to all Looky System API queries. Affects both background auto-resolve and manual Looky System Lookup.  
+  Version filter applied to Looky System database queries (background auto-resolve and manual lookups). Crawler requests automatically target the active running game edition.  
   Allowed values: `Both, Legacy, Enhanced`.  
   Default: `Both`
 
@@ -431,7 +431,7 @@ Looky System is tailored for GTA Online and is only active when the GTA5 Feature
 
 ### 3. Adjust Additional Options
 * **Auto-resolve Usernames**: Keep this checked to automatically look up player names in the background when their IP is detected and display them in the sniffer's **Usernames** column.
-* **Game Version**: Customize if you want to query both, legacy, or enhanced game client databases.
+* **Game Version**: Customize whether to query **Both** (recommended default), **Legacy**, or **Enhanced** database records for username lookups. (Crawler bot requests automatically detect and target the actively running game edition).
 
 ### 4. Save and Apply
 * Click **Save** to save and apply the configuration.
