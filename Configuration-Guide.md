@@ -356,7 +356,7 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Game Version** (INI: `LOOKY_GAME_VERSION`)  
   *Path: **Settings ➔ Preferences ➔ Looky System ➔ General***  
-  Version filter applied to all Looky System API queries (auto-resolve, manual lookups, and crawler requests) across Legacy and Enhanced.  
+  Version filter applied to all Looky System API queries. Affects both background auto-resolve and manual Looky System Lookup.  
   Allowed values: `Both, Legacy, Enhanced`.  
   Default: `Both`
 
@@ -402,7 +402,7 @@ The service allows up to 1,500 IP resolutions per minute.
 
 # Looky System Configuration
 
-Looky System is a paid third-party IP-to-player lookup service that enables automatic GTA Online (PC) username resolution in Session Sniffer across both GTA V Legacy and Enhanced.
+Looky System is a paid third-party IP-to-player lookup service that enables automatic GTA Online (PC) username resolution in Session Sniffer.
 
 ---
 
@@ -431,7 +431,7 @@ Looky System is tailored for GTA Online and is only active when the GTA5 Feature
 
 ### 3. Adjust Additional Options
 * **Auto-resolve Usernames**: Keep this checked to automatically look up player names in the background when their IP is detected and display them in the sniffer's **Usernames** column.
-* **Game Version**: Customize whether to query **Both** (recommended default), **Legacy**, or **Enhanced** game client databases for auto-resolving usernames, manual lookups, and crawler requests.
+* **Game Version**: Customize if you want to query both, legacy, or enhanced game client databases.
 
 ### 4. Save and Apply
 * Click **Save** to save and apply the configuration.
