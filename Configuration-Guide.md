@@ -384,8 +384,8 @@ In order to scan for a console (PS3/PS4/PS5, Xbox 360/Xbox One/Xbox Series X|S, 
 
 ## Resolving Country, City and ASN / ISP IP Lookup columns
 
-The application uses the free [MaxMind GeoLite2 databases](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data) to resolve this information.  
-Upon startup, it automatically checks for updates and downloads the latest versions from the [PrxyHunter/GeoLite2](https://github.com/PrxyHunter/GeoLite2) repository.
+The application uses the free [MaxMind GeoLite2 databases](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data/) to resolve this information.  
+Upon startup, it automatically checks for updates and downloads the latest versions from the [P3TERX/GeoLite.mmdb](https://github.com/P3TERX/GeoLite.mmdb) repository.
 
 If this repository becomes unavailable, you must manually download the following databases: `GeoLite2-ASN.mmdb`, `GeoLite2-City.mmdb`, and `GeoLite2-Country.mmdb`.  
 To do this, sign up for a free GeoLite2 account on the official [MaxMind](https://www.maxmind.com/) website.  
@@ -442,7 +442,7 @@ Looky System is tailored for GTA Online and is only active when the GTA5 Feature
 
 A UserIP database tracks users by linking their in-game usernames to their IP addresses.
 
-In earlier versions, the script used a single database, `Blacklist.ini, for blacklisting users.  
+In earlier versions, the script used a single database, `Blacklist.ini`, for blacklisting users.  
 Since [v1.1.8](https://github.com/BUZZARDGTA/Session-Sniffer/releases/tag/v1.1.8), you can create multiple lists with custom behaviors to better suit your needs.
 
 By default, these lists are generated the first time the script runs:
