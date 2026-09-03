@@ -74,6 +74,13 @@ For detailed explanations of each setting, **click to expand below:**
   Allowed values: `None, GTA5`.  
   Default: `None`
 
+* **Exclusive GTA5 Process Traffic** (INI: `CAPTURE_FILTER_EXCLUSIVE_GTA5_PROCESS`)  
+  *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
+  When the GTA5 feature set is active and running locally on this PC, restrict the packet sniffer to only capture network traffic belonging directly to the detected GTA5 process PID by matching its active local UDP socket ports.  
+  All background noise and other applications on your computer (such as Discord, browsers, Steam, or other games) will be completely ignored.  
+  When GTA5 is not running, no player traffic is captured until GTA5 is launched.  
+  Default: `True`
+
 * **Overflow Timer** (INI: `CAPTURE_OVERFLOW_TIMER`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
   When the capture falls behind real time (e.g. during a sudden spike of incoming packets),
