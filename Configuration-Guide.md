@@ -97,7 +97,7 @@ Under heavy traffic the sniffer will keep falling further behind real time,
 showing outdated player data and missing live connections until traffic subsides or you restart manually.  
   Default: `3`
 
-* **PS3 PSN Name Resolver** (INI: `CAPTURE_PS3_PSN_NAME_RESOLVER`)  
+* **PS3 PSN Resolver** (INI: `CAPTURE_PS3_PSN_RESOLVER`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
   Extract and resolve PSN usernames directly from PS3 game packet payloads and display them in the Usernames column.  
   Note: This feature only works on select PS3 games that broadcast unencrypted PSN usernames in their network packet payloads (such as *Grand Theft Auto IV*, *Minecraft: PlayStation®3 Edition*, *Payday 2*, *Red Dead Redemption*, and *Sniper Elite 3*).  
