@@ -74,9 +74,9 @@ For detailed explanations of each setting, **click to expand below:**
   Allowed values: `None, GTA5`.  
   Default: `None`
 
-* **Exclusive GTA5 Process Traffic** (INI: `CAPTURE_FILTER_EXCLUSIVE_GTA5_PROCESS`)  
+* **Exclusive Game Process Traffic** (INI: `CAPTURE_FILTER_EXCLUSIVE_GAME_PROCESS`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
-  When the GTA5 feature set is active and running locally on this PC, restrict the packet sniffer to only capture network traffic belonging directly to the detected GTA5 process PID by matching its active local UDP socket ports. Supports both GTA V Legacy (`GTA5.exe`) and Enhanced (`GTA5_Enhanced.exe`). All background noise and other applications on your computer (such as Discord, browsers, Steam, or other games) will be completely ignored. When GTA5 is not running locally, no player traffic is captured until GTA5 is launched.  
+  When running locally on this PC, restrict the packet sniffer to only capture network traffic belonging directly to the detected running supported PC game process by matching its active local UDP socket ports. Supports all officially tested PC games (e.g. GTA V Legacy & Enhanced, Call of Duty, Borderlands, Red Dead Online, Elden Ring, Payday 2, Monster Hunter, and more). All background noise and other applications on your computer (such as Discord, browsers, Steam, or other software) will be completely ignored. When no supported game is running locally, no player traffic is captured until a game is launched.  
   *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing or a secondary adapter), external process socket inspection is not possible, so this restriction is automatically bypassed.  
   Default: `True`
 
