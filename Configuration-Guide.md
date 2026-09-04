@@ -76,9 +76,8 @@ For detailed explanations of each setting, **click to expand below:**
 
 * **Exclusive GTA5 Process Traffic** (INI: `CAPTURE_FILTER_EXCLUSIVE_GTA5_PROCESS`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
-  When the GTA5 feature set is active and running locally on this PC, restrict the packet sniffer to only capture network traffic belonging directly to the detected GTA5 process PID by matching its active local UDP socket ports.  
-  All background noise and other applications on your computer (such as Discord, browsers, Steam, or other games) will be completely ignored.  
-  When GTA5 is not running, no player traffic is captured until GTA5 is launched.  
+  When the GTA5 feature set is active and running locally on this PC, restrict the packet sniffer to only capture network traffic belonging directly to the detected GTA5 process PID by matching its active local UDP socket ports. Supports both GTA V Legacy (`GTA5.exe`) and Enhanced (`GTA5_Enhanced.exe`). All background noise and other applications on your computer (such as Discord, browsers, Steam, or other games) will be completely ignored. When GTA5 is not running locally, no player traffic is captured until GTA5 is launched.  
+  *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing or a secondary adapter), external process socket inspection is not possible, so this restriction is automatically bypassed.  
   Default: `True`
 
 * **Overflow Timer** (INI: `CAPTURE_OVERFLOW_TIMER`)  
@@ -363,7 +362,8 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Restrict to GTA5 Process** (INI: `LOOKY_EXCLUSIVE_GTA5_PROCESS`)  
   *Path: **Settings ➔ Preferences ➔ Looky System ➔ General***  
-  Only perform Looky System auto-resolve queries when the GTA5 process is actively detected, and restrict lookups exclusively to player IP addresses communicating with the GTA5 process. When disabled, queries run continuously regardless of GTA5 process status and include all captured non-third-party player IPs.  
+  Only perform Looky System auto-resolve queries when the GTA5 process is actively detected on this PC (Legacy `GTA5.exe` or Enhanced `GTA5_Enhanced.exe`), and restrict lookups exclusively to player IP addresses communicating with the GTA5 process.  
+  *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing), external process inspection is not possible, so this restriction is automatically bypassed and queries run for all captured non-third-party player IPs.  
   Default: `True`
 
 * **Game Version** (INI: `LOOKY_GAME_VERSION`)  
