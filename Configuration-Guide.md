@@ -175,9 +175,9 @@ Enable this to hide those IPs; disable to see them in the session table.
   Default: `False`
 
 
-* **Reset Ports on Rejoins** (INI: `GUI_RESET_PORTS_ON_REJOINS`)  
+* **Reset Player Ports on Rejoin** (INI: `GUI_RESET_PORTS_ON_REJOINS`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ General***  
-  Clear recorded ports when a player rejoins.  
+  Clear recorded player ports when a player rejoins the session.  
   Default: `True`
 
 * **Session Host Detection** (INI: `GUI_SESSION_HOST_DETECTION`)  
@@ -194,6 +194,11 @@ Enable this to hide those IPs; disable to see them in the session table.
   *Path: **Settings ➔ Preferences ➔ Session ➔ Rate Graph***  
   Maximum number of seconds of rate history stored for the Rate Graph. Determines how far back in time you can scroll.  
   Default: `3600`
+
+* **Direct Ping (Fast)** (INI: `PINGER_LOCAL`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Player Pinging***  
+  Choose whether to send ping requests directly from your PC or through third-party web servers. Direct Ping provides significantly faster response times with no third-party rate limits, but your public IP may be visible to the target. When disabled, ping requests are routed through external servers to help hide your IP, but may be slower and subject to server rate limits or downtime.  
+  Default: `True`
 
 * **Connected Rows Per Page** (INI: `GUI_CONNECTED_TABLE_ROWS_PER_PAGE`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Pagination***  
@@ -356,9 +361,9 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Master toggle for all Looky System features. Disabling this prevents any Looky System API calls.  
   Default: `True`
 
-* **Auto-resolve Usernames** (INI: `LOOKY_AUTO_RESOLVE`)  
+* **Restrict to GTA5 Process** (INI: `LOOKY_EXCLUSIVE_GTA5_PROCESS`)  
   *Path: **Settings ➔ Preferences ➔ Looky System ➔ General***  
-  Continuously resolve player usernames via Looky System in the background and display them in the Usernames column.  
+  Only perform Looky System auto-resolve queries when the GTA5 process is actively detected, and restrict lookups exclusively to player IP addresses communicating with the GTA5 process. When disabled, queries run continuously regardless of GTA5 process status and include all captured non-third-party player IPs.  
   Default: `True`
 
 * **Game Version** (INI: `LOOKY_GAME_VERSION`)  
