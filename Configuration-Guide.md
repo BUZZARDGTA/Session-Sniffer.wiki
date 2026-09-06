@@ -71,14 +71,16 @@ For detailed explanations of each setting, **click to expand below:**
     - **Session Host Detection**: Automatically detects and highlights the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ Session ➔ Session Host Detection**)*
     - **Player Username Resolver**: Connects to the Looky System API to automatically look up and display in-game Rockstar usernames for player IPs in the table. *(Enable path: **Settings ➔ Preferences ➔ Looky System ➔ Auto-resolve Usernames**)*  
     - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ GTA5 ➔ Player Resolver**) containing a High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
-  Allowed values: `None, GTA5`.  
+  - **Toxic Commando**: Unlocks features for John Carpenter's Toxic Commando, including:
+    - **Session Host Detection**: Automatically detects and highlights the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ Session ➔ Session Host Detection**)*
+  Allowed values: `None, GTA5, Toxic Commando`.  
   Default: `None`
 
-* **Exclusive Game Process Traffic** (INI: `CAPTURE_FILTER_EXCLUSIVE_GAME_PROCESS`)  
+* **Exclusive Process PID** (INI: `CAPTURE_FILTER_PROCESS_PID`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
-  When running locally on this PC, restrict the packet sniffer to only capture network traffic belonging directly to the detected running supported PC game process by matching its active local UDP socket ports. Supports all officially tested PC games (e.g. GTA V Legacy & Enhanced, Call of Duty, Borderlands, Red Dead Online, Elden Ring, Payday 2, Monster Hunter, and more). All background noise and other applications on your computer (such as Discord, browsers, Steam, or other software) will be completely ignored. When no supported game is running locally, no player traffic is captured until a game is launched.  
+  When running locally on this PC, restrict the packet sniffer to only capture network traffic belonging directly to the specified Process ID (PID) by matching its active local UDP socket ports. You can also pick a process or enter a PID via **Capture ➔ Target Process (PID)...** in the menu bar. All background noise and other applications on your computer will be completely ignored. When set to `Disabled` (0), the sniffer captures all local UDP traffic. When set to a PID (> 0), only traffic for that PID is captured (when not running or no open UDP sockets, no player traffic is captured).  
   *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing or a secondary adapter), external process socket inspection is not possible, so this restriction is automatically bypassed.  
-  Default: `True`
+  Default: `Disabled (0)`
 
 * **Overflow Timer** (INI: `CAPTURE_OVERFLOW_TIMER`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
@@ -181,7 +183,7 @@ Enable this to hide those IPs; disable to see them in the session table.
 
 * **Session Host Detection** (INI: `GUI_SESSION_HOST_DETECTION`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ General***  
-  Detect and highlight the session host in the connected-players table (GTA5 feature set only).  
+  Detect and highlight the session host in the connected-players table (supported feature sets only).  
   Default: `True`
 
 * **Rate Graph Always on Top** (INI: `GUI_RATE_GRAPH_ALWAYS_ON_TOP`)  
