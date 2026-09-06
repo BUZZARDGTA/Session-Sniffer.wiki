@@ -30,5 +30,5 @@
   To do so, visit: [https://socialclub.rockstargames.com/member/Player_Username/](https://socialclub.rockstargames.com/member/Player_Username/) and replace `Player_Username` with their actual username.
 - You can identify a specific player's IP by spectating them (using **TV** or the **Orbital Cannon**) or by physically approaching them in-game.  
   Because the game sends more data to render players who are near you or being spectated, their network traffic will reliably spike.  
-  - **Automated Method (Recommended):** If you have the **GTA5** Feature Set enabled, navigate to **Toolbar ➔ GTA5 ➔ Player Resolver** and use the **Player Identifier** tab. It will automatically baseline the session's traffic and detect these spikes for you.
+  - **Automated Method (Recommended):** If you have the **GTA V** or **RDR2** Feature Set enabled, navigate to **Toolbar ➔ GTA V / RDR2 ➔ Player Resolver** and use the **Player Identifier** tab. It will automatically baseline the session's traffic and detect these spikes for you.
   - **Manual Method:** Sort the connected players list by **PPS** (Packets Per Second) and watch for the value to jump when you spectate or approach the target. *(Note: This manual method requires some experience to interpret the data correctly).*

@@ -66,14 +66,18 @@ For detailed explanations of each setting, **click to expand below:**
 
 * **Feature Set** (INI: `CAPTURE_FEATURE_SET`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
-  Unlock specific tools and exclusive features tailored for the selected software/game.
-  - **GTA5**: Unlocks exclusive features for Grand Theft Auto V, including:
+  - **GTA V**: Unlocks exclusive features for Grand Theft Auto V, including:
     - **Session Host Detection**: Automatically detects and highlights the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ Session ➔ Session Host Detection**)*
     - **Player Username Resolver**: Connects to the Looky System API to automatically look up and display in-game Rockstar usernames for player IPs in the table. *(Enable path: **Settings ➔ Preferences ➔ Looky System ➔ Auto-resolve Usernames**)*  
-    - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ GTA5 ➔ Player Resolver**) containing a High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
+    - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ GTA V ➔ Player Resolver**) containing a High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
+    - **Solo Public Session**: Suspend the GTA V process for ~8 seconds to force a private public lobby. *(Available via **Toolbar ➔ GTA V ➔ GTA5 Process ➔ Solo Public Session**)*
+  - **RDR2**: Unlocks features for Red Dead Redemption 2, including:
+    - **Session Host Detection**: Automatically detects and highlights the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ Session ➔ Session Host Detection**)*
+    - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ RDR2 ➔ Player Resolver**) containing a High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
+    - **Solo Public Session**: Suspend the RDR2 process for ~8 seconds to force a private public lobby. *(Available via **Toolbar ➔ RDR2 ➔ RDR2 Process ➔ Solo Public Session**)*
   - **Toxic Commando**: Unlocks features for John Carpenter's Toxic Commando, including:
     - **Session Host Detection**: Automatically detects and highlights the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ Session ➔ Session Host Detection**)*
-  Allowed values: `None, GTA5, Toxic Commando`.  
+  Allowed values: `None, GTA V, RDR2, Toxic Commando`.  
   Default: `None`
 
 * **Exclusive Process PID** (INI: `CAPTURE_FILTER_PROCESS_PID`)  
@@ -108,7 +112,7 @@ showing outdated player data and missing live connections until traffic subsides
 * **Third-Party Providers** (INI: `CAPTURE_BLOCK_THIRD_PARTY_SERVERS`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   Select which third-party server IP ranges to exclude from capture.  
-  Default: `('AKAMAI_CONNECTED_CLOUD', 'AMAZON', 'BATTLEYE', 'CLOUDFLARE', 'COMNET_INTERNATIONAL_BV', 'COMVIVE_SERVIDORES', 'DEMONWARE', 'DIMENSION_DATA', 'DISCORD', 'EA', 'FRIEND_IT', 'G_CORE_LABS', 'GOOGLE_LLC', 'I3D_NET', 'LATITUDE_SH', 'LEVEL_3_PARENT', 'LIMESTONE_NETWORKS', 'MICROSOFT', 'OVH', 'PLAYSTATION_SONY', 'RUSTDESK', 'SERVERS_COM', 'TAKETWO_INTERACTIVE', 'TELLAS_GREECE', 'TENCENT', 'THE_CONSTANT_COMPANY', 'SEFLOW', 'UK_MINISTRY_OF_DEFENCE', 'US_DEPARTMENT_OF_DEFENSE', 'VALVE', 'ZENLAYER')`
+  Default: `('AKAMAI_CONNECTED_CLOUD', 'AMAZON', 'BATTLEYE', 'CLOUDFLARE', 'COMNET_INTERNATIONAL_BV', 'COMVIVE_SERVIDORES', 'DEMONWARE', 'DIMENSION_DATA', 'DISCORD', 'EA', 'FRIEND_IT', 'G_CORE_LABS', 'GOOGLE_LLC', 'I3D_NET', 'LATITUDE_SH', 'LEVEL_3_PARENT', 'LIMESTONE_NETWORKS', 'MICROSOFT', 'OVH', 'PLAYSTATION_SONY', 'RUSTDESK', 'SERVERS_COM', 'TAKETWO_INTERACTIVE', 'TELLAS_GREECE', 'TENCENT', 'THE_CONSTANT_COMPANY', 'SEFLOW', 'UK_MINISTRY_OF_DEFENCE', 'UNITY_TECHNOLOGIES_APS', 'US_DEPARTMENT_OF_DEFENSE', 'VALVE', 'ZENLAYER')`
 
 * **Custom Blocklist (IPs / Ranges)** (INI: `CAPTURE_BLOCKED_IPS`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
@@ -432,10 +436,10 @@ To use the Looky System integration, you need a valid Bearer Token (API Key):
 
 To configure and enable Looky System:
 
-### 1. Enable the GTA5 Feature Set
-Looky System is tailored for GTA Online and is only active when the GTA5 Feature Set is enabled.
+### 1. Enable the GTA V Feature Set
+Looky System is tailored for GTA Online and is only active when the GTA V Feature Set is enabled.
 * Go to **Settings ➔ Capture**.
-* Under the **General** group, change **Feature Set** to `GTA5`.
+* Under the **General** group, change **Feature Set** to `GTA V`.
 
 ### 2. Enter your API Key
 * Go to the **Looky System** tab in the Settings dialog.
