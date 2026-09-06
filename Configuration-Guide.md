@@ -75,9 +75,7 @@ For detailed explanations of each setting, **click to expand below:**
     - **Session Host Detection**: Automatically detects and highlights the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ Session ➔ Session Host Detection**)*
     - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ RDR2 ➔ Player Resolver**) containing a High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
     - **Solo Public Session**: Suspend the RDR2 process for ~8 seconds to force a private public lobby. *(Available via **Toolbar ➔ RDR2 ➔ RDR2 Process ➔ Solo Public Session**)*
-  - **Toxic Commando**: Unlocks features for John Carpenter's Toxic Commando, including:
-    - **Session Host Detection**: Automatically detects and highlights the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ Session ➔ Session Host Detection**)*
-  Allowed values: `None, GTA V, RDR2, Toxic Commando`.  
+  Allowed values: `None, GTA V, RDR2`.  
   Default: `None`
 
 * **Exclusive Process PID** (INI: `CAPTURE_FILTER_PROCESS_PID`)  
