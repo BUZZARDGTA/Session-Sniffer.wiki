@@ -21,5 +21,5 @@
 
 The following tools were essential during development, testing, or validation of various features:
 
-- [**Npcap**](https://npcap.com/) — Packet capture driver required for raw packet inspection and low‑level network operations.
+- [**Npcap**](https://npcap.com/) & [**libpcap**](https://www.tcpdump.org/) — Packet capture libraries required for raw packet inspection and low‑level network operations on Windows and Linux.
 - [**Wireshark**](https://www.wireshark.org/) — Utilizing their `manuf` database for MAC address manufacturer resolution.
