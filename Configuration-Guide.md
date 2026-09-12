@@ -414,7 +414,6 @@ Disconnect your console from any current internet connection, then connect it to
    - Check the **Vendor Name** column to easily identify your console:
      - **Sony Interactive Entertainment Inc.** for PlayStation
      - **Microsoft Corporation** for Xbox
-     - **Nintendo Co., Ltd.** for Nintendo Switch
    - If vendor names are not shown or you are unsure, cross-reference the table's **IP Address** and **MAC Address** with the network settings on your console.
 4. Select the matching row and click **Start Capture** (or double-click the row).
 
@@ -432,7 +431,7 @@ Use this method if your console or mobile device connects independently to the s
 4. If your device does not appear in the list right away, click the **Refresh ARP** button next to the options to sweep and ping your local network for active devices.
 5. Identify your console or mobile device in the table:
    - Look for rows labeled **Neighbour** in the **Type** column.
-   - Check the **Vendor Name** column (**Sony Interactive Entertainment Inc.** for PlayStation, **Microsoft Corporation** for Xbox, **Nintendo Co., Ltd.** for Nintendo Switch).
+   - Check the **Vendor Name** column (**Sony Interactive Entertainment Inc.** for PlayStation, **Microsoft Corporation** for Xbox).
    - If needed, cross-reference the **IP Address** and **MAC Address** with the network settings on your console.
 6. Select its row and click **Start Capture** (or double-click the device entry).
 
