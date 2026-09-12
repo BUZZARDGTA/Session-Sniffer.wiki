@@ -60,7 +60,7 @@ For detailed explanations of each setting, **click to expand below:**
   Default: `None`
 
 * **ARP Spoofing** (INI: `CAPTURE_ARP_SPOOFING`)  
-  *Path: **Settings ➔ Preferences ➔ Capture ➔ Interface***  
+  *Path: **Network Interface Selection ➔ Enable ARP Spoofing***  
   Enable ARP spoofing for packet interception.  
   Default: `False`
 
@@ -391,12 +391,17 @@ You must also uncheck **Auto Connect** in the preferences dialog (**Settings ➔
 
 In order to scan for a console (PS3/PS4/PS5, Xbox 360/Xbox One/Xbox Series X|S, Nintendo Switch) or a mobile device (Android, iOS), you'll need to follow these steps:
 
-1. Open the **Preferences** dialog (**Settings -> Preferences**).
-2. Select the **Launcher** tab and ensure **Auto Connect** is unchecked (set `GUI_INTERFACE_SELECTION_AUTO_CONNECT` to `False`), forcing the interface selection screen to appear at startup.
-3. Select the **Capture** tab and check **ARP Spoofing** (set `CAPTURE_ARP_SPOOFING` to `True`). (This allows you to view all currently connected external devices within your local network in the interface selection screen)
-4. Ensure your console is turned on and **connected to the internet through your PC's connection (Wired / Hotspot)**.
-5. Launch the application and wait until the interface selection screen appears.
-6. Identify the console's IP and MAC address in the list and select it.
+1. Turn on your console or mobile device and make sure it is connected to the same Wi-Fi network or router as your PC.
+2. Open the network interface selection screen:
+   - When launching Session Sniffer, this screen will appear automatically (unless you previously enabled **Remember Interface** / **Auto Connect**).
+   - If the application is already running or has automatically connected to an interface, you can open it at any time from the toolbar via **Capture ➔ Change Interface**.
+3. At the bottom of the interface selection screen, check the **Enable ARP Spoofing** option. (This allows you to view connected external devices on your local network, and automatically unchecks *Hide Neighbours*).
+4. If your device does not appear in the list right away, click the **Refresh ARP** button next to the options to sweep and ping your local network for active devices.
+5. Identify your console or mobile device in the table by its IP address, MAC address, or vendor name, and select its row.
+6. Click **Start Capture** (or double-click the device entry in the list) to begin capturing network traffic.
+
+> [!NOTE]
+> If your console or mobile device is connected directly through your PC via Windows Mobile Hotspot or a shared network cable (Internet Connection Sharing / Bridged connection), **do not enable ARP Spoofing**. In that setup, all traffic already routes through your PC, so you should simply select that Hotspot or bridge network adapter directly from the interface list without ARP spoofing enabled.
 
 ## Resolving Country, City and ASN / ISP IP Lookup columns
 
