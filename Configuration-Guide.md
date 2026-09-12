@@ -392,17 +392,31 @@ When using a VPN, ensure you select your VPN's specific network interface for sc
 
 In order to scan a console (PS3/PS4/PS5, Xbox 360/Xbox One/Xbox Series X|S, Nintendo Switch) or a mobile device (Android, iOS), choose the method below that matches how your device connects to the internet:
 
-### Method 1: Shared PC Connection (Mobile Hotspot or Network Cable) — Recommended
+### Method 1: Shared PC Connection (Mobile Hotspot or Ethernet Cable) — Recommended
 
 Use this method if your console or mobile device connects to the internet directly through your PC (via Windows Mobile Hotspot or an Ethernet cable connected to your PC). Because all traffic already routes through your PC, ARP spoofing is not needed.
 
-1. Connect your console or mobile device to your PC's **Mobile Hotspot** or shared Ethernet port.
-2. Open the network interface selection screen:
+#### Step 1: Share your PC's internet connection
+You can do this using either an Ethernet cable or Wi-Fi (choose one):
+- **Ethernet Cable**: Connect an Ethernet cable between your PC and your console. (See this [video tutorial demonstrating the setup](https://www.youtube.com/watch?v=HjILE_bnl0E)).
+- **Wi-Fi Hotspot**: Enable the **Mobile hotspot** feature in Windows Settings to share your PC's internet connection wirelessly.
+
+#### Step 2: Connect the console to the shared network
+Disconnect your console from any current internet connection, then connect it to the network you just created—either the PC's Wi-Fi hotspot or via the Ethernet cable connected to your PC.
+
+#### Step 3: Launch Session Sniffer and select your device
+1. Open the network interface selection screen:
    - When launching Session Sniffer, this screen will appear automatically (unless you previously enabled **Remember Interface** / **Auto Connect**).
    - If the application is already running or has automatically connected to an interface, you can open it at any time from the toolbar via **Capture ➔ Change Interface**.
-3. In the interface list, select your **Mobile Hotspot adapter** or **Ethernet adapter** that is sharing the connection.
-4. Ensure the **Enable ARP Spoofing** option at the bottom is **unchecked**.
-5. Click **Start Capture** (or double-click the adapter row) to begin capturing network traffic.
+2. Make sure the **Enable ARP Spoofing** option at the bottom is **unchecked**.
+3. In the interface table, look for the entry matching your console:
+   - Look for rows labeled **Neighbour** in the **Type** column (or your shared adapter / hotspot).
+   - Check the **Vendor Name** column to easily identify your console:
+     - **Sony Interactive Entertainment Inc.** for PlayStation
+     - **Microsoft Corporation** for Xbox
+     - **Nintendo Co., Ltd.** for Nintendo Switch
+   - If vendor names are not shown or you are unsure, cross-reference the table's **IP Address** and **MAC Address** with the network settings on your console.
+4. Select the matching row and click **Start Capture** (or double-click the row).
 
 ---
 
@@ -416,8 +430,11 @@ Use this method if your console or mobile device connects independently to the s
    - If the application is already running or has automatically connected to an interface, you can open it at any time from the toolbar via **Capture ➔ Change Interface**.
 3. At the bottom of the interface selection screen, check the **Enable ARP Spoofing** option. (This allows you to view connected external devices on your local network, and automatically unchecks *Hide Neighbours*).
 4. If your device does not appear in the list right away, click the **Refresh ARP** button next to the options to sweep and ping your local network for active devices.
-5. Identify your console or mobile device in the table by its IP address, MAC address, or vendor name, and select its row.
-6. Click **Start Capture** (or double-click the device entry in the list) to begin capturing network traffic.
+5. Identify your console or mobile device in the table:
+   - Look for rows labeled **Neighbour** in the **Type** column.
+   - Check the **Vendor Name** column (**Sony Interactive Entertainment Inc.** for PlayStation, **Microsoft Corporation** for Xbox, **Nintendo Co., Ltd.** for Nintendo Switch).
+   - If needed, cross-reference the **IP Address** and **MAC Address** with the network settings on your console.
+6. Select its row and click **Start Capture** (or double-click the device entry).
 
 ## Resolving Country, City and ASN / ISP IP Lookup columns
 
