@@ -384,12 +384,31 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 ## Scan through a VPN
 
-When using a VPN, ensure you select your VPN's specific network interface for scanning.  
-You must also uncheck **Auto Connect** in the preferences dialog (**Settings ➔ Preferences ➔ Launcher**) so you can manually select the correct interface at startup.
+When using a VPN, ensure you select your VPN's specific network interface for scanning:
+- When launching Session Sniffer, select your VPN interface from the network interface selection screen.
+- If the application is already running or has automatically connected to an interface, you can open it at any time from the toolbar via **Capture ➔ Change Interface**.
 
 ## Scan for a console or mobile device
 
-In order to scan for a console (PS3/PS4/PS5, Xbox 360/Xbox One/Xbox Series X|S, Nintendo Switch) or a mobile device (Android, iOS), you'll need to follow these steps:
+In order to scan a console (PS3/PS4/PS5, Xbox 360/Xbox One/Xbox Series X|S, Nintendo Switch) or a mobile device (Android, iOS), choose the method below that matches how your device connects to the internet:
+
+### Method 1: Shared PC Connection (Mobile Hotspot or Network Cable) — Recommended
+
+Use this method if your console or mobile device connects to the internet directly through your PC (via Windows Mobile Hotspot or an Ethernet cable connected to your PC). Because all traffic already routes through your PC, ARP spoofing is not needed.
+
+1. Connect your console or mobile device to your PC's **Mobile Hotspot** or shared Ethernet port.
+2. Open the network interface selection screen:
+   - When launching Session Sniffer, this screen will appear automatically (unless you previously enabled **Remember Interface** / **Auto Connect**).
+   - If the application is already running or has automatically connected to an interface, you can open it at any time from the toolbar via **Capture ➔ Change Interface**.
+3. In the interface list, select your **Mobile Hotspot adapter** or **Ethernet adapter** that is sharing the connection.
+4. Ensure the **Enable ARP Spoofing** option at the bottom is **unchecked**.
+5. Click **Start Capture** (or double-click the adapter row) to begin capturing network traffic.
+
+---
+
+### Method 2: Over Wi-Fi / Local Network (ARP Spoofing)
+
+Use this method if your console or mobile device connects independently to the same Wi-Fi network or router as your PC (without going through your PC). In this setup, Session Sniffer uses a feature called **ARP Spoofing**—which routes the device's traffic through your PC so the application can capture its packets.
 
 1. Turn on your console or mobile device and make sure it is connected to the same Wi-Fi network or router as your PC.
 2. Open the network interface selection screen:
@@ -399,9 +418,6 @@ In order to scan for a console (PS3/PS4/PS5, Xbox 360/Xbox One/Xbox Series X|S, 
 4. If your device does not appear in the list right away, click the **Refresh ARP** button next to the options to sweep and ping your local network for active devices.
 5. Identify your console or mobile device in the table by its IP address, MAC address, or vendor name, and select its row.
 6. Click **Start Capture** (or double-click the device entry in the list) to begin capturing network traffic.
-
-> [!NOTE]
-> If your console or mobile device is connected directly through your PC via Windows Mobile Hotspot or a shared network cable (Internet Connection Sharing / Bridged connection), **do not enable ARP Spoofing**. In that setup, all traffic already routes through your PC, so you should simply select that Hotspot or bridge network adapter directly from the interface list without ARP spoofing enabled.
 
 ## Resolving Country, City and ASN / ISP IP Lookup columns
 
