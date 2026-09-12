@@ -223,12 +223,12 @@ Enable this to hide those IPs; disable to see them in the session table.
 * **Connected Shown Columns** (INI: `GUI_COLUMNS_CONNECTED_SHOWN`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Toggle Columns***  
   Columns shown in the connected-players table.  
-  Default: `('Packets', 'PPS', 'Bandwidth', 'BPS', 'Hostname', 'Last Port', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')`
+  Default: `('Packets', 'PPS', 'Bandwidth', 'BPS', 'Hostname', 'Ports', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')`
 
 * **Disconnected Shown Columns** (INI: `GUI_COLUMNS_DISCONNECTED_SHOWN`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Toggle Columns***  
   Columns shown in the disconnected-players table.  
-  Default: `('T. Session Time', 'Session Time', 'Packets', 'Bandwidth', 'Hostname', 'Last Port', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')`
+  Default: `('T. Session Time', 'Session Time', 'Packets', 'Bandwidth', 'Hostname', 'Ports', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')`
 
 * **Show Date** (INI: `GUI_COLUMNS_DATETIME_SHOW_DATE`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Datetime***  
@@ -323,12 +323,12 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 * **Connected Columns** (INI: `DISCORD_WEBHOOK_COLUMNS_CONNECTED`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Columns shown in the connected-players webhook table.  
-  Default: `('Usernames', 'IP Address', 'Country', 'Last Port', 'Packets', 'Session Time', 'Last Rejoin')`
+  Default: `('Usernames', 'IP Address', 'Country', 'Ports', 'Packets', 'Session Time', 'Last Rejoin')`
 
 * **Disconnected Columns** (INI: `DISCORD_WEBHOOK_COLUMNS_DISCONNECTED`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Columns shown in the disconnected-players webhook table.  
-  Default: `('Usernames', 'IP Address', 'Country', 'Last Port', 'Packets', 'Session Time', 'Last Seen')`
+  Default: `('Usernames', 'IP Address', 'Country', 'Ports', 'Packets', 'Session Time', 'Last Seen')`
 
 ### Web Server Settings
 
