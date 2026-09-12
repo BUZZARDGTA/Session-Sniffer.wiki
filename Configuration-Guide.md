@@ -191,6 +191,16 @@ Enable this to hide those IPs; disable to see them in the session table.
   Detect and highlight the session host in the connected-players table (supported feature sets only).  
   Default: `True`
 
+* **Detected Server Color Enabled** (INI: `GUI_SERVERS_COLOR_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Detected Servers***  
+  Highlight detected game and hosting servers with a custom background color in the player tables.  
+  Default: `True`
+
+* **Detected Server Color** (INI: `GUI_SERVERS_COLOR`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Detected Servers***  
+  Background color used to highlight detected game and hosting servers in the player tables (supports standard SVG color names or hex codes).  
+  Default: `purple`
+
 * **Rate Graph Always on Top** (INI: `GUI_RATE_GRAPH_ALWAYS_ON_TOP`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Rate Graph***  
   Keep rate graph windows above all other windows by default.  
