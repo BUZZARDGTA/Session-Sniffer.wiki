@@ -231,6 +231,11 @@ Enable this to hide those IPs; disable to see them in the session table.
   Seconds of inactivity before a player is marked disconnected.  
   Default: `10`
 
+* **Enabled** (INI: `VOICE_NOTIFICATIONS_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Voice Notifications***  
+  Enable or disable all voice notifications globally across the application.  
+  Default: `True`
+
 ### Columns Settings
 
 * **Connected Shown Columns** (INI: `GUI_COLUMNS_CONNECTED_SHOWN`)  
