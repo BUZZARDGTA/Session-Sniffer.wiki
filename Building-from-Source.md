@@ -16,12 +16,59 @@ Use this method if you want to run the application directly from the Python sour
 
 ## ⚡ Development with uv (Recommended)
 
-[uv](https://docs.astral.sh/uv/) is the recommended dependency and virtual-environment manager for development.
+[uv](https://docs.astral.sh/uv/) is the recommended dependency and virtual-environment manager for development. It automatically creates and manages `.venv`, locks dependencies via `uv.lock`, and installs development tools.
+
+### 🪟 Windows Setup
+
+**1. Clone the repository**
+
+```cmd
+git clone https://github.com/BUZZARDGTA/Session-Sniffer.git
+cd Session-Sniffer
+```
+
+**2. Sync dependencies and run**
 
 From the repository root:
 
+```cmd
+uv sync --extra dev
+uv run python -m session_sniffer
+```
+
+---
+
+### 🐧 Linux (Ubuntu / Debian) Setup
+
+**1. Install system dependencies**
+
+```bash
+sudo apt update
+sudo apt install libpcap-dev
+```
+
+**2. Clone the repository**
+
+```bash
+git clone https://github.com/BUZZARDGTA/Session-Sniffer.git
+cd Session-Sniffer
+```
+
+**3. Sync dependencies**
+
 ```bash
 uv sync --extra dev
+```
+
+**4. Grant raw capture capabilities to Python**
+
+```bash
+sudo setcap cap_net_raw,cap_net_admin=eip $(readlink -f .venv/bin/python)
+```
+
+**5. Run the application**
+
+```bash
 uv run python -m session_sniffer
 ```
 

@@ -19,48 +19,20 @@ Looking to run or build from source on Windows? See the **[Building from Source]
 
 ## 🐧 Linux (Ubuntu / Debian)
 
-On Linux, Session Sniffer runs directly from source using Python 3.14.
+The simplest way to get Session Sniffer running on Linux is to grab the latest pre-built standalone executable — no Python or manual dependencies required.
 
-### Prerequisites
+[**Download Session_Sniffer**](https://github.com/BUZZARDGTA/Session-Sniffer/releases/latest/download/Session_Sniffer)
 
-Install `libpcap` and development headers:
+> [!IMPORTANT]
+> **Requirements**: Ubuntu 22.04+ / Debian-based (x64) and **`libpcap`** (`sudo apt install libpcap-dev`).
+>
+> Make the binary executable and grant raw capture capabilities before launching:
+> ```bash
+> chmod +x Session_Sniffer
+> sudo setcap cap_net_raw,cap_net_admin=eip Session_Sniffer
+> ./Session_Sniffer
+> ```
 
-```bash
-sudo apt update
-sudo apt install libpcap-dev
-```
-
-### Setup & Run
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/BUZZARDGTA/Session-Sniffer.git
-   cd Session-Sniffer
-   ```
-
-2. **Create and activate a virtual environment:**
-   ```bash
-   python3 -m venv --upgrade-deps .venv
-   source .venv/bin/activate
-   ```
-
-3. **Install the package and dependencies:**
-   ```bash
-   pip install -e .
-   ```
-
-4. **Grant capture capabilities to Python:**
-   Packet sniffing requires `CAP_NET_RAW` and `CAP_NET_ADMIN` capabilities:
-   ```bash
-   sudo setcap cap_net_raw,cap_net_admin=eip $(readlink -f .venv/bin/python)
-   ```
-
-5. **Launch Session Sniffer:**
-   ```bash
-   python -m session_sniffer
-   ```
-
-> [!TIP]
-> For more detailed building and development information, check the **[Building from Source](Building-from-Source)** page.
+Looking to run or build from source on Linux? See the **[Building from Source](Building-from-Source)** page.
 
 ---
