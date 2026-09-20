@@ -1,72 +1,47 @@
-# 🐍 Running from Source (using a virtual environment)
+# 🐍 Running from Source
 
 Use this method if you want to run the application directly from the Python source code on Windows or Linux.
 
-## Prerequisites
+## 1. Prerequisites
 
 - **Python**: Python 3.14 (see `pyproject.toml`)
 - **Packet Capture Driver / Library**:
-  - **Windows**: [Npcap](https://npcap.com/)
-  - **Linux**: `libpcap` (`sudo apt install libpcap-dev`) and file capabilities:
+  - **Windows**: Install **[Npcap](https://npcap.com/)**
+  - **Linux**: Install **`libpcap`**:
     ```bash
-    sudo setcap cap_net_raw,cap_net_admin=eip $(readlink -f .venv/bin/python)
+    sudo apt update && sudo apt install libpcap-dev
     ```
 
 ---
 
-## ⚡ Development with uv (Recommended)
+## 2. Clone the Repository
 
-[uv](https://docs.astral.sh/uv/) is the recommended dependency and virtual-environment manager for development. It automatically creates and manages `.venv`, locks dependencies via `uv.lock`, and installs development tools.
-
-### 🪟 Windows Setup
-
-**1. Clone the repository**
-
-```cmd
+```bash
 git clone https://github.com/BUZZARDGTA/Session-Sniffer.git
 cd Session-Sniffer
 ```
 
-**2. Sync dependencies and run**
+---
+
+## 3. Setup & Run
+
+### ⚡ Option A: With uv (Recommended)
+
+[uv](https://docs.astral.sh/uv/) is the recommended dependency and virtual-environment manager for development. It automatically manages `.venv`, locks dependencies via `uv.lock`, and installs development tools.
 
 From the repository root:
 
-```cmd
-uv sync --extra dev
-uv run python -m session_sniffer
-```
-
----
-
-### 🐧 Linux (Ubuntu / Debian) Setup
-
-**1. Install system dependencies**
-
-```bash
-sudo apt update
-sudo apt install libpcap-dev
-```
-
-**2. Clone the repository**
-
-```bash
-git clone https://github.com/BUZZARDGTA/Session-Sniffer.git
-cd Session-Sniffer
-```
-
-**3. Sync dependencies**
-
 ```bash
 uv sync --extra dev
 ```
 
-**4. Grant raw capture capabilities to Python**
+> [!NOTE]
+> **Linux only**: Grant raw capture capabilities to Python in `.venv`:
+> ```bash
+> sudo setcap cap_net_raw,cap_net_admin=eip $(readlink -f .venv/bin/python)
+> ```
 
-```bash
-sudo setcap cap_net_raw,cap_net_admin=eip $(readlink -f .venv/bin/python)
-```
-
-**5. Run the application**
+Launch the application:
 
 ```bash
 uv run python -m session_sniffer
@@ -74,77 +49,25 @@ uv run python -m session_sniffer
 
 ---
 
-## 📦 Manual Setup (venv and pip)
+### 📦 Option B: With standard venv and pip
 
-If you prefer not to use `uv`, you can manually create a virtual environment and install the package with `pip`.
+If you prefer not to use `uv`, you can manually create a virtual environment and install dependencies:
 
-### 🪟 Windows Setup
-
-**1. Clone the repository**
-
-```cmd
-git clone https://github.com/BUZZARDGTA/Session-Sniffer.git
-cd Session-Sniffer
-```
-
-**2. Create a virtual environment**
+#### 🪟 Windows Setup
 
 ```cmd
 python -m venv --upgrade-deps .venv
-```
-
-**3. Install the project and its dependencies**
-
-```cmd
 .venv\Scripts\pip install -e .
-```
-
-**4. Run the application**
-
-```cmd
 .venv\Scripts\python -m session_sniffer
 ```
 
----
-
-### 🐧 Linux (Ubuntu / Debian) Setup
-
-**1. Install system dependencies**
-
-```bash
-sudo apt update
-sudo apt install libpcap-dev
-```
-
-**2. Clone the repository**
-
-```bash
-git clone https://github.com/BUZZARDGTA/Session-Sniffer.git
-cd Session-Sniffer
-```
-
-**3. Create a virtual environment**
+#### 🐧 Linux (Ubuntu / Debian) Setup
 
 ```bash
 python3 -m venv --upgrade-deps .venv
 source .venv/bin/activate
-```
-
-**4. Install the project and its dependencies**
-
-```bash
 pip install -e .
-```
-
-**5. Grant raw capture capabilities to Python**
-
-```bash
 sudo setcap cap_net_raw,cap_net_admin=eip $(readlink -f .venv/bin/python)
-```
-
-**6. Run the application**
-
-```bash
 python -m session_sniffer
 ```
 
