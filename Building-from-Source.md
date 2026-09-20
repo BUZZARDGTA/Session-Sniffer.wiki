@@ -14,6 +14,19 @@ Use this method if you want to run the application directly from the Python sour
 
 ---
 
+## Development with uv
+
+[uv](https://docs.astral.sh/uv/) is the recommended dependency and virtual-environment manager for development.
+
+From the repository root:
+
+```bash
+uv sync --extra dev
+uv run python -m session_sniffer
+```
+
+---
+
 ## 🪟 Windows Setup
 
 **1. Clone the repository**
