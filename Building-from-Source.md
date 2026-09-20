@@ -14,7 +14,7 @@ Use this method if you want to run the application directly from the Python sour
 
 ---
 
-## Development with uv
+## ⚡ Development with uv (Recommended)
 
 [uv](https://docs.astral.sh/uv/) is the recommended dependency and virtual-environment manager for development.
 
@@ -27,7 +27,11 @@ uv run python -m session_sniffer
 
 ---
 
-## 🪟 Windows Setup
+## 📦 Manual Setup (venv and pip)
+
+If you prefer not to use `uv`, you can manually create a virtual environment and install the package with `pip`.
+
+### 🪟 Windows Setup
 
 **1. Clone the repository**
 
@@ -56,7 +60,7 @@ python -m venv --upgrade-deps .venv
 
 ---
 
-## 🐧 Linux (Ubuntu / Debian) Setup
+### 🐧 Linux (Ubuntu / Debian) Setup
 
 **1. Install system dependencies**
 
