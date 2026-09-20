@@ -18,11 +18,19 @@ Get up and running in minutes:
 
 ---
 
+# 🐍 Running from Source
+
+Prefer to run the application directly from Python source code?  
+- **[Running from Source](Running-from-Source)**  
+  Set up a development environment with `uv` (recommended) or standard `venv` and `pip`.
+
+---
+
 # 🔨 Building from Source
 
-Prefer to run or build the application from source?  
+Prefer to build a standalone executable manually?  
 - **[Building from Source](Building-from-Source)**  
-  Run from source with a virtual environment, or build the executable manually with PyInstaller.
+  Compile `Session_Sniffer.exe` on Windows or `Session_Sniffer` on Linux using PyInstaller.
 
 ---
 

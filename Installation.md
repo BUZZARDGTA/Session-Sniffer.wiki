@@ -13,7 +13,7 @@ The simplest way to get Session Sniffer running on Windows is to grab the latest
 > [!IMPORTANT]
 > **Requirements**: Windows 10 or 11 (x64) and **[Npcap](https://npcap.com/)** for network packet capture. You will be prompted to install Npcap automatically on first launch if it is not already installed.
 
-Looking to run or build from source on Windows? See the **[Building from Source](Building-from-Source)** page.
+Looking to run from source? See the **[Running from Source](Running-from-Source)** page, or compile manually on the **[Building from Source](Building-from-Source)** page.
 
 ---
 
@@ -33,6 +33,6 @@ The simplest way to get Session Sniffer running on Linux is to grab the latest p
 > ./Session_Sniffer
 > ```
 
-Looking to run or build from source on Linux? See the **[Building from Source](Building-from-Source)** page.
+Looking to run from source? See the **[Running from Source](Running-from-Source)** page, or compile manually on the **[Building from Source](Building-from-Source)** page.
 
 ---
