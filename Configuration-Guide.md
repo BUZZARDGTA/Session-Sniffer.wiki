@@ -236,6 +236,28 @@ Enable this to hide those IPs; disable to see them in the session table.
   Enable or disable all voice notifications globally across the application.  
   Default: `True`
 
+* **Connected Sort Column** (INI: `GUI_CONNECTED_TABLE_SORT_COLUMN`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Table Sorting***  
+  Default column used to sort the connected-players table.  
+  Default: `Last Rejoin`
+
+* **Connected Sort Order** (INI: `GUI_CONNECTED_TABLE_SORT_ORDER`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Table Sorting***  
+  Default sort order used for the connected-players table.  
+  Allowed values: `Ascending, Descending`.  
+  Default: `Descending`
+
+* **Disconnected Sort Column** (INI: `GUI_DISCONNECTED_TABLE_SORT_COLUMN`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Table Sorting***  
+  Default column used to sort the disconnected-players table.  
+  Default: `Last Seen`
+
+* **Disconnected Sort Order** (INI: `GUI_DISCONNECTED_TABLE_SORT_ORDER`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Table Sorting***  
+  Default sort order used for the disconnected-players table.  
+  Allowed values: `Ascending, Descending`.  
+  Default: `Ascending`
+
 ### Columns Settings
 
 * **Connected Shown Columns** (INI: `GUI_COLUMNS_CONNECTED_SHOWN`)  
