@@ -68,12 +68,12 @@ For detailed explanations of each setting, **click to expand below:**
 * **Feature Set** (INI: `CAPTURE_FEATURE_SET`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
   - **GTA V**: Unlocks exclusive features for Grand Theft Auto V, including:
-    - **Session Host Detection**: Automatically detects and highlights the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ Session ➔ Session Host Detection**)*
+    - **Session Host Detection**: Automatically detects and tracks the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host Detection**)*
     - **Player Username Resolver**: Connects to the Looky System API to automatically look up and display in-game Rockstar usernames for player IPs in the table. *(Enable path: **Settings ➔ Preferences ➔ Looky System ➔ Auto-resolve Usernames**)*  
     - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ GTA V ➔ Player Resolver**) containing a High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
     - **Solo Public Session**: Suspend the GTA V process for ~8 seconds to force a private public lobby. *(Available via **Toolbar ➔ GTA V ➔ GTA5 Process ➔ Solo Public Session**)*
   - **RDR2**: Unlocks features for Red Dead Redemption 2, including:
-    - **Session Host Detection**: Automatically detects and highlights the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ Session ➔ Session Host Detection**)*
+    - **Session Host Detection**: Automatically detects and tracks the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host Detection**)*
     - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ RDR2 ➔ Player Resolver**) containing a High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
     - **Solo Public Session**: Suspend the RDR2 process for ~8 seconds to force a private public lobby. *(Available via **Toolbar ➔ RDR2 ➔ RDR2 Process ➔ Solo Public Session**)*
   Allowed values: `None, GTA V, RDR2`.  
@@ -184,11 +184,6 @@ Enable this to hide those IPs; disable to see them in the session table.
 * **Reset Player Ports on Rejoin** (INI: `GUI_RESET_PORTS_ON_REJOINS`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ General***  
   Clear recorded player ports when a player rejoins the session.  
-  Default: `True`
-
-* **Session Host Detection** (INI: `GUI_SESSION_HOST_DETECTION`)  
-  *Path: **Settings ➔ Preferences ➔ Session ➔ General***  
-  Detect and highlight the session host in the connected-players table (supported feature sets only).  
   Default: `True`
 
 * **Detected Server Color Enabled** (INI: `GUI_SERVERS_COLOR_ENABLED`)  
@@ -396,6 +391,98 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   *Path: **Settings ➔ Preferences ➔ Web Server ➔ Authentication***  
   Optional HTTP Basic Auth password. Authentication is enabled only when both username and password are set.  
   Default: `None`
+
+### GTA V Settings
+
+* **Session Host Detection** (INI: `GUI_SESSION_HOST_DETECTION`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host***  
+  Detect and track the session host for the active game session.  
+  Default: `True`
+
+* **Session Host Table Icon** (INI: `GUI_SESSION_HOST_ICON`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host***  
+  Display the crown icon next to the session host IP address in the session tables.  
+  Default: `True`
+
+* **Solo Session Suspend Duration** (INI: `GTA5_SOLO_SESSION_DURATION`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Solo Public Session***  
+  Duration in seconds to suspend the GTA5 process to trigger a solo public session (6-60).  
+  Default: `8`
+
+* **High Rate Monitor Table Icon** (INI: `GTA5_HIGH_RATE_MONITOR_ICON`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
+  Display the High Rate Monitor speedometer icon in the IP Address column for players exceeding rate thresholds.  
+  Default: `True`
+
+* **High Rate Monitor Run in Background** (INI: `GTA5_HIGH_RATE_MONITOR_RUN_IN_BACKGROUND`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
+  When enabled, the High Rate Monitor continuously tracks player packet rates in the background even when the Player Resolver window is closed. When disabled, player rate monitoring is only active while the Player Resolver window is open.  
+  Default: `True`
+
+* **High Rate Monitor Auto-Select in Table** (INI: `GTA5_HIGH_RATE_MONITOR_AUTO_SELECT`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
+  Automatically select flagged high-rate players in the connected-players table.  
+  Default: `True`
+
+* **High Rate Monitor PPS Threshold** (INI: `GTA5_HIGH_RATE_MONITOR_PPS_THRESHOLD`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
+  Minimum Packets Per Second required to flag a player as high-rate traffic (20-50).  
+  Default: `30`
+
+* **High Rate Monitor BPS Threshold** (INI: `GTA5_HIGH_RATE_MONITOR_BPS_THRESHOLD`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
+  Minimum bandwidth in kilobytes per second (KB/s) required to flag a player as high-rate traffic (3-500).  
+  Default: `5`
+
+* **High Rate Monitor Duration** (INI: `GTA5_HIGH_RATE_MONITOR_DURATION_THRESHOLD`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
+  Number of consecutive seconds player traffic must exceed both PPS and BPS thresholds (1-10).  
+  Default: `3`
+
+* **Player Identifier Table Icon** (INI: `GTA5_PLAYER_IDENTIFIER_ICON`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
+  Display the Player Identifier target icon in the IP Address column for players identified by the tool.  
+  Default: `True`
+
+* **Player Identifier Spike Z-Score** (INI: `GTA5_PLAYER_IDENTIFIER_SPIKE_ZSCORE`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
+  Statistical sensitivity threshold (z-score) to detect traffic spikes during correlation (1.0-20.0).  
+  Default: `3.0`
+
+* **Player Identifier Spike Duration** (INI: `GTA5_PLAYER_IDENTIFIER_SPIKE_SECONDS`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
+  Number of consecutive seconds a traffic burst must sustain to identify a player (1-30).  
+  Default: `3`
+
+* **Player Identifier Baseline Duration** (INI: `GTA5_PLAYER_IDENTIFIER_BASELINE_SECONDS`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
+  Duration in seconds to profile quiet background traffic before triggering player resolution (5-120).  
+  Default: `10`
+
+* **Player Identifier Contamination Z-Score** (INI: `GTA5_PLAYER_IDENTIFIER_CONTAMINATION_ZSCORE`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
+  Z-score threshold for detecting baseline contamination. Aborts baseline if an IP sustains this z-score (3.0-50.0).  
+  Default: `10.0`
+
+* **Player Identifier Contamination Duration** (INI: `GTA5_PLAYER_IDENTIFIER_CONTAMINATION_SECONDS`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
+  Consecutive seconds an IP must stay above the contamination z-score to trigger a baseline abort (1-30).  
+  Default: `5`
+
+* **Player Identifier Contamination Grace Period** (INI: `GTA5_PLAYER_IDENTIFIER_CONTAMINATION_MIN_SAMPLES`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
+  Minimum samples collected before contamination checking activates (5-60).  
+  Default: `15`
+
+* **Player Identifier Baseline Timeout** (INI: `GTA5_PLAYER_IDENTIFIER_BASELINE_TIMEOUT`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
+  Maximum time limit in seconds for the baseline phase before forcing baseline lock (10-300).  
+  Default: `30`
+
+* **Player Identifier Session Drift Z-Score** (INI: `GTA5_PLAYER_IDENTIFIER_SESSION_DRIFT_ZSCORE`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
+  Aggregate z-score threshold across all tracked IPs for detecting session-wide traffic drift (1.0-30.0).  
+  Default: `6.0`
 
 ### Looky System Settings
 
