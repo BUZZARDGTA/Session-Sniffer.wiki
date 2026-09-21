@@ -69,7 +69,7 @@ For detailed explanations of each setting, **click to expand below:**
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
   - **GTA V**: Unlocks exclusive features for Grand Theft Auto V, including:
     - **Session Host Detection**: Automatically detects and tracks the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host Detection**)*
-    - **Player Username Resolver**: Connects to the Looky System API to automatically look up and display in-game Rockstar usernames for player IPs in the table. *(Enable path: **Settings ➔ Preferences ➔ Looky System ➔ Auto-resolve Usernames**)*  
+    - **Player Username Resolver**: Connects to the Looky System API to automatically look up and display in-game Rockstar usernames for player IPs in the table. *(Enable path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System ➔ Enable Looky System**)*  
     - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ GTA V ➔ Player Resolver**) containing a High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
     - **Solo Public Session**: Suspend the GTA V process for ~8 seconds to force a private public lobby. *(Available via **Toolbar ➔ GTA V ➔ GTA5 Process ➔ Solo Public Session**)*
   - **RDR2**: Unlocks features for Red Dead Redemption 2, including:
@@ -394,6 +394,30 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 ### GTA V Settings
 
+### Looky System Settings
+
+* **Enable Looky System** (INI: `LOOKY_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System***  
+  Master toggle for all Looky System features. Disabling this prevents any Looky System API calls.  
+  Default: `True`
+
+* **Restrict to GTA5 Process** (INI: `LOOKY_EXCLUSIVE_GTA5_PROCESS`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System***  
+  Only perform Looky System auto-resolve queries when the GTA5 process is actively detected on this PC (Legacy `GTA5.exe` or Enhanced `GTA5_Enhanced.exe`), and restrict lookups exclusively to player IP addresses communicating with the GTA5 process.  
+  *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing), external process inspection is not possible, so this restriction is automatically bypassed and queries run for all captured non-third-party player IPs.  
+  Default: `True`
+
+* **Game Version** (INI: `LOOKY_GAME_VERSION`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System***  
+  Version filter applied to Looky System database queries (background auto-resolve and manual lookups). Crawler requests automatically target the active running game edition.  
+  Allowed values: `Both, Legacy, Enhanced`.  
+  Default: `Both`
+
+* **API Key** (INI: `LOOKY_API_KEY`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System***  
+  Your Looky System Bearer token. Required for all Looky System features — auto-resolve, manual lookups, and crawler requests.  
+  Default: `None`
+
 * **Session Host Detection** (INI: `GUI_SESSION_HOST_DETECTION`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host***  
   Detect and track the session host for the active game session.  
@@ -483,30 +507,6 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Aggregate z-score threshold across all tracked IPs for detecting session-wide traffic drift (1.0-30.0).  
   Default: `6.0`
-
-### Looky System Settings
-
-* **Enable Looky System** (INI: `LOOKY_ENABLED`)  
-  *Path: **Settings ➔ Preferences ➔ Looky System ➔ General***  
-  Master toggle for all Looky System features. Disabling this prevents any Looky System API calls.  
-  Default: `True`
-
-* **Restrict to GTA5 Process** (INI: `LOOKY_EXCLUSIVE_GTA5_PROCESS`)  
-  *Path: **Settings ➔ Preferences ➔ Looky System ➔ General***  
-  Only perform Looky System auto-resolve queries when the GTA5 process is actively detected on this PC (Legacy `GTA5.exe` or Enhanced `GTA5_Enhanced.exe`), and restrict lookups exclusively to player IP addresses communicating with the GTA5 process.  
-  *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing), external process inspection is not possible, so this restriction is automatically bypassed and queries run for all captured non-third-party player IPs.  
-  Default: `True`
-
-* **Game Version** (INI: `LOOKY_GAME_VERSION`)  
-  *Path: **Settings ➔ Preferences ➔ Looky System ➔ General***  
-  Version filter applied to Looky System database queries (background auto-resolve and manual lookups). Crawler requests automatically target the active running game edition.  
-  Allowed values: `Both, Legacy, Enhanced`.  
-  Default: `Both`
-
-* **API Key** (INI: `LOOKY_API_KEY`)  
-  *Path: **Settings ➔ Preferences ➔ Looky System ➔ Authentication***  
-  Your Looky System Bearer token. Required for all Looky System features — auto-resolve, manual lookups, and crawler requests.  
-  Default: `None`
 </details>
 
 ## Scan through a VPN
@@ -606,7 +606,7 @@ Looky System is tailored for GTA Online and is only active when the GTA V Featur
 * Under the **General** group, change **Feature Set** to `GTA V`.
 
 ### 2. Enter your API Key
-* Go to the **Looky System** tab in the Settings dialog.
+* Go to the **GTA V** tab in the Settings dialog, under the **Looky System** group.
 * Check **Enable Looky System** (this is the master toggle).
 * Paste your token into the **API Key** text box.
 * Once pasted, the application will automatically run a background check to verify your token and display your subscription details, Rockstar ID, and API Access status in the **Account Information** panel.
