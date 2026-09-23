@@ -118,6 +118,11 @@ showing outdated player data and missing live connections until traffic subsides
   IP addresses and ranges blocked from appearing in the session. Add entries here or via the right-click context menu on any player.  
   Default: `()`
 
+* **Filtered ISPs / ASNs** (INI: `CAPTURE_FILTERED_ISPS`)  
+  *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
+  Exclude players whose ISP or ASN matches any entry in this list. Enter full or partial ISP or ASN names (e.g. Take-Two, Amazon, Hetzner, AS15169). Add entries here or via the right-click context menu on any player.  
+  Default: `()`
+
 * **Custom Capture Filter** (INI: `CAPTURE_PREPEND_CUSTOM_CAPTURE_FILTER`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   Additional BPF filter prepended to the capture filter.  
@@ -231,28 +236,6 @@ Enable this to hide those IPs; disable to see them in the session table.
   Enable or disable all voice notifications globally across the application.  
   Default: `True`
 
-* **Connected Sort Column** (INI: `GUI_CONNECTED_TABLE_SORT_COLUMN`)  
-  *Path: **Settings ➔ Preferences ➔ Session ➔ Table Sorting***  
-  Default column used to sort the connected-players table.  
-  Default: `Last Rejoin`
-
-* **Connected Sort Order** (INI: `GUI_CONNECTED_TABLE_SORT_ORDER`)  
-  *Path: **Settings ➔ Preferences ➔ Session ➔ Table Sorting***  
-  Default sort order used for the connected-players table.  
-  Allowed values: `Ascending, Descending`.  
-  Default: `Descending`
-
-* **Disconnected Sort Column** (INI: `GUI_DISCONNECTED_TABLE_SORT_COLUMN`)  
-  *Path: **Settings ➔ Preferences ➔ Session ➔ Table Sorting***  
-  Default column used to sort the disconnected-players table.  
-  Default: `Last Seen`
-
-* **Disconnected Sort Order** (INI: `GUI_DISCONNECTED_TABLE_SORT_ORDER`)  
-  *Path: **Settings ➔ Preferences ➔ Session ➔ Table Sorting***  
-  Default sort order used for the disconnected-players table.  
-  Allowed values: `Ascending, Descending`.  
-  Default: `Ascending`
-
 ### Columns Settings
 
 * **Connected Shown Columns** (INI: `GUI_COLUMNS_CONNECTED_SHOWN`)  
@@ -264,6 +247,28 @@ Enable this to hide those IPs; disable to see them in the session table.
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Toggle Columns***  
   Columns shown in the disconnected-players table.  
   Default: `('T. Session Time', 'Session Time', 'Packets', 'Bandwidth', 'Hostname', 'Ports', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')`
+
+* **Connected Sort Column** (INI: `GUI_CONNECTED_TABLE_SORT_COLUMN`)  
+  *Path: **Settings ➔ Preferences ➔ Columns ➔ Table Sorting***  
+  Default column used to sort the connected-players table.  
+  Default: `Last Rejoin`
+
+* **Connected Sort Order** (INI: `GUI_CONNECTED_TABLE_SORT_ORDER`)  
+  *Path: **Settings ➔ Preferences ➔ Columns ➔ Table Sorting***  
+  Default sort order used for the connected-players table.  
+  Allowed values: `Ascending, Descending`.  
+  Default: `Descending`
+
+* **Disconnected Sort Column** (INI: `GUI_DISCONNECTED_TABLE_SORT_COLUMN`)  
+  *Path: **Settings ➔ Preferences ➔ Columns ➔ Table Sorting***  
+  Default column used to sort the disconnected-players table.  
+  Default: `Last Seen`
+
+* **Disconnected Sort Order** (INI: `GUI_DISCONNECTED_TABLE_SORT_ORDER`)  
+  *Path: **Settings ➔ Preferences ➔ Columns ➔ Table Sorting***  
+  Default sort order used for the disconnected-players table.  
+  Allowed values: `Ascending, Descending`.  
+  Default: `Ascending`
 
 * **Show Date** (INI: `GUI_COLUMNS_DATETIME_SHOW_DATE`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Datetime***  
