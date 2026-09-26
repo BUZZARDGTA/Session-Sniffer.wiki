@@ -15,30 +15,45 @@ For detailed explanations of each setting, **click to expand below:**
 <details>
 <summary>📖 Settings Details (Click to Expand/Collapse)</summary>
 
-### Launcher Settings
+### General Settings
+
+* **Always on Top** (INI: `GUI_ALWAYS_ON_TOP`)  
+  *Path: **Settings ➔ Preferences ➔ General ➔ Application Window***  
+  Keep the main application window above all other windows.  
+  Default: `False`
+
+* **Remember Window & Tables Layout** (INI: `GUI_REMEMBER_WINDOW_LAYOUT`)  
+  *Path: **Settings ➔ Preferences ➔ General ➔ Application Window***  
+  Save and restore the main window tables layout (connected/disconnected splitter and column widths) and the UserIP Manager window geometry and splitter across application launches.  
+  Default: `False`
 
 * **Auto Connect** (INI: `GUI_INTERFACE_SELECTION_AUTO_CONNECT`)  
-  *Path: **Settings ➔ Preferences ➔ Launcher ➔ Interface Selection***  
+  *Path: **Settings ➔ Preferences ➔ General ➔ Interface Selection***  
   Automatically connect to the last used interface on startup.  
   Default: `False`
 
 * **Hide Inactive** (INI: `GUI_INTERFACE_SELECTION_HIDE_INACTIVE`)  
-  *Path: **Settings ➔ Preferences ➔ Launcher ➔ Interface Selection***  
+  *Path: **Settings ➔ Preferences ➔ General ➔ Interface Selection***  
   Hide network interfaces with no active traffic.  
   Default: `True`
 
 * **Hide Neighbours** (INI: `GUI_INTERFACE_SELECTION_HIDE_NEIGHBOURS`)  
-  *Path: **Settings ➔ Preferences ➔ Launcher ➔ Interface Selection***  
+  *Path: **Settings ➔ Preferences ➔ General ➔ Interface Selection***  
   Hide neighbour entries (devices discovered via ARP on the local network).  
   Default: `False`
 
+* **Enabled** (INI: `VOICE_NOTIFICATIONS_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ General ➔ Voice Notifications***  
+  Enable or disable all voice notifications globally across the application.  
+  Default: `True`
+
 * **Show Discord Intro Popup** (INI: `SHOW_DISCORD_POPUP`)  
-  *Path: **Settings ➔ Preferences ➔ Launcher ➔ Popups***  
+  *Path: **Settings ➔ Preferences ➔ General ➔ Application Popups***  
   Show the Discord intro popup on application startup.  
   Default: `True`
 
 * **Update Channel** (INI: `UPDATER_CHANNEL`)  
-  *Path: **Settings ➔ Preferences ➔ Launcher ➔ Updater***  
+  *Path: **Settings ➔ Preferences ➔ General ➔ Updater***  
   Release channel to check for updates.  
   Allowed values: `Stable, Pre-release`.  
   Default: `Stable`
@@ -230,11 +245,6 @@ Enable this to hide those IPs; disable to see them in the session table.
   *Path: **Settings ➔ Preferences ➔ Session ➔ Disconnected Players***  
   Seconds of inactivity before a player is marked disconnected.  
   Default: `10`
-
-* **Enabled** (INI: `VOICE_NOTIFICATIONS_ENABLED`)  
-  *Path: **Settings ➔ Preferences ➔ Session ➔ Voice Notifications***  
-  Enable or disable all voice notifications globally across the application.  
-  Default: `True`
 
 ### Columns Settings
 
