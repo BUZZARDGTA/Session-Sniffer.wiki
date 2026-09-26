@@ -448,6 +448,13 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Duration in seconds to suspend the GTA5 process to trigger a solo public session (6-60).  
   Default: `8`
 
+* **High Rate Monitor Mode** (INI: `GTA5_HIGH_RATE_MONITOR_MODE`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
+  Detection method for high packet rate players:  
+  * `Smart` — dynamically calculates the session average PPS across connected players and flags players exceeding it by 25% (with a minimum floor of 20 PPS).  
+  * `Manual` — uses fixed PPS and BPS thresholds.  
+  Default: `Smart`
+
 * **High Rate Monitor Table Icon** (INI: `GTA5_HIGH_RATE_MONITOR_ICON`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
   Display the High Rate Monitor speedometer icon in the IP Address column for players exceeding rate thresholds.  
@@ -475,7 +482,7 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **High Rate Monitor Duration** (INI: `GTA5_HIGH_RATE_MONITOR_DURATION_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
-  Number of consecutive seconds player traffic must exceed both PPS and BPS thresholds (1-10).  
+  Number of consecutive seconds player traffic must exceed the active rate threshold in Smart mode or both thresholds in Manual mode (1-10).  
   Default: `3`
 
 * **Player Identifier Table Icon** (INI: `GTA5_PLAYER_IDENTIFIER_ICON`)  
