@@ -58,6 +58,12 @@ For detailed explanations of each setting, **click to expand below:**
   Allowed values: `Stable, Pre-release`.  
   Default: `Stable`
 
+* **Backup Frequency** (INI: `USERIP_BACKUP_FREQUENCY`)  
+  *Path: **Settings ➔ Preferences ➔ General ➔ UserIP Databases***  
+  Automatic backup frequency for UserIP databases. Backups are stored as ZIP archives in the `UserIP Databases Backups` directory.  
+  Allowed values: `Disabled, Every 6 Hours, Daily, Weekly`.  
+  Default: `Daily`
+
 ### Capture Settings
 
 * **Interface Name** (INI: `CAPTURE_INTERFACE_NAME`)  
@@ -451,7 +457,7 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 * **High Rate Monitor Mode** (INI: `GTA5_HIGH_RATE_MONITOR_MODE`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
   Detection method for high packet rate players:  
-  * `Smart` — dynamically calculates the session average PPS across connected players and flags players exceeding it by 25% (with a minimum floor of 20 PPS).  
+  * `Smart` — dynamically calculates the session average PPS across connected players and flags players exceeding it by at least 20% and 3 PPS (with a minimum floor of 20 PPS).  
   * `Manual` — uses fixed PPS and BPS thresholds.  
   Default: `Smart`
 
@@ -482,8 +488,8 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **High Rate Monitor Duration** (INI: `GTA5_HIGH_RATE_MONITOR_DURATION_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
-  Number of consecutive seconds player traffic must exceed the active rate threshold in Smart mode or both thresholds in Manual mode (1-10).  
-  Default: `3`
+  Number of consecutive seconds player traffic must exceed the active rate threshold in Smart mode or both thresholds in Manual mode (0-10, where 0 is immediate).  
+  Default: `1`
 
 * **Player Identifier Table Icon** (INI: `GTA5_PLAYER_IDENTIFIER_ICON`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
@@ -658,7 +664,7 @@ By default, these lists are generated the first time the script runs:
 * Searchlist.ini: Highlights users in white and tracks whose IPs you are searching for.
 
 
-You can create, import, export, and delete UserIP database files, as well as customize their settings and manage entries, directly within the application using the **UserIP Manager** (accessed via **Settings -> UserIP Manager** or by right-clicking any player in the table). These database files are stored inside the `UserIP Databases` directory in the script folder.
+You can create, import, export, and delete UserIP database files, as well as customize their settings and manage entries, directly within the application using the **UserIP Manager** (accessed via **Settings -> UserIP Manager** or by right-clicking any player in the table). These database files are stored inside the `UserIP Databases` directory in the script folder. Automated and manual backups of all UserIP databases are stored inside the `UserIP Databases Backups` directory as ZIP archives.
 
 ## UserIP Settings
 
