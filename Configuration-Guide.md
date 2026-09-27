@@ -64,6 +64,11 @@ For detailed explanations of each setting, **click to expand below:**
   Allowed values: `Disabled, Every 6 Hours, Daily, Weekly`.  
   Default: `Daily`
 
+* **Backup Retention Limit** (INI: `USERIP_BACKUP_RETENTION_LIMIT`)  
+  *Path: **Settings ➔ Preferences ➔ General ➔ UserIP Databases***  
+  Maximum number of UserIP database backup archives to retain in Roaming AppData. Set to 0 to keep all backups.  
+  Default: `10`
+
 ### Capture Settings
 
 * **Interface Name** (INI: `CAPTURE_INTERFACE_NAME`)  
