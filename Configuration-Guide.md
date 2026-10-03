@@ -58,6 +58,11 @@ For detailed explanations of each setting, **click to expand below:**
   Allowed values: `Stable, Pre-release`.  
   Default: `Stable`
 
+* **Skipped Version** (INI: `UPDATER_SKIPPED_VERSION`)  
+  *Path: **Settings ➔ Preferences ➔ General ➔ Updater***  
+  Specific version to skip when checking for updates automatically on startup. Leave empty to not skip any version.  
+  Default: `None`
+
 * **Backup Frequency** (INI: `USERIP_BACKUP_FREQUENCY`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ UserIP Databases***  
   Automatic backup frequency for UserIP databases. Backups are stored as ZIP archives in the `UserIP Databases Backups` directory.  
@@ -68,6 +73,11 @@ For detailed explanations of each setting, **click to expand below:**
   *Path: **Settings ➔ Preferences ➔ General ➔ UserIP Databases***  
   Maximum number of UserIP database backup archives to retain in Roaming AppData. Set to 0 to keep all backups.  
   Default: `10`
+
+* **Synchronize Known Alt Accounts** (INI: `USERIP_SYNC_KNOWN_ALTS`)  
+  *Path: **Settings ➔ Preferences ➔ General ➔ UserIP Databases***  
+  When adding or resolving usernames for an IP, automatically include known alt accounts linked to those usernames across UserIP databases.  
+  Default: `True`
 
 ### Capture Settings
 
