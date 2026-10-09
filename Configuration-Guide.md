@@ -115,11 +115,18 @@ For detailed explanations of each setting, **click to expand below:**
   Allowed values: `None, GTA V, RDR2`.  
   Default: `None`
 
-* **Exclusive Process PID** (INI: `CAPTURE_FILTER_PROCESS_PID`)  
+* **Target Process (PID)** (INI: `CAPTURE_FILTER_PROCESS_PID`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
-  When running locally on this PC, restrict the packet sniffer to only capture network traffic belonging directly to the specified Process ID (PID) by matching its active local UDP socket ports. You can also pick a process or enter a PID via **Capture ➔ Target Process (PID)...** in the menu bar. All background noise and other applications on your computer will be completely ignored. When set to `Disabled` (0), the sniffer captures all local UDP traffic. When set to a PID (> 0), only traffic for that PID is captured (when not running or no open UDP sockets, no player traffic is captured).  
+  When running locally on this PC, restrict the packet sniffer to only capture network traffic belonging directly to the specified Process ID (PID) by matching its active local UDP socket ports. You can also pick a running process via **Capture ➔ Target Process (PID)...** in the menu bar. All background noise and other applications on your computer will be completely ignored.  
+  - When set to `Disabled` (0) and not tracking by process name, the sniffer captures all local UDP traffic without process filtering.  
+  - When set to a specific PID (> 0), only traffic for that PID is captured.  
   *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing or a secondary adapter), external process socket inspection is not possible, so this restriction is automatically bypassed.  
   Default: `Disabled (0)`
+
+* **Track Target Process by Name** (INI: `CAPTURE_FILTER_PROCESS_TRACK_BY_NAME`)  
+  *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
+  When enabled, Session Sniffer tracks the selected target executable name instead of locking onto a static PID. If the game or application restarts (resulting in a new PID), or if you switch between game editions (such as GTA V Legacy `GTA5.exe` and GTA V Enhanced `GTA5_Enhanced.exe`), Session Sniffer automatically re-detects the new process, verifies its Authenticode signature, re-binds the active UDP socket ports, and continues capturing without requiring any manual intervention. When the tracked application closes, Session Sniffer pauses packet capture until the executable launches again rather than falling back to capturing all background traffic.  
+  Default: `True`
 
 * **Overflow Timer** (INI: `CAPTURE_OVERFLOW_TIMER`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
@@ -439,7 +446,7 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Restrict to GTA5 Process** (INI: `LOOKY_EXCLUSIVE_GTA5_PROCESS`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System***  
-  Only perform Looky System auto-resolve queries when the GTA5 process is actively detected on this PC (Legacy `GTA5.exe` or Enhanced `GTA5_Enhanced.exe`), and restrict lookups exclusively to player IP addresses communicating with the GTA5 process.  
+  Only perform Looky System auto-resolve queries when capture is actively filtering traffic on the running GTA V process (PID), ensuring queries only run for player IP addresses communicating with the active GTA V game session.  
   *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing), external process inspection is not possible, so this restriction is automatically bypassed and queries run for all captured non-third-party player IPs.  
   Default: `True`
 
