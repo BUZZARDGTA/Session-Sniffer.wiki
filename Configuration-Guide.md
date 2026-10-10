@@ -259,6 +259,26 @@ Enable this to hide those IPs; disable to see them in the session table.
   Choose whether to send ping requests directly from your PC or through third-party web servers. Direct Ping provides significantly faster response times with no third-party rate limits, but your public IP may be visible to the target. When disabled, ping requests are routed through external servers to help hide your IP, but may be slower and subject to server rate limits or downtime.  
   Default: `True`
 
+* **Ping Count** (INI: `PING_COUNT`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Player Pinging***  
+  Number of ping requests to send when probing a player or target. Set to 0 for continuous pinging until manually stopped.  
+  Default: `4`
+
+* **Ping Interval** (INI: `PING_INTERVAL_MS`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Player Pinging***  
+  Delay in milliseconds between consecutive ping requests.  
+  Default: `250`
+
+* **Ping Timeout** (INI: `PING_TIMEOUT_MS`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Player Pinging***  
+  Maximum time in milliseconds to wait for a probe response before considering the request lost or timed out.  
+  Default: `1000`
+
+* **Ping Payload Size** (INI: `PING_PAYLOAD_BYTES`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Player Pinging***  
+  Size of the ping payload in bytes sent with ICMP and UDP probes.  
+  Default: `32`
+
 * **Connected Rows Per Page** (INI: `GUI_CONNECTED_TABLE_ROWS_PER_PAGE`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Pagination***  
   Maximum rows per page in the connected-players table. 0 = show all.  
