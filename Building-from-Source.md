@@ -1,6 +1,6 @@
 # 🔨 Building from Source (PyInstaller)
 
-Use this method to produce a standalone executable (`Session_Sniffer.exe` on Windows or `Session_Sniffer` binary on Linux) from the source code.
+Use this method to produce a standalone executable (`Session_Sniffer.exe` on Windows, `Session_Sniffer` binary on Linux, or `Session_Sniffer_macOS` binary on macOS) from the source code.
 
 > [!TIP]
 > Looking to run the application directly from source code instead of compiling an executable? See the **[Running from Source](Running-from-Source)** page.
@@ -106,3 +106,61 @@ Launch the compiled application:
 ```
 
 ---
+
+### 🍎 macOS (ARM64)
+
+**1. Install system prerequisites**
+
+macOS 14+ (ARM64 / Apple Silicon) includes `libpcap` by default. Ensure Python 3.14 is installed.
+
+**2. Navigate to the workflows directory**
+
+The PyInstaller spec file and the build virtual environment live here:
+
+```bash
+cd .github/workflows
+```
+
+**3. Create a virtual environment**
+
+```bash
+python3 -m venv --upgrade-deps venv
+source venv/bin/activate
+```
+
+**4. Install project dependencies and PyInstaller**
+
+```bash
+pip install "../.."
+pip install pyinstaller
+```
+
+**5. Build with PyInstaller**
+
+```bash
+pyinstaller "Session_Sniffer.spec"
+```
+
+**6. Retrieve the output and grant permissions**
+
+The compiled executable will be located at:
+
+```
+.github/workflows/dist/Session_Sniffer_macOS
+```
+
+Make the binary executable and grant capture permissions:
+
+```bash
+chmod +x .github/workflows/dist/Session_Sniffer_macOS
+sudo chmod 666 /dev/bpf*
+```
+
+Launch the compiled application:
+
+```bash
+./.github/workflows/dist/Session_Sniffer_macOS
+```
+
+---
+

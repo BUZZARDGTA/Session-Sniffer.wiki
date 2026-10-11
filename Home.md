@@ -30,7 +30,7 @@ Prefer to run the application directly from Python source code?
 
 Prefer to build a standalone executable manually?  
 - **[Building from Source](Building-from-Source)**  
-  Compile `Session_Sniffer.exe` on Windows or `Session_Sniffer` on Linux using PyInstaller.
+  Compile `Session_Sniffer.exe` on Windows, `Session_Sniffer` on Linux, or `Session_Sniffer_macOS` on macOS using PyInstaller.
 
 ---
 
