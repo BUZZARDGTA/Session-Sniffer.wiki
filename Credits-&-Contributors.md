@@ -23,3 +23,4 @@ The following tools were essential during development, testing, or validation of
 
 - [**Npcap**](https://npcap.com/) & [**libpcap**](https://www.tcpdump.org/) — Packet capture libraries required for raw packet inspection and low‑level network operations on Windows and Linux.
 - [**Wireshark**](https://www.wireshark.org/) — Utilizing their `manuf` database for MAC address manufacturer resolution.
+- [**Lucide Icons**](https://lucide.dev/) — Icon library utilized for Looky System UI icons (licensed under the [ISC License](https://github.com/lucide-icons/lucide/blob/main/LICENSE)).
