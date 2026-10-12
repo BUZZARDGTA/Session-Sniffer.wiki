@@ -53,12 +53,6 @@ Because web browsers download standalone files without execute permissions, foll
    ./Session_Sniffer
    ```
 
-   > [!TIP]
-   > Alternatively, you can launch Session Sniffer directly with root privileges:
-   > ```bash
-   > sudo ./Session_Sniffer
-   > ```
-
 ---
 
 ## 🍎 macOS (Apple Silicon)
