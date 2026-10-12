@@ -2,6 +2,9 @@
 
 Session Sniffer runs on **Windows**, **Linux** (Ubuntu 22.04+ / Debian-based x64), and **macOS** (14+ / Apple Silicon ARM64).
 
+> [!TIP]
+> Looking to run from source? See the **[Running from Source](Running-from-Source)** page, or compile manually on the **[Building from Source](Building-from-Source)** page.
+
 ---
 
 ## 🪟 Windows
@@ -13,8 +16,6 @@ The simplest way to get Session Sniffer running on Windows is to grab the latest
 > [!IMPORTANT]
 > **Requirements**: Windows 10 or 11 (x64) and **[Npcap](https://npcap.com/)** for network packet capture. You will be prompted to install Npcap automatically on first launch if it is not already installed.
 
-Looking to run from source? See the **[Running from Source](Running-from-Source)** page, or compile manually on the **[Building from Source](Building-from-Source)** page.
-
 ---
 
 ## 🐧 Linux (Ubuntu / Debian)
@@ -25,15 +26,38 @@ The simplest way to get Session Sniffer running on Linux is to grab the latest p
 
 > [!IMPORTANT]
 > **Requirements**: Ubuntu 22.04+ / Debian-based (x64) and **`libpcap`** (`sudo apt install libpcap-dev`).
->
-> Make the binary executable and grant raw capture capabilities before launching:
-> ```bash
-> chmod +x Session_Sniffer
-> sudo setcap cap_net_raw,cap_net_admin=eip Session_Sniffer
-> ./Session_Sniffer
-> ```
 
-Looking to run from source? See the **[Running from Source](Running-from-Source)** page, or compile manually on the **[Building from Source](Building-from-Source)** page.
+### Step-by-Step Setup
+
+Because web browsers download standalone files without execute permissions, follow these steps in **Terminal** to set up and launch Session Sniffer:
+
+1. **Open Terminal**:
+   * Press `Ctrl + Alt + T` or open Terminal from your applications menu.
+
+2. **Navigate to your Downloads folder**:
+   ```bash
+   cd ~/Downloads
+   ```
+
+3. **Make the binary executable and grant raw capture capabilities**:
+   ```bash
+   chmod +x Session_Sniffer
+   sudo setcap cap_net_raw,cap_net_admin=eip Session_Sniffer
+   ```
+   > [!NOTE]
+   > - `chmod +x`: Sets the executable bit so the binary can be run.
+   > - `setcap`: Grants network capture capabilities to the binary without requiring you to run the application with `sudo`.
+
+4. **Launch Session Sniffer**:
+   ```bash
+   ./Session_Sniffer
+   ```
+
+   > [!TIP]
+   > Alternatively, you can launch Session Sniffer directly with root privileges:
+   > ```bash
+   > sudo ./Session_Sniffer
+   > ```
 
 ---
 
@@ -82,7 +106,5 @@ Because web browsers download standalone files without execute permissions and w
    > ```
    >
    > *Persistent Permissions*: The `sudo chmod 666 /dev/bpf*` command grants capture permissions until you restart your Mac. To retain BPF capture device permissions permanently across system reboots, install Wireshark's **ChmodBPF** package (included in the [Wireshark macOS installer](https://www.wireshark.org/download.html)).
-
-Looking to run from source? See the **[Running from Source](Running-from-Source)** page, or compile manually on the **[Building from Source](Building-from-Source)** page.
 
 ---
