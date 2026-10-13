@@ -80,6 +80,11 @@ For detailed explanations of each setting, **click to expand below:**
   When adding or resolving usernames for an IP, automatically include known alt accounts linked to those usernames across UserIP databases.  
   Default: `True`
 
+* **Auto-Feed from Usernames** (INI: `USERIP_AUTO_FEED_FROM_USERNAMES`)  
+  *Path: **Settings ➔ Preferences ➔ General ➔ UserIP Databases***  
+  Automatically resolve and append player IPs to matching UserIP databases when detected from mod menu logs or Looky System on PC.  
+  Default: `True`
+
 ### Capture Settings
 
 * **Interface Name** (INI: `CAPTURE_INTERFACE_NAME`)  
