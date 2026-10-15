@@ -56,7 +56,7 @@ The compiled executable will be located at:
 
 ```bash
 sudo apt update
-sudo apt install libpcap-dev
+sudo apt install libpcap-dev python3-venv
 ```
 
 **2. Navigate to the workflows directory**
@@ -69,20 +69,19 @@ cd .github/workflows
 
 ```bash
 python3 -m venv --upgrade-deps venv
-source venv/bin/activate
 ```
 
 **4. Install project dependencies and PyInstaller**
 
 ```bash
-pip install "../.."
-pip install pyinstaller
+venv/bin/pip install "../.."
+venv/bin/pip install pyinstaller
 ```
 
 **5. Build with PyInstaller**
 
 ```bash
-pyinstaller "Session_Sniffer.spec"
+venv/bin/pyinstaller "Session_Sniffer.spec"
 ```
 
 **6. Retrieve the output and grant permissions**
@@ -125,20 +124,19 @@ cd .github/workflows
 
 ```bash
 python3 -m venv --upgrade-deps venv
-source venv/bin/activate
 ```
 
 **4. Install project dependencies and PyInstaller**
 
 ```bash
-pip install "../.."
-pip install pyinstaller
+venv/bin/pip install "../.."
+venv/bin/pip install pyinstaller
 ```
 
 **5. Build with PyInstaller**
 
 ```bash
-pyinstaller "Session_Sniffer.spec"
+venv/bin/pyinstaller "Session_Sniffer.spec"
 ```
 
 **6. Retrieve the output and grant permissions**

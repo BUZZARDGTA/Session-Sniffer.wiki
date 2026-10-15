@@ -7,9 +7,9 @@ Use this method if you want to run the application directly from Python source c
 - **Python**: Python 3.14 (see `pyproject.toml`)
 - **Packet Capture Driver / Library**:
   - **Windows**: Install **[Npcap](https://npcap.com/)**
-  - **Linux**: Install **`libpcap`**:
+  - **Linux**: Install **`libpcap`** and **`python3-venv`**:
     ```bash
-    sudo apt update && sudo apt install libpcap-dev
+    sudo apt update && sudo apt install libpcap-dev python3-venv
     ```
   - **macOS**: Built-in **`libpcap`** (pre-installed at `/usr/lib/libpcap.A.dylib`)
 
@@ -71,20 +71,18 @@ python -m venv --upgrade-deps .venv
 
 ```bash
 python3 -m venv --upgrade-deps .venv
-source .venv/bin/activate
-pip install -e .
+.venv/bin/pip install -e .
 sudo setcap cap_net_raw,cap_net_admin=eip $(readlink -f .venv/bin/python)
-python -m session_sniffer
+.venv/bin/python -m session_sniffer
 ```
 
 #### 🍎 macOS Setup
 
 ```bash
 python3 -m venv --upgrade-deps .venv
-source .venv/bin/activate
-pip install -e .
+.venv/bin/pip install -e .
 sudo chmod 666 /dev/bpf*
-python -m session_sniffer
+.venv/bin/python -m session_sniffer
 ```
 
 ---
