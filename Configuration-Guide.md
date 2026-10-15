@@ -7,9 +7,9 @@
 You can configure all preferences directly within the application by opening the **Settings** dialog (**Settings -> Preferences** or the settings toolbar button). Settings changed within the app take effect immediately (options that require a capture restart will automatically restart the capture engine).
 
 The settings file is stored at:  
-- **Windows**: `%AppData%\Session-Sniffer\Settings.ini`  
-- **Linux**: `~/.config/Session-Sniffer/Settings.ini`  
-- **macOS**: `~/Library/Application Support/Session-Sniffer/Settings.ini`
+- **Windows**: `%AppData%\Session-Sniffer\settings.json`  
+- **Linux**: `~/.config/Session-Sniffer/settings.json`  
+- **macOS**: `~/Library/Application Support/Session-Sniffer/settings.json`
 
 For detailed explanations of each setting, **click to expand below:**
 
@@ -18,96 +18,96 @@ For detailed explanations of each setting, **click to expand below:**
 
 ### General Settings
 
-* **Always on Top** (INI: `GUI_ALWAYS_ON_TOP`)  
+* **Always on Top** (JSON: `GUI_ALWAYS_ON_TOP`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ Application Window***  
   Keep the main application window above all other windows.  
   Default: `False`
 
-* **Remember Window & Tables Layout** (INI: `GUI_REMEMBER_WINDOW_LAYOUT`)  
+* **Remember Window & Tables Layout** (JSON: `GUI_REMEMBER_WINDOW_LAYOUT`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ Application Window***  
   Save and restore the main window tables layout (connected/disconnected splitter and column widths) and the UserIP Manager window geometry and splitter across application launches.  
   Default: `False`
 
-* **Auto Connect** (INI: `GUI_INTERFACE_SELECTION_AUTO_CONNECT`)  
+* **Auto Connect** (JSON: `GUI_INTERFACE_SELECTION_AUTO_CONNECT`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ Interface Selection***  
   Automatically connect to the last used interface on startup.  
   Default: `False`
 
-* **Hide Inactive** (INI: `GUI_INTERFACE_SELECTION_HIDE_INACTIVE`)  
+* **Hide Inactive** (JSON: `GUI_INTERFACE_SELECTION_HIDE_INACTIVE`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ Interface Selection***  
   Hide network interfaces with no active traffic.  
   Default: `True`
 
-* **Hide Neighbours** (INI: `GUI_INTERFACE_SELECTION_HIDE_NEIGHBOURS`)  
+* **Hide Neighbours** (JSON: `GUI_INTERFACE_SELECTION_HIDE_NEIGHBOURS`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ Interface Selection***  
   Hide neighbour entries (devices discovered via ARP on the local network).  
   Default: `False`
 
-* **Enabled** (INI: `VOICE_NOTIFICATIONS_ENABLED`)  
+* **Enabled** (JSON: `VOICE_NOTIFICATIONS_ENABLED`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ Voice Notifications***  
   Enable or disable all voice notifications globally across the application.  
   Default: `True`
 
-* **Show Discord Intro Popup** (INI: `SHOW_DISCORD_POPUP`)  
+* **Show Discord Intro Popup** (JSON: `SHOW_DISCORD_POPUP`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ Application Popups***  
   Show the Discord intro popup on application startup.  
   Default: `True`
 
-* **Update Channel** (INI: `UPDATER_CHANNEL`)  
+* **Update Channel** (JSON: `UPDATER_CHANNEL`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ Updater***  
   Release channel to check for updates.  
   Allowed values: `Stable, Pre-release`.  
   Default: `Stable`
 
-* **Skipped Version** (INI: `UPDATER_SKIPPED_VERSION`)  
+* **Skipped Version** (JSON: `UPDATER_SKIPPED_VERSION`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ Updater***  
   Specific version to skip when checking for updates automatically on startup. Leave empty to not skip any version.  
   Default: `None`
 
-* **Backup Frequency** (INI: `USERIP_BACKUP_FREQUENCY`)  
+* **Backup Frequency** (JSON: `USERIP_BACKUP_FREQUENCY`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ UserIP Databases***  
   Automatic backup frequency for UserIP databases. Backups are stored as ZIP archives in the `UserIP Databases Backups` directory.  
   Allowed values: `Disabled, Every 6 Hours, Daily, Weekly`.  
   Default: `Daily`
 
-* **Backup Retention Limit** (INI: `USERIP_BACKUP_RETENTION_LIMIT`)  
+* **Backup Retention Limit** (JSON: `USERIP_BACKUP_RETENTION_LIMIT`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ UserIP Databases***  
   Maximum number of UserIP database backup archives to retain in Roaming AppData. Set to 0 to keep all backups.  
   Default: `10`
 
-* **Synchronize Known Alt Accounts** (INI: `USERIP_SYNC_KNOWN_ALTS`)  
+* **Synchronize Known Alt Accounts** (JSON: `USERIP_SYNC_KNOWN_ALTS`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ UserIP Databases***  
   When adding or resolving usernames for an IP, automatically include known alt accounts linked to those usernames across UserIP databases.  
   Default: `True`
 
-* **Auto-Feed from Usernames** (INI: `USERIP_AUTO_FEED_FROM_USERNAMES`)  
+* **Auto-Feed from Usernames** (JSON: `USERIP_AUTO_FEED_FROM_USERNAMES`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ UserIP Databases***  
   Automatically resolve and append player IPs to matching UserIP databases when detected from mod menu logs or Looky System on PC.  
   Default: `True`
 
 ### Capture Settings
 
-* **Interface Name** (INI: `CAPTURE_INTERFACE_NAME`)  
+* **Interface Name** (JSON: `CAPTURE_INTERFACE_NAME`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ Interface***  
   Network interface name for packet capture.  
   Default: `None`
 
-* **IP Address** (INI: `CAPTURE_IP_ADDRESS`)  
+* **IP Address** (JSON: `CAPTURE_IP_ADDRESS`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ Interface***  
   Local IP address to bind for capture.  
   Default: `None`
 
-* **MAC Address** (INI: `CAPTURE_MAC_ADDRESS`)  
+* **MAC Address** (JSON: `CAPTURE_MAC_ADDRESS`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ Interface***  
   Local MAC address override for capture.  
   Default: `None`
 
-* **ARP Spoofing** (INI: `CAPTURE_ARP_SPOOFING`)  
+* **ARP Spoofing** (JSON: `CAPTURE_ARP_SPOOFING`)  
   *Path: **Network Interface Selection ➔ Enable ARP Spoofing***  
   Enable ARP spoofing for packet interception.  
   Default: `False`
 
-* **Feature Set** (INI: `CAPTURE_FEATURE_SET`)  
+* **Feature Set** (JSON: `CAPTURE_FEATURE_SET`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
   - **GTA V**: Unlocks exclusive features for Grand Theft Auto V, including:
     - **Session Host Detection**: Automatically detects and tracks the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host Detection**)*
@@ -121,7 +121,7 @@ For detailed explanations of each setting, **click to expand below:**
   Allowed values: `None, GTA V, RDR2`.  
   Default: `None`
 
-* **Target Process (PID)** (INI: `CAPTURE_FILTER_PROCESS_PID`)  
+* **Target Process (PID)** (JSON: `CAPTURE_FILTER_PROCESS_PID`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
   When running locally on this PC, restrict the packet sniffer to only capture network traffic belonging directly to the specified Process ID (PID) by matching its active local UDP socket ports. You can also pick a running process via **Capture ➔ Target Process (PID)...** in the menu bar. All background noise and other applications on your computer will be completely ignored.  
   - When set to `Disabled` (0) and not tracking by process name, the sniffer captures all local UDP traffic without process filtering.  
@@ -129,12 +129,12 @@ For detailed explanations of each setting, **click to expand below:**
   *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing or a secondary adapter), external process socket inspection is not possible, so this restriction is automatically bypassed.  
   Default: `Disabled (0)`
 
-* **Track Target Process by Name** (INI: `CAPTURE_FILTER_PROCESS_TRACK_BY_NAME`)  
+* **Track Target Process by Name** (JSON: `CAPTURE_FILTER_PROCESS_TRACK_BY_NAME`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
   When enabled, Session Sniffer tracks the selected target executable name instead of locking onto a static PID. If the game or application restarts (resulting in a new PID), or if you switch between game editions (such as GTA V Legacy `GTA5.exe` and GTA V Enhanced `GTA5_Enhanced.exe`), Session Sniffer automatically re-detects the new process, verifies its Authenticode signature, re-binds the active UDP socket ports, and continues capturing without requiring any manual intervention. When the tracked application closes, Session Sniffer pauses packet capture until the executable launches again rather than falling back to capturing all background traffic.  
   Default: `True`
 
-* **Overflow Timer** (INI: `CAPTURE_OVERFLOW_TIMER`)  
+* **Overflow Timer** (JSON: `CAPTURE_OVERFLOW_TIMER`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
   When the capture falls behind real time (e.g. during a sudden spike of incoming packets),
 scapy buffers the backlog and delivers packets with increasing latency —
@@ -151,33 +151,33 @@ Under heavy traffic the sniffer will keep falling further behind real time,
 showing outdated player data and missing live connections until traffic subsides or you restart manually.  
   Default: `3`
 
-* **PS3 Name Resolver** (INI: `CAPTURE_PS3_NAME_RESOLVER`)  
+* **PS3 Name Resolver** (JSON: `CAPTURE_PS3_NAME_RESOLVER`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
   Extract and resolve PlayStation usernames directly from PS3 game packet payloads and display them in the Usernames column.  
   Note: This feature only works on select PS3 games that broadcast unencrypted PlayStation usernames in their network packet payloads (such as *Grand Theft Auto IV*, *Minecraft: PlayStation®3 Edition*, *Payday 2*, *Red Dead Redemption*, and *Sniper Elite 3*).  
   Default: `False`
 
-* **Third-Party Providers** (INI: `CAPTURE_BLOCK_THIRD_PARTY_SERVERS`)  
+* **Third-Party Providers** (JSON: `CAPTURE_BLOCK_THIRD_PARTY_SERVERS`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   Select which third-party server IP ranges to exclude from capture.  
   Default: `('AKAMAI_CONNECTED_CLOUD', 'AMAZON', 'BATTLEYE', 'CLOUDFLARE', 'COMNET_INTERNATIONAL_BV', 'COMVIVE_SERVIDORES', 'DEMONWARE', 'DIMENSION_DATA', 'DISCORD', 'EA', 'FRIEND_IT', 'G_CORE_LABS', 'GOOGLE_LLC', 'I3D_NET', 'LATITUDE_SH', 'LEVEL_3_PARENT', 'LIMESTONE_NETWORKS', 'MICROSOFT', 'OVH', 'PLAYSTATION_SONY', 'RUSTDESK', 'SERVERS_COM', 'TAKETWO_INTERACTIVE', 'TELLAS_GREECE', 'TENCENT', 'THE_CONSTANT_COMPANY', 'SEFLOW', 'UK_MINISTRY_OF_DEFENCE', 'UNITY_TECHNOLOGIES_APS', 'US_DEPARTMENT_OF_DEFENSE', 'VALVE', 'ZENLAYER')`
 
-* **Custom Blocklist (IPs / Ranges)** (INI: `CAPTURE_BLOCKED_IPS`)  
+* **Custom Blocklist (IPs / Ranges)** (JSON: `CAPTURE_BLOCKED_IPS`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   IP addresses and ranges blocked from appearing in the session. Add entries here or via the right-click context menu on any player.  
   Default: `()`
 
-* **Filtered ISPs / ASNs** (INI: `CAPTURE_FILTERED_ISPS`)  
+* **Filtered ISPs / ASNs** (JSON: `CAPTURE_FILTERED_ISPS`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   Exclude players whose ISP or ASN matches any entry in this list. Enter full or partial ISP or ASN names (e.g. Take-Two, Amazon, Hetzner, AS15169). Add entries here or via the right-click context menu on any player.  
   Default: `()`
 
-* **Custom Capture Filter** (INI: `CAPTURE_PREPEND_CUSTOM_CAPTURE_FILTER`)  
+* **Custom Capture Filter** (JSON: `CAPTURE_PREPEND_CUSTOM_CAPTURE_FILTER`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   Additional BPF filter prepended to the capture filter.  
   Default: `None`
 
-* **Block RTCP** (INI: `CAPTURE_FILTER_BLOCK_RTCP`)  
+* **Block RTCP** (JSON: `CAPTURE_FILTER_BLOCK_RTCP`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   Exclude RTCP (Real-Time Control Protocol) packets from capture.
 
@@ -185,39 +185,39 @@ RTCP packets can reveal IPs of third-party services such as Discord voice server
 Enable this to hide those IPs; disable to see them in the session table.  
   Default: `True`
 
-* **Block SSDP** (INI: `CAPTURE_FILTER_BLOCK_SSDP`)  
+* **Block SSDP** (JSON: `CAPTURE_FILTER_BLOCK_SSDP`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   Exclude SSDP (Simple Service Discovery Protocol) packets from capture (port 1900). These are local network device discovery broadcasts unrelated to gaming sessions.  
   Default: `True`
 
-* **Block RakNet** (INI: `CAPTURE_FILTER_BLOCK_RAKNET`)  
+* **Block RakNet** (JSON: `CAPTURE_FILTER_BLOCK_RAKNET`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   Exclude RakNet protocol packets from capture (port 19132). Used by Minecraft Bedrock Edition LAN discovery and similar services.  
   Default: `True`
 
-* **Block DTLS** (INI: `CAPTURE_FILTER_BLOCK_DTLS`)  
+* **Block DTLS** (JSON: `CAPTURE_FILTER_BLOCK_DTLS`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   Exclude DTLS (Datagram Transport Layer Security) packets from capture. Identified by payload inspection.  
   Default: `True`
 
-* **Block UAUDP** (INI: `CAPTURE_FILTER_BLOCK_UAUDP`)  
+* **Block UAUDP** (JSON: `CAPTURE_FILTER_BLOCK_UAUDP`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   Exclude UAUDP (Avaya/UA audio over UDP) packets from capture (port 4569).  
   Default: `True`
 
-* **Block ClassicSTUN** (INI: `CAPTURE_FILTER_BLOCK_CLASSICSTUN`)  
+* **Block ClassicSTUN** (JSON: `CAPTURE_FILTER_BLOCK_CLASSICSTUN`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   Exclude ClassicSTUN (Session Traversal Utilities for NAT) packets from capture (port 3478).  
   Default: `True`
 
-* **Block LLMNR** (INI: `CAPTURE_FILTER_BLOCK_LLMNR`)  
+* **Block LLMNR** (JSON: `CAPTURE_FILTER_BLOCK_LLMNR`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ IP Filters***  
   Exclude LLMNR (Link-Local Multicast Name Resolution) packets from capture (port 5355). These are Windows local network name resolution broadcasts unrelated to gaming sessions.  
   Default: `True`
 
 ### Session Settings
 
-* **Sessions Logging** (INI: `GUI_SESSIONS_LOGGING`)  
+* **Sessions Logging** (JSON: `GUI_SESSIONS_LOGGING`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Sessions Logging***  
   Log session data to the session logging directory:  
   - **Windows**: `%LocalAppData%\Session-Sniffer\Logging\Sessions\`  
@@ -225,239 +225,239 @@ Enable this to hide those IPs; disable to see them in the session table.
   - **macOS**: `~/Library/Application Support/Session-Sniffer/Logging/Sessions/`  
   Default: `True`
 
-* **Delete Empty Files** (INI: `GUI_SESSIONS_LOGGING_DELETE_EMPTY_FILES`)  
+* **Delete Empty Files** (JSON: `GUI_SESSIONS_LOGGING_DELETE_EMPTY_FILES`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Sessions Logging***  
   Automatically delete session log files with no players found.  
   Default: `False`
 
-* **Delete Empty Folders** (INI: `GUI_SESSIONS_LOGGING_DELETE_EMPTY_FOLDERS`)  
+* **Delete Empty Folders** (JSON: `GUI_SESSIONS_LOGGING_DELETE_EMPTY_FOLDERS`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Sessions Logging***  
   Automatically delete empty year, month, or day log folders.  
   Default: `False`
 
 
-* **Reset Player Ports on Rejoin** (INI: `GUI_RESET_PORTS_ON_REJOINS`)  
+* **Reset Player Ports on Rejoin** (JSON: `GUI_RESET_PORTS_ON_REJOINS`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ General***  
   Clear recorded player ports when a player rejoins the session.  
   Default: `True`
 
-* **Detected Server Color Enabled** (INI: `GUI_SERVERS_COLOR_ENABLED`)  
+* **Detected Server Color Enabled** (JSON: `GUI_SERVERS_COLOR_ENABLED`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Detected Servers***  
   Highlight detected game and hosting servers with a custom background color in the player tables.  
   Default: `True`
 
-* **Detected Server Color** (INI: `GUI_SERVERS_COLOR`)  
+* **Detected Server Color** (JSON: `GUI_SERVERS_COLOR`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Detected Servers***  
   Background color used to highlight detected game and hosting servers in the player tables (supports standard SVG color names or hex codes).  
   Default: `purple`
 
-* **Rate Graph Always on Top** (INI: `GUI_RATE_GRAPH_ALWAYS_ON_TOP`)  
+* **Rate Graph Always on Top** (JSON: `GUI_RATE_GRAPH_ALWAYS_ON_TOP`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Rate Graph***  
   Keep rate graph windows above all other windows by default.  
   Default: `True`
 
-* **Rate Graph Max History** (INI: `GUI_RATE_GRAPH_MAX_HISTORY`)  
+* **Rate Graph Max History** (JSON: `GUI_RATE_GRAPH_MAX_HISTORY`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Rate Graph***  
   Maximum number of seconds of rate history stored for the Rate Graph. Determines how far back in time you can scroll.  
   Default: `3600`
 
-* **Direct Ping (Fast)** (INI: `PINGER_LOCAL`)  
+* **Direct Ping (Fast)** (JSON: `PINGER_LOCAL`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Player Pinging***  
   Choose whether to send ping requests directly from your PC or through third-party web servers. Direct Ping provides significantly faster response times with no third-party rate limits, but your public IP may be visible to the target. When disabled, ping requests are routed through external servers to help hide your IP, but may be slower and subject to server rate limits or downtime.  
   Default: `True`
 
-* **Ping Count** (INI: `PING_COUNT`)  
+* **Ping Count** (JSON: `PING_COUNT`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Player Pinging***  
   Number of ping requests to send when probing a player or target. Set to 0 for continuous pinging until manually stopped.  
   Default: `4`
 
-* **Ping Interval** (INI: `PING_INTERVAL_MS`)  
+* **Ping Interval** (JSON: `PING_INTERVAL_MS`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Player Pinging***  
   Delay in milliseconds between consecutive ping requests.  
   Default: `250`
 
-* **Ping Timeout** (INI: `PING_TIMEOUT_MS`)  
+* **Ping Timeout** (JSON: `PING_TIMEOUT_MS`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Player Pinging***  
   Maximum time in milliseconds to wait for a probe response before considering the request lost or timed out.  
   Default: `1000`
 
-* **Ping Payload Size** (INI: `PING_PAYLOAD_BYTES`)  
+* **Ping Payload Size** (JSON: `PING_PAYLOAD_BYTES`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Player Pinging***  
   Size of the ping payload in bytes sent with ICMP and UDP probes.  
   Default: `32`
 
-* **Connected Rows Per Page** (INI: `GUI_CONNECTED_TABLE_ROWS_PER_PAGE`)  
+* **Connected Rows Per Page** (JSON: `GUI_CONNECTED_TABLE_ROWS_PER_PAGE`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Pagination***  
   Maximum rows per page in the connected-players table. 0 = show all.  
   Default: `0`
 
-* **Disconnected Rows Per Page** (INI: `GUI_DISCONNECTED_TABLE_ROWS_PER_PAGE`)  
+* **Disconnected Rows Per Page** (JSON: `GUI_DISCONNECTED_TABLE_ROWS_PER_PAGE`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Pagination***  
   Maximum rows per page in the disconnected-players table. 0 = show all.  
   Default: `0`
 
-* **Disconnected Timer** (INI: `GUI_DISCONNECTED_PLAYERS_TIMER`)  
+* **Disconnected Timer** (JSON: `GUI_DISCONNECTED_PLAYERS_TIMER`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Disconnected Players***  
   Seconds of inactivity before a player is marked disconnected.  
   Default: `10`
 
 ### Columns Settings
 
-* **Connected Shown Columns** (INI: `GUI_COLUMNS_CONNECTED_SHOWN`)  
+* **Connected Shown Columns** (JSON: `GUI_COLUMNS_CONNECTED_SHOWN`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Toggle Columns***  
   Columns shown in the connected-players table.  
   Default: `('Packets', 'PPS', 'Bandwidth', 'BPS', 'Hostname', 'Ports', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')`
 
-* **Disconnected Shown Columns** (INI: `GUI_COLUMNS_DISCONNECTED_SHOWN`)  
+* **Disconnected Shown Columns** (JSON: `GUI_COLUMNS_DISCONNECTED_SHOWN`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Toggle Columns***  
   Columns shown in the disconnected-players table.  
   Default: `('T. Session Time', 'Session Time', 'Packets', 'Bandwidth', 'Hostname', 'Ports', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')`
 
-* **Connected Sort Column** (INI: `GUI_CONNECTED_TABLE_SORT_COLUMN`)  
+* **Connected Sort Column** (JSON: `GUI_CONNECTED_TABLE_SORT_COLUMN`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Table Sorting***  
   Default column used to sort the connected-players table.  
   Default: `Last Rejoin`
 
-* **Connected Sort Order** (INI: `GUI_CONNECTED_TABLE_SORT_ORDER`)  
+* **Connected Sort Order** (JSON: `GUI_CONNECTED_TABLE_SORT_ORDER`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Table Sorting***  
   Default sort order used for the connected-players table.  
   Allowed values: `Ascending, Descending`.  
   Default: `Descending`
 
-* **Disconnected Sort Column** (INI: `GUI_DISCONNECTED_TABLE_SORT_COLUMN`)  
+* **Disconnected Sort Column** (JSON: `GUI_DISCONNECTED_TABLE_SORT_COLUMN`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Table Sorting***  
   Default column used to sort the disconnected-players table.  
   Default: `Last Seen`
 
-* **Disconnected Sort Order** (INI: `GUI_DISCONNECTED_TABLE_SORT_ORDER`)  
+* **Disconnected Sort Order** (JSON: `GUI_DISCONNECTED_TABLE_SORT_ORDER`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Table Sorting***  
   Default sort order used for the disconnected-players table.  
   Allowed values: `Ascending, Descending`.  
   Default: `Ascending`
 
-* **Show Date** (INI: `GUI_COLUMNS_DATETIME_SHOW_DATE`)  
+* **Show Date** (JSON: `GUI_COLUMNS_DATETIME_SHOW_DATE`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Datetime***  
   Display the date portion in datetime columns.  
   Default: `False`
 
-* **Show Time** (INI: `GUI_COLUMNS_DATETIME_SHOW_TIME`)  
+* **Show Time** (JSON: `GUI_COLUMNS_DATETIME_SHOW_TIME`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Datetime***  
   Display the time portion in datetime columns.  
   Default: `False`
 
-* **Show Elapsed Time** (INI: `GUI_COLUMNS_DATETIME_SHOW_ELAPSED_TIME`)  
+* **Show Elapsed Time** (JSON: `GUI_COLUMNS_DATETIME_SHOW_ELAPSED_TIME`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Datetime***  
   Display elapsed time in datetime columns.  
   Default: `True`
 
-* **Timezone Column Display** (INI: `GUI_COLUMNS_TIMEZONE_DISPLAY`)  
+* **Timezone Column Display** (JSON: `GUI_COLUMNS_TIMEZONE_DISPLAY`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Datetime***  
   Controls what is shown in the Time Zone column. 'Timezone' shows only the timezone name, 'Timezone + Local Time' appends the player's current local time, 'Local Time' shows only the local time.  
   Allowed values: `Timezone, Timezone + Local Time, Local Time`.  
   Default: `Timezone`
 
-* **Country Append Alpha-2** (INI: `GUI_COLUMNS_GEO_COUNTRY_APPEND_ALPHA2`)  
+* **Country Append Alpha-2** (JSON: `GUI_COLUMNS_GEO_COUNTRY_APPEND_ALPHA2`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Geo***  
   Append ISO 3166-1 alpha-2 code to country names.  
   Default: `True`
 
-* **Continent Append Alpha-2** (INI: `GUI_COLUMNS_GEO_CONTINENT_APPEND_ALPHA2`)  
+* **Continent Append Alpha-2** (JSON: `GUI_COLUMNS_GEO_CONTINENT_APPEND_ALPHA2`)  
   *Path: **Settings ➔ Preferences ➔ Columns ➔ Geo***  
   Append two-letter code to continent names.  
   Default: `True`
 
 ### Discord Settings
 
-* **Enabled** (INI: `DISCORD_PRESENCE`)  
+* **Enabled** (JSON: `DISCORD_PRESENCE`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Rich Presence (RPC)***  
   Enable Discord Rich Presence (RPC) status updates.  
   Default: `True`
 
-* **Presence Title** (INI: `DISCORD_PRESENCE_TITLE`)  
+* **Presence Title** (JSON: `DISCORD_PRESENCE_TITLE`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Rich Presence (RPC)***  
   Custom title text displayed in your Discord Rich Presence status (leave empty to disable, or use 2+ characters).  
   Default: `Sniffing session traffic`
 
-* **Enabled** (INI: `DISCORD_WEBHOOK_ENABLED`)  
+* **Enabled** (JSON: `DISCORD_WEBHOOK_ENABLED`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Mirror the live Connected/Disconnected players tables to a Discord channel via webhook.  
   Default: `False`
 
-* **Webhook URL** (INI: `DISCORD_WEBHOOK_URL`)  
+* **Webhook URL** (JSON: `DISCORD_WEBHOOK_URL`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Discord channel webhook URL (e.g. https://discord.com/api/webhooks/<id>/<token>).  
   Default: `None`
 
-* **Refresh Interval (s)** (INI: `DISCORD_WEBHOOK_REFRESH_INTERVAL`)  
+* **Refresh Interval (s)** (JSON: `DISCORD_WEBHOOK_REFRESH_INTERVAL`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Seconds between webhook updates. Lower values risk Discord rate limits (minimum 5).  
   Default: `15`
 
-* **Include Connected Table** (INI: `DISCORD_WEBHOOK_INCLUDE_CONNECTED`)  
+* **Include Connected Table** (JSON: `DISCORD_WEBHOOK_INCLUDE_CONNECTED`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Post the connected-players table.  
   Default: `True`
 
-* **Include Disconnected Table** (INI: `DISCORD_WEBHOOK_INCLUDE_DISCONNECTED`)  
+* **Include Disconnected Table** (JSON: `DISCORD_WEBHOOK_INCLUDE_DISCONNECTED`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Post the disconnected-players table.  
   Default: `True`
 
-* **Max Rows Per Table** (INI: `DISCORD_WEBHOOK_MAX_ROWS_PER_TABLE`)  
+* **Max Rows Per Table** (JSON: `DISCORD_WEBHOOK_MAX_ROWS_PER_TABLE`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Maximum rows shown per table (extra rows are summarized as "… and N more").  
   Default: `25`
 
-* **Max Connected Players** (INI: `DISCORD_WEBHOOK_MAX_CONNECTED_PLAYERS`)  
+* **Max Connected Players** (JSON: `DISCORD_WEBHOOK_MAX_CONNECTED_PLAYERS`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Maximum number of connected players sent to the webhook. Set to 0 to include all players.  
   Default: `0`
 
-* **Max Disconnected Players** (INI: `DISCORD_WEBHOOK_MAX_DISCONNECTED_PLAYERS`)  
+* **Max Disconnected Players** (JSON: `DISCORD_WEBHOOK_MAX_DISCONNECTED_PLAYERS`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Maximum number of disconnected players sent to the webhook. Set to 0 to include all players.  
   Default: `0`
 
-* **Output Format** (INI: `DISCORD_WEBHOOK_FORMAT`)  
+* **Output Format** (JSON: `DISCORD_WEBHOOK_FORMAT`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Desktop: wide bordered table inside a code block (best on PC).
 Mobile: per-player markdown blocks rendered inside a Discord embed (readable on phone Discord).  
   Allowed values: `Desktop, Mobile`.  
   Default: `Desktop`
 
-* **Connected Columns** (INI: `DISCORD_WEBHOOK_COLUMNS_CONNECTED`)  
+* **Connected Columns** (JSON: `DISCORD_WEBHOOK_COLUMNS_CONNECTED`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Columns shown in the connected-players webhook table.  
   Default: `('Usernames', 'IP Address', 'Country', 'Ports', 'Packets', 'Session Time', 'Last Rejoin')`
 
-* **Disconnected Columns** (INI: `DISCORD_WEBHOOK_COLUMNS_DISCONNECTED`)  
+* **Disconnected Columns** (JSON: `DISCORD_WEBHOOK_COLUMNS_DISCONNECTED`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Columns shown in the disconnected-players webhook table.  
   Default: `('Usernames', 'IP Address', 'Country', 'Ports', 'Packets', 'Session Time', 'Last Seen')`
 
 ### Web Server Settings
 
-* **Enable Web Server** (INI: `WEBSERVER_ENABLED`)  
+* **Enable Web Server** (JSON: `WEBSERVER_ENABLED`)  
   *Path: **Settings ➔ Preferences ➔ Web Server ➔ Connection***  
   Enable local web server for browser access to live session data.  
   Default: `False`
 
-* **Host** (INI: `WEBSERVER_HOST`)  
+* **Host** (JSON: `WEBSERVER_HOST`)  
   *Path: **Settings ➔ Preferences ➔ Web Server ➔ Connection***  
   IP address to bind the web server to (0.0.0.0 = all interfaces).  
   Default: `0.0.0.0`
 
-* **Port** (INI: `WEBSERVER_PORT`)  
+* **Port** (JSON: `WEBSERVER_PORT`)  
   *Path: **Settings ➔ Preferences ➔ Web Server ➔ Connection***  
   Port number for the web server (1-65535).  
   Default: `80`
 
-* **Username** (INI: `WEBSERVER_USERNAME`)  
+* **Username** (JSON: `WEBSERVER_USERNAME`)  
   *Path: **Settings ➔ Preferences ➔ Web Server ➔ Authentication***  
   Optional HTTP Basic Auth username. Leave empty to disable authentication.  
   Default: `None`
 
-* **Password** (INI: `WEBSERVER_PASSWORD`)  
+* **Password** (JSON: `WEBSERVER_PASSWORD`)  
   *Path: **Settings ➔ Preferences ➔ Web Server ➔ Authentication***  
   Optional HTTP Basic Auth password. Authentication is enabled only when both username and password are set.  
   Default: `None`
@@ -466,121 +466,121 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 ### Looky System Settings
 
-* **Enable Looky System** (INI: `LOOKY_ENABLED`)  
+* **Enable Looky System** (JSON: `LOOKY_ENABLED`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System***  
   Master toggle for all Looky System features. Disabling this prevents any Looky System API calls.  
   Default: `True`
 
-* **Restrict to GTA5 Process** (INI: `LOOKY_EXCLUSIVE_GTA5_PROCESS`)  
+* **Restrict to GTA5 Process** (JSON: `LOOKY_EXCLUSIVE_GTA5_PROCESS`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System***  
   Only perform Looky System auto-resolve queries when capture is actively filtering traffic on the running GTA V process (PID), ensuring queries only run for player IP addresses communicating with the active GTA V game session.  
   *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing), external process inspection is not possible, so this restriction is automatically bypassed and queries run for all captured non-third-party player IPs.  
   Default: `True`
 
-* **Game Version** (INI: `LOOKY_GAME_VERSION`)  
+* **Game Version** (JSON: `LOOKY_GAME_VERSION`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System***  
   Version filter applied to Looky System database queries (background auto-resolve and manual lookups). Crawler requests automatically target the active running game edition.  
   Allowed values: `Both, Legacy, Enhanced`.  
   Default: `Both`
 
-* **API Key** (INI: `LOOKY_API_KEY`)  
+* **API Key** (JSON: `LOOKY_API_KEY`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System***  
   Your Looky System Bearer token. Required for all Looky System features — auto-resolve, manual lookups, and crawler requests.  
   Default: `None`
 
-* **Session Host Detection** (INI: `GUI_SESSION_HOST_DETECTION`)  
+* **Session Host Detection** (JSON: `GUI_SESSION_HOST_DETECTION`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host***  
   Detect and track the session host for the active game session.  
   Default: `True`
 
-* **Session Host Table Icon** (INI: `GUI_SESSION_HOST_ICON`)  
+* **Session Host Table Icon** (JSON: `GUI_SESSION_HOST_ICON`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host***  
   Display the crown icon next to the session host IP address in the session tables.  
   Default: `True`
 
-* **Solo Session Suspend Duration** (INI: `GTA5_SOLO_SESSION_DURATION`)  
+* **Solo Session Suspend Duration** (JSON: `GTA5_SOLO_SESSION_DURATION`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Solo Public Session***  
   Duration in seconds to suspend the GTA5 process to trigger a solo public session (6-60).  
   Default: `8`
 
-* **High Rate Monitor Mode** (INI: `GTA5_HIGH_RATE_MONITOR_MODE`)  
+* **High Rate Monitor Mode** (JSON: `GTA5_HIGH_RATE_MONITOR_MODE`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
   Detection method for high packet rate players:  
   * `Smart` — dynamically calculates the session average PPS across connected players and flags players exceeding it by at least 20% and 3 PPS (with a minimum floor of 20 PPS).  
   * `Manual` — uses fixed PPS and BPS thresholds.  
   Default: `Smart`
 
-* **High Rate Monitor Table Icon** (INI: `GTA5_HIGH_RATE_MONITOR_ICON`)  
+* **High Rate Monitor Table Icon** (JSON: `GTA5_HIGH_RATE_MONITOR_ICON`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
   Display the High Rate Monitor speedometer icon in the IP Address column for players exceeding rate thresholds.  
   Default: `True`
 
-* **High Rate Monitor Run in Background** (INI: `GTA5_HIGH_RATE_MONITOR_RUN_IN_BACKGROUND`)  
+* **High Rate Monitor Run in Background** (JSON: `GTA5_HIGH_RATE_MONITOR_RUN_IN_BACKGROUND`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
   When enabled, the High Rate Monitor continuously tracks player packet rates in the background even when the Player Resolver window is closed. When disabled, player rate monitoring is only active while the Player Resolver window is open.  
   Default: `True`
 
-* **High Rate Monitor Auto-Select in Table** (INI: `GTA5_HIGH_RATE_MONITOR_AUTO_SELECT`)  
+* **High Rate Monitor Auto-Select in Table** (JSON: `GTA5_HIGH_RATE_MONITOR_AUTO_SELECT`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
   Automatically select flagged high-rate players in the connected-players table.  
   Default: `True`
 
-* **High Rate Monitor PPS Threshold** (INI: `GTA5_HIGH_RATE_MONITOR_PPS_THRESHOLD`)  
+* **High Rate Monitor PPS Threshold** (JSON: `GTA5_HIGH_RATE_MONITOR_PPS_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
   Minimum Packets Per Second required to flag a player as high-rate traffic (20-50).  
   Default: `30`
 
-* **High Rate Monitor BPS Threshold** (INI: `GTA5_HIGH_RATE_MONITOR_BPS_THRESHOLD`)  
+* **High Rate Monitor BPS Threshold** (JSON: `GTA5_HIGH_RATE_MONITOR_BPS_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
   Minimum bandwidth in kilobytes per second (KB/s) required to flag a player as high-rate traffic (3-500).  
   Default: `5`
 
-* **High Rate Monitor Duration** (INI: `GTA5_HIGH_RATE_MONITOR_DURATION_THRESHOLD`)  
+* **High Rate Monitor Duration** (JSON: `GTA5_HIGH_RATE_MONITOR_DURATION_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
   Number of consecutive seconds player traffic must exceed the active rate threshold in Smart mode or both thresholds in Manual mode (0-10, where 0 is immediate).  
   Default: `1`
 
-* **Player Identifier Table Icon** (INI: `GTA5_PLAYER_IDENTIFIER_ICON`)  
+* **Player Identifier Table Icon** (JSON: `GTA5_PLAYER_IDENTIFIER_ICON`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Display the Player Identifier target icon in the IP Address column for players identified by the tool.  
   Default: `True`
 
-* **Player Identifier Spike Z-Score** (INI: `GTA5_PLAYER_IDENTIFIER_SPIKE_ZSCORE`)  
+* **Player Identifier Spike Z-Score** (JSON: `GTA5_PLAYER_IDENTIFIER_SPIKE_ZSCORE`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Statistical sensitivity threshold (z-score) to detect traffic spikes during correlation (1.0-20.0).  
   Default: `3.0`
 
-* **Player Identifier Spike Duration** (INI: `GTA5_PLAYER_IDENTIFIER_SPIKE_SECONDS`)  
+* **Player Identifier Spike Duration** (JSON: `GTA5_PLAYER_IDENTIFIER_SPIKE_SECONDS`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Number of consecutive seconds a traffic burst must sustain to identify a player (1-30).  
   Default: `3`
 
-* **Player Identifier Baseline Duration** (INI: `GTA5_PLAYER_IDENTIFIER_BASELINE_SECONDS`)  
+* **Player Identifier Baseline Duration** (JSON: `GTA5_PLAYER_IDENTIFIER_BASELINE_SECONDS`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Duration in seconds to profile quiet background traffic before triggering player resolution (5-120).  
   Default: `10`
 
-* **Player Identifier Contamination Z-Score** (INI: `GTA5_PLAYER_IDENTIFIER_CONTAMINATION_ZSCORE`)  
+* **Player Identifier Contamination Z-Score** (JSON: `GTA5_PLAYER_IDENTIFIER_CONTAMINATION_ZSCORE`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Z-score threshold for detecting baseline contamination. Aborts baseline if an IP sustains this z-score (3.0-50.0).  
   Default: `10.0`
 
-* **Player Identifier Contamination Duration** (INI: `GTA5_PLAYER_IDENTIFIER_CONTAMINATION_SECONDS`)  
+* **Player Identifier Contamination Duration** (JSON: `GTA5_PLAYER_IDENTIFIER_CONTAMINATION_SECONDS`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Consecutive seconds an IP must stay above the contamination z-score to trigger a baseline abort (1-30).  
   Default: `5`
 
-* **Player Identifier Contamination Grace Period** (INI: `GTA5_PLAYER_IDENTIFIER_CONTAMINATION_MIN_SAMPLES`)  
+* **Player Identifier Contamination Grace Period** (JSON: `GTA5_PLAYER_IDENTIFIER_CONTAMINATION_MIN_SAMPLES`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Minimum samples collected before contamination checking activates (5-60).  
   Default: `15`
 
-* **Player Identifier Baseline Timeout** (INI: `GTA5_PLAYER_IDENTIFIER_BASELINE_TIMEOUT`)  
+* **Player Identifier Baseline Timeout** (JSON: `GTA5_PLAYER_IDENTIFIER_BASELINE_TIMEOUT`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Maximum time limit in seconds for the baseline phase before forcing baseline lock (10-300).  
   Default: `30`
 
-* **Player Identifier Session Drift Z-Score** (INI: `GTA5_PLAYER_IDENTIFIER_SESSION_DRIFT_ZSCORE`)  
+* **Player Identifier Session Drift Z-Score** (JSON: `GTA5_PLAYER_IDENTIFIER_SESSION_DRIFT_ZSCORE`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Aggregate z-score threshold across all tracked IPs for detecting session-wide traffic drift (1.0-30.0).  
   Default: `6.0`
@@ -696,73 +696,93 @@ Looky System is tailored for GTA Online and is only active when the GTA V Featur
 ### 4. Save and Apply
 * Click **Save** to save and apply the configuration.
 
-# UserIP INI databases Configuration
+# UserIP JSON Databases Configuration
 
-## What's an UserIP database ?
+## What's a UserIP database?
 
-A UserIP database tracks users by linking their in-game usernames to their IP addresses.
+A UserIP database tracks users by linking their in-game usernames to their IP addresses (along with optional per-entry notes).
 
 In earlier versions, the script used a single database, `Blacklist.ini`, for blacklisting users.  
 Since [v1.1.8](https://github.com/BUZZARDGTA/Session-Sniffer/releases/tag/v1.1.8), you can create multiple lists with custom behaviors to better suit your needs.
 
-By default, these lists are generated the first time the script runs:
+By default, these `.json` database files are generated the first time the application runs:
 
-* Blacklist.ini: Highlights users in red and suspends the GTA5 process as a protection.
-* Enemylist.ini: Highlights users in yellow and notifies you when they join the session.
-* Friendlist.ini: Highlights users in green while keeping voice notifications about them.
-* Randomlist.ini: Highlights users in white while suppressing notifications about them.
-* Searchlist.ini: Highlights users in white and tracks whose IPs you are searching for.
+* `Blacklist.json`: Highlights users in red and notifies/logs when they are detected.
+* `Enemylist.json`: Highlights users in dark goldenrod and notifies you when they join the session.
+* `Friendlist.json`: Highlights users in dark green while keeping voice notifications about them.
+* `Randomlist.json`: Highlights users in black while suppressing popup notifications about them.
+* `Searchlist.json`: Highlights users in blue and tracks whose IPs you are searching for.
 
 
-You can create, import, export, and delete UserIP database files, as well as customize their settings and manage entries, directly within the application using the **UserIP Manager** (accessed via **Settings -> UserIP Manager** or by right-clicking any player in the table). These database files are stored inside the `UserIP Databases` directory in the script folder. Automated and manual backups of all UserIP databases are stored inside the `UserIP Databases Backups` directory as ZIP archives.
+You can create, import, export, and delete UserIP database files, as well as customize their settings and manage entries (including inline-editable **Notes**), directly within the application using the **UserIP Manager** (accessed via **Settings -> UserIP Manager** or by right-clicking any player in the table). These database files are stored inside the `UserIP Databases` directory in Roaming AppData. Automated and manual backups of all UserIP databases are stored inside the `UserIP Databases Backups` directory as ZIP archives.
 
 ## UserIP Settings
 
-These are settings specific to each UserIP database's configuration. You can customize them using the visual editor inside the **UserIP Manager**.
+These are settings specific to each UserIP database's `settings` JSON object. You can customize them using the visual editor inside the **UserIP Manager**.
 
 For detailed explanations of each UserIP database setting, **click to expand below:**
 
 <details>
 <summary>📖 UserIP Database Settings Details (Click to Expand/Collapse)</summary>
 
-* `<ENABLED>`  
+* `ENABLED`  
 Determine if you want to enable this UserIP database.  
-Default: `True`
+Default: `true`
 
-* `<COLOR>`  
-Determine which color will be applied to these users in the GUI tables. Valid values include any standard SVG color name (e.g., `RED`, `GREEN`, `BLUE`).
+* `COLOR`  
+Determine which color will be applied to these users in the GUI tables. Valid values include any standard SVG/CSS color name (e.g., `"RED"`, `"DARKGREEN"`, `"BLUE"`), `#RRGGBB` hex code, or `""` for no custom color.
 
-* `<LOG>`  
+* `LOG`  
 Determine if you want to log these users to the UserIP logging file when they are detected.  
-Default: `True`
+Default: `false` (`true` on default built-in databases)
 
-* `<NOTIFICATIONS>`  
+* `NOTIFICATIONS`  
 Determine if you want to display a notification dialog when a user from this database is detected.  
-Default: `True`
+Default: `false`
 
-* `<VOICE_NOTIFICATIONS>`  
+* `VOICE_NOTIFICATIONS`  
 The voice that will play when a user is detected or disconnects.  
-Allowed values: `Male`, `Female`, `False` (disable).  
-Default: `False`
+Allowed values: `"Male"`, `"Female"`, `false` (disable).  
+Default: `false`
 
-* `<PROTECTION>`  
-Trigger a protection action when a user is found.  
-Allowed values: `Suspend_Process`, `False` (disable).  
-Default: `False`
+* `PROTECTION`  
+Trigger process suspension protection when a user from this database is found (when supported by the active feature set).  
+Allowed values: `true`, `false`.  
+Default: `false`
 
-* `<PROTECTION_SUSPEND_PROCESS_MODE>`  
-Specifies the duration (in seconds) for which the process (configured in the app settings) will be suspended when `PROTECTION` is set to `Suspend_Process`.  
-- **Number**: Specify a duration in seconds (e.g., `5` or `8`).  
-- **Auto**: Keep the process suspended as long as the IP is detected in the session.  
-- **Manual**: Suspend for a fixed number of seconds (defaults to 60) without smart resume behavior. You can also specify an exact duration, e.g., `Manual(5)`.  
+* `PROTECTION_SUSPEND_PROCESS_MODE`  
+Specifies the suspension mode or duration (in seconds) when `PROTECTION` is `true`.  
+- `"Auto"`: Keep the process suspended while the player's IP remains active in the session.  
+- **Integer**: Suspend for a fixed number of seconds (e.g., `10`).  
+Default: `"Auto"`
 
 </details>
 
 ## UserIP Entries
 
-UserIP databases and the UserIP Manager support single IP addresses, IP ranges, and CIDR blocks:
+Each entry in the `entries` array of a UserIP `.json` database file is a structured JSON object with metadata and ISO-8601 local timestamps:
 
-- **Single IP Address**: `<USERNAME>=<IP>` (e.g., `username=192.168.1.100`)
-- **IP Range**: `<USERNAME>=<IP_START>-<IP_END>` (e.g., `username=192.168.1.1-192.168.1.50`)
-- **CIDR Block**: `<USERNAME>=<SUBNET>/<MASK>` (e.g., `username=192.168.1.0/24`)
+```json
+{
+    "username": "ExamplePlayer",
+    "ip": "192.168.1.100",
+    "is_looky": false,
+    "notes": "Met in session",
+    "source": "Session",
+    "detections_count": 3,
+    "added_at": "2026-10-15T12:30:00+02:00",
+    "updated_at": "2026-10-15T12:45:00+02:00",
+    "first_seen_at": "2026-10-15T12:31:10+02:00",
+    "last_seen_at": "2026-10-15T13:15:42+02:00"
+}
+```
 
+UserIP databases and the **UserIP Manager** support single IP addresses, IP ranges, CIDR blocks, notes, origin tracking, detection counters, and timestamps:
+
+- **Single IP Address**: `"192.168.1.100"`
+- **IP Range**: `"192.168.1.1-192.168.1.50"`
+- **CIDR Block**: `"192.168.1.0/24"`
+- **Notes** (`"notes"`): Optional text note editable inline in the **UserIP Manager**, via the right-click **UserIP -> Edit Note…** menu on any known player in the session tables, and displayed in the **Usernames** column hover tooltip and UserIP detection dialog.
+- **Source** (`"source"`): Tracks how the entry was added (`"Manual"`, `"Session"`, `"Looky"`, `"Auto-IP"`, or `"Import"`).
+- **Detections** (`"detections_count"`): Automatically incremented each time the entry is matched in a live session.
+- **Timestamps** (`"added_at"`, `"updated_at"`, `"first_seen_at"`, `"last_seen_at"`): Stored as ISO-8601 strings with local timezone offset and displayed as sortable columns in the **UserIP Manager**, in the **Usernames** column hover tooltip, and in the **UserIP Detected** dialog.
