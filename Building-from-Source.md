@@ -95,7 +95,7 @@ The compiled executable will be located at:
 Grant capture permissions to the standalone binary:
 
 ```bash
-sudo setcap cap_net_raw,cap_net_admin=eip .github/workflows/dist/Session_Sniffer
+sudo setcap cap_net_raw,cap_net_admin,cap_sys_ptrace=eip .github/workflows/dist/Session_Sniffer
 ```
 
 Launch the compiled application:

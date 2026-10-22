@@ -42,7 +42,7 @@ Because web browsers download standalone files without execute permissions, foll
 3. **Make the binary executable and grant raw capture capabilities**:
    ```bash
    chmod +x Session_Sniffer
-   sudo setcap cap_net_raw,cap_net_admin=eip Session_Sniffer
+   sudo setcap cap_net_raw,cap_net_admin,cap_sys_ptrace=eip Session_Sniffer
    ```
    > [!NOTE]
    > - `chmod +x`: Sets the executable bit so the binary can be run.
