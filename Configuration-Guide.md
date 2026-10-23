@@ -473,7 +473,7 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Restrict to GTA5 Process** (JSON: `LOOKY_EXCLUSIVE_GTA5_PROCESS`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System***  
-  Only perform Looky System auto-resolve queries when capture is actively filtering traffic on the running GTA V process (PID), ensuring queries only run for player IP addresses communicating with the active GTA V game session.  
+  Only send captured player IPs to Looky System when they are confirmed GTA V traffic (the packets went through the GTA V process's own UDP sockets). This works whether the Target Process is GTA V or set to sniff all traffic. IP lookups opened outside the session tables (Leaderboard, Logs, UserIP Manager) still require the Target Process to be GTA V. When disabled, all captured non-third-party player IPs are sent.  
   *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing), external process inspection is not possible, so this restriction is automatically bypassed and queries run for all captured non-third-party player IPs.  
   Default: `True`
 
