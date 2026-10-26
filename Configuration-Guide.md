@@ -366,6 +366,11 @@ Enable this to hide those IPs; disable to see them in the session table.
   Append two-letter code to continent names.  
   Default: `True`
 
+* **Show UserIP Notes** (JSON: `GUI_COLUMNS_USERNAMES_SHOW_NOTES`)  
+  *Path: **Settings ➔ Preferences ➔ Columns ➔ Usernames***  
+  Append UserIP database notes in parentheses to the Usernames column (e.g. "Username (Note)").  
+  Default: `True`
+
 ### Discord Settings
 
 * **Enabled** (JSON: `DISCORD_PRESENCE`)  
@@ -782,7 +787,7 @@ UserIP databases and the **UserIP Manager** support single IP addresses, IP rang
 - **Single IP Address**: `"192.168.1.100"`
 - **IP Range**: `"192.168.1.1-192.168.1.50"`
 - **CIDR Block**: `"192.168.1.0/24"`
-- **Notes** (`"notes"`): Optional text note editable inline in the **UserIP Manager**, via the right-click **UserIP -> Edit Note…** menu on any known player in the session tables, and displayed in the **Usernames** column hover tooltip and UserIP detection dialog.
+- **Notes** (`"notes"`): Optional text note editable inline in the **UserIP Manager**, via the right-click **UserIP -> Edit Note…** menu on any known player in the session tables, and displayed directly in the **Usernames** column (when **Show UserIP Notes** is enabled), in the **Usernames** column hover tooltip, and in the UserIP detection dialog.
 - **Source** (`"source"`): Tracks how the entry was added (`"Manual"`, `"Session"`, `"Looky"`, `"Auto-IP"`, or `"Import"`).
 - **Detections** (`"detections_count"`): Automatically incremented each time the entry is matched in a live session.
 - **Timestamps** (`"added_at"`, `"updated_at"`, `"first_seen_at"`, `"last_seen_at"`): Stored as ISO-8601 strings with local timezone offset and displayed as sortable columns in the **UserIP Manager**, in the **Usernames** column hover tooltip, and in the **UserIP Detected** dialog.
