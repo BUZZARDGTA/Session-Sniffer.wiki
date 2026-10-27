@@ -121,15 +121,15 @@ For detailed explanations of each setting, **click to expand below:**
   Allowed values: `None, GTA V, RDR2`.  
   Default: `None`
 
-* **Target Process (PID)** (JSON: `CAPTURE_FILTER_PROCESS_PID`)  
+* **Capture Scope** (JSON: `CAPTURE_FILTER_PROCESS_PID`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
-  When running locally on this PC, restrict the packet sniffer to only capture network traffic belonging directly to the specified Process ID (PID) by matching its active local UDP socket ports. You can also pick a running process via **Capture ➔ Target Process (PID)...** in the menu bar. All background noise and other applications on your computer will be completely ignored.  
+  When running locally on this PC, restrict the packet sniffer to only capture network traffic belonging directly to the specified Process ID (PID) by matching its active local UDP socket ports. Use the **Specific Process** option to pick a running process, or the browse button to open the advanced process selector. All background noise and other applications on your computer will be completely ignored.  
   - When set to `Disabled` (0) and not tracking by process name, the sniffer captures all local UDP traffic without process filtering.  
   - When set to a specific PID (> 0), only traffic for that PID is captured.  
   *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing or a secondary adapter), external process socket inspection is not possible, so this restriction is automatically bypassed.  
   Default: `Disabled (0)`
 
-* **Track Target Process by Name** (JSON: `CAPTURE_FILTER_PROCESS_TRACK_BY_NAME`)  
+* **Track Target Process By Name** (JSON: `CAPTURE_FILTER_PROCESS_TRACK_BY_NAME`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
   When enabled, Session Sniffer tracks the selected target executable name instead of locking onto a static PID. If the game or application restarts (resulting in a new PID), or if you switch between game editions (such as GTA V Legacy `GTA5.exe` and GTA V Enhanced `GTA5_Enhanced.exe`), Session Sniffer automatically re-detects the new process, verifies its Authenticode signature, re-binds the active UDP socket ports, and continues capturing without requiring any manual intervention. When the tracked application closes, Session Sniffer pauses packet capture until the executable launches again rather than falling back to capturing all background traffic.  
   Default: `True`
@@ -137,18 +137,18 @@ For detailed explanations of each setting, **click to expand below:**
 * **Overflow Timer** (JSON: `CAPTURE_OVERFLOW_TIMER`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
   When the capture falls behind real time (e.g. during a sudden spike of incoming packets),
-scapy buffers the backlog and delivers packets with increasing latency —
+the capture engine buffers the backlog and delivers packets with increasing latency —
 meaning you are processing old traffic instead of live sessions.
 
 This threshold defines the maximum allowed packet latency (in seconds).
-If a packet arrives more than this many seconds late, the capture is automatically
-restarted to resync with real time and the stale backlog is discarded.
+If a packet arrives more than this many seconds late, stale packets are automatically
+dropped to catch up with real time without restarting the capture.
 
 Recommended: 3-5 seconds — low enough to recover quickly without triggering on brief spikes.
 
-Disabled (0): The capture never auto-restarts.
+Disabled (0): Stale packets are never auto-dropped.
 Under heavy traffic the sniffer will keep falling further behind real time,
-showing outdated player data and missing live connections until traffic subsides or you restart manually.  
+showing outdated player data and missing live connections until traffic subsides.  
   Default: `3`
 
 * **PS3 Name Resolver** (JSON: `CAPTURE_PS3_NAME_RESOLVER`)  
@@ -277,12 +277,12 @@ Enable this to hide those IPs; disable to see them in the session table.
   Default: `32`
 
 * **Connected Rows Per Page** (JSON: `GUI_CONNECTED_TABLE_ROWS_PER_PAGE`)  
-  *Path: **Settings ➔ Preferences ➔ Session ➔ Pagination***  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Table Pagination***  
   Maximum rows per page in the connected-players table. 0 = show all.  
   Default: `0`
 
 * **Disconnected Rows Per Page** (JSON: `GUI_DISCONNECTED_TABLE_ROWS_PER_PAGE`)  
-  *Path: **Settings ➔ Preferences ➔ Session ➔ Pagination***  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Table Pagination***  
   Maximum rows per page in the disconnected-players table. 0 = show all.  
   Default: `0`
 
@@ -304,12 +304,12 @@ Enable this to hide those IPs; disable to see them in the session table.
 ### Columns Settings
 
 * **Connected Shown Columns** (JSON: `GUI_COLUMNS_CONNECTED_SHOWN`)  
-  *Path: **Settings ➔ Preferences ➔ Columns ➔ Toggle Columns***  
+  *Path: **Settings ➔ Preferences ➔ Columns ➔ Column Visibility***  
   Columns shown in the connected-players table.  
   Default: `('Packets', 'PPS', 'Bandwidth', 'BPS', 'Hostname', 'Ports', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')`
 
 * **Disconnected Shown Columns** (JSON: `GUI_COLUMNS_DISCONNECTED_SHOWN`)  
-  *Path: **Settings ➔ Preferences ➔ Columns ➔ Toggle Columns***  
+  *Path: **Settings ➔ Preferences ➔ Columns ➔ Column Visibility***  
   Columns shown in the disconnected-players table.  
   Default: `('T. Session Time', 'Session Time', 'Packets', 'Bandwidth', 'Hostname', 'Ports', 'Country', 'Region', 'ASN / ISP', 'Mobile', 'VPN', 'Hosting', 'Pinging')`
 
@@ -336,33 +336,33 @@ Enable this to hide those IPs; disable to see them in the session table.
   Default: `Ascending`
 
 * **Show Date** (JSON: `GUI_COLUMNS_DATETIME_SHOW_DATE`)  
-  *Path: **Settings ➔ Preferences ➔ Columns ➔ Datetime***  
+  *Path: **Settings ➔ Preferences ➔ Columns ➔ Date & Time Formatting***  
   Display the date portion in datetime columns.  
   Default: `False`
 
 * **Show Time** (JSON: `GUI_COLUMNS_DATETIME_SHOW_TIME`)  
-  *Path: **Settings ➔ Preferences ➔ Columns ➔ Datetime***  
+  *Path: **Settings ➔ Preferences ➔ Columns ➔ Date & Time Formatting***  
   Display the time portion in datetime columns.  
   Default: `False`
 
 * **Show Elapsed Time** (JSON: `GUI_COLUMNS_DATETIME_SHOW_ELAPSED_TIME`)  
-  *Path: **Settings ➔ Preferences ➔ Columns ➔ Datetime***  
+  *Path: **Settings ➔ Preferences ➔ Columns ➔ Date & Time Formatting***  
   Display elapsed time in datetime columns.  
   Default: `True`
 
 * **Timezone Column Display** (JSON: `GUI_COLUMNS_TIMEZONE_DISPLAY`)  
-  *Path: **Settings ➔ Preferences ➔ Columns ➔ Datetime***  
+  *Path: **Settings ➔ Preferences ➔ Columns ➔ Date & Time Formatting***  
   Controls what is shown in the Time Zone column. 'Timezone' shows only the timezone name, 'Timezone + Local Time' appends the player's current local time, 'Local Time' shows only the local time.  
   Allowed values: `Timezone, Timezone + Local Time, Local Time`.  
   Default: `Timezone`
 
-* **Country Append Alpha-2** (JSON: `GUI_COLUMNS_GEO_COUNTRY_APPEND_ALPHA2`)  
-  *Path: **Settings ➔ Preferences ➔ Columns ➔ Geo***  
+* **Append Country Code** (JSON: `GUI_COLUMNS_GEO_COUNTRY_APPEND_ALPHA2`)  
+  *Path: **Settings ➔ Preferences ➔ Columns ➔ Geolocation Data***  
   Append ISO 3166-1 alpha-2 code to country names.  
   Default: `True`
 
-* **Continent Append Alpha-2** (JSON: `GUI_COLUMNS_GEO_CONTINENT_APPEND_ALPHA2`)  
-  *Path: **Settings ➔ Preferences ➔ Columns ➔ Geo***  
+* **Append Continent Code** (JSON: `GUI_COLUMNS_GEO_CONTINENT_APPEND_ALPHA2`)  
+  *Path: **Settings ➔ Preferences ➔ Columns ➔ Geolocation Data***  
   Append two-letter code to continent names.  
   Default: `True`
 
@@ -393,7 +393,7 @@ Enable this to hide those IPs; disable to see them in the session table.
   Discord channel webhook URL (e.g. https://discord.com/api/webhooks/<id>/<token>).  
   Default: `None`
 
-* **Refresh Interval (s)** (JSON: `DISCORD_WEBHOOK_REFRESH_INTERVAL`)  
+* **Refresh Interval** (JSON: `DISCORD_WEBHOOK_REFRESH_INTERVAL`)  
   *Path: **Settings ➔ Preferences ➔ Discord ➔ Webhook***  
   Seconds between webhook updates. Lower values risk Discord rate limits (minimum 5).  
   Default: `15`
@@ -490,7 +490,7 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 * **Solo Session Suspend Duration** (JSON: `SOLO_SESSION_DURATION`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Solo Public Session***  
   Duration in seconds to suspend the GTA5 process to trigger a solo public session (6-60).  
-  Default: `8`
+  Default: `6`
 
 * **Session Host Detection** (JSON: `GUI_SESSION_HOST_DETECTION`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host***  
@@ -561,8 +561,8 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Player High Rate Monitor Duration** (JSON: `HIGH_RATE_MONITOR_DURATION_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
-  Number of consecutive seconds player traffic must exceed the active rate threshold in Smart mode or both thresholds in Manual mode (0-10, where 0 is immediate).  
-  Default: `1`
+  Number of consecutive seconds player traffic must exceed the active rate threshold in Smart mode or both thresholds in Manual mode (1-10).  
+  Default: `3`
 
 * **Player Identifier Table Icon** (JSON: `PLAYER_IDENTIFIER_ICON`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
