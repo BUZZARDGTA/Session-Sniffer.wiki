@@ -528,16 +528,6 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Number of consecutive seconds a relay IP must sustain the minimum PPS rate before triggering relay detection (1-30).  
   Default: `3`
 
-* **Session Relay Minimum Sent Packets** (JSON: `GTA5_RELAY_MIN_SENT_PACKETS`)  
-  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Relays***  
-  Minimum number of outgoing packets sent to the relay IP required for relay detection (0-1000).  
-  Default: `1`
-
-* **Session Relay Minimum Upload Bytes** (JSON: `GTA5_RELAY_MIN_UPLOAD_BYTES`)  
-  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Relays***  
-  Minimum outgoing bytes uploaded to the relay IP required for relay detection (0-65535).  
-  Default: `46`
-
 * **Session Relay Minimum Bandwidth** (JSON: `GTA5_RELAY_MIN_BANDWIDTH_KB`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Relays***  
   Minimum bandwidth in kilobytes (KB) on the primary relay direction (Download or Upload) required for relay detection (1-1024).  
