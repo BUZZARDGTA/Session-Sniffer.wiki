@@ -503,6 +503,41 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Display the crown icon next to the session host IP address in the session tables.  
   Default: `True`
 
+* **Session Relay Table Icon** (JSON: `GTA5_RELAY_ICON`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Relays***  
+  Display the relay icon next to detected GTA5 relay IP addresses in the session tables.  
+  Default: `True`
+
+* **Session Relay Packet Threshold** (JSON: `GTA5_RELAY_PACKET_THRESHOLD`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Relays***  
+  Minimum number of packets that must be exchanged with a relay IP before it is detected as an active relay (10-10000).  
+  Default: `40`
+
+* **Session Relay Minimum PPS** (JSON: `GTA5_RELAY_MIN_PPS`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Relays***  
+  Minimum Packets Per Second required during the consecutive traffic streak to confirm an active relay (1-100).  
+  Default: `2`
+
+* **Session Relay Streak Duration** (JSON: `GTA5_RELAY_STREAK_DURATION`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Relays***  
+  Number of consecutive seconds a relay IP must sustain the minimum PPS rate before triggering relay detection (1-30).  
+  Default: `3`
+
+* **Session Relay Minimum Sent Packets** (JSON: `GTA5_RELAY_MIN_SENT_PACKETS`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Relays***  
+  Minimum number of outgoing packets sent to the relay IP required for relay detection (0-1000).  
+  Default: `1`
+
+* **Session Relay Minimum Upload Bytes** (JSON: `GTA5_RELAY_MIN_UPLOAD_BYTES`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Relays***  
+  Minimum outgoing bytes uploaded to the relay IP required for relay detection (0-65535).  
+  Default: `46`
+
+* **Session Relay Minimum Bandwidth** (JSON: `GTA5_RELAY_MIN_BANDWIDTH_KB`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Relays***  
+  Minimum bandwidth in kilobytes (KB) on the primary relay direction (Download or Upload) required for relay detection (1-1024).  
+  Default: `5`
+
 * **Solo Session Suspend Duration** (JSON: `GTA5_SOLO_SESSION_DURATION`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Solo Public Session***  
   Duration in seconds to suspend the GTA5 process to trigger a solo public session (6-60).  
