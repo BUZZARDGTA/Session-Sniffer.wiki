@@ -112,11 +112,11 @@ For detailed explanations of each setting, **click to expand below:**
   - **GTA V**: Unlocks exclusive features for Grand Theft Auto V, including:
     - **Session Host Detection**: Automatically detects and tracks the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host Detection**)*
     - **Player Username Resolver**: Connects to the Looky System API to automatically look up and display in-game Rockstar usernames for player IPs in the table. *(Enable path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System ➔ Enable Looky System**)*  
-    - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ GTA V ➔ Player Resolver**) containing a High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
+    - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ GTA V ➔ Player Resolver**) containing a Player High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
     - **Solo Public Session**: Suspend the GTA V process for ~8 seconds to force a private public lobby. *(Available via **Toolbar ➔ GTA V ➔ GTA5 Process ➔ Solo Public Session**)*
   - **RDR2**: Unlocks features for Red Dead Redemption 2, including:
     - **Session Host Detection**: Automatically detects and tracks the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host Detection**)*
-    - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ RDR2 ➔ Player Resolver**) containing a High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
+    - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ RDR2 ➔ Player Resolver**) containing a Player High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
     - **Solo Public Session**: Suspend the RDR2 process for ~8 seconds to force a private public lobby. *(Available via **Toolbar ➔ RDR2 ➔ RDR2 Process ➔ Solo Public Session**)*
   Allowed values: `None, GTA V, RDR2`.  
   Default: `None`
@@ -543,40 +543,40 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Duration in seconds to suspend the GTA5 process to trigger a solo public session (6-60).  
   Default: `8`
 
-* **High Rate Monitor Mode** (JSON: `GTA5_HIGH_RATE_MONITOR_MODE`)  
-  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
+* **Player High Rate Monitor Mode** (JSON: `GTA5_HIGH_RATE_MONITOR_MODE`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Detection method for high packet rate players:  
   * `Smart` — dynamically calculates the session average PPS across connected players and flags players exceeding it by at least 20% and 3 PPS (with a minimum floor of 20 PPS).  
   * `Manual` — uses fixed PPS and BPS thresholds.  
   Default: `Smart`
 
-* **High Rate Monitor Table Icon** (JSON: `GTA5_HIGH_RATE_MONITOR_ICON`)  
-  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
-  Display the High Rate Monitor speedometer icon in the IP Address column for players exceeding rate thresholds.  
+* **Player High Rate Monitor Table Icon** (JSON: `GTA5_HIGH_RATE_MONITOR_ICON`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
+  Display the Player High Rate Monitor speedometer icon in the IP Address column for players exceeding rate thresholds.  
   Default: `True`
 
-* **High Rate Monitor Run in Background** (JSON: `GTA5_HIGH_RATE_MONITOR_RUN_IN_BACKGROUND`)  
-  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
-  When enabled, the High Rate Monitor continuously tracks player packet rates in the background even when the Player Resolver window is closed. When disabled, player rate monitoring is only active while the Player Resolver window is open.  
+* **Player High Rate Monitor Run in Background** (JSON: `GTA5_HIGH_RATE_MONITOR_RUN_IN_BACKGROUND`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
+  When enabled, the Player High Rate Monitor continuously tracks player packet rates in the background even when the Player Resolver window is closed. When disabled, player rate monitoring is only active while the Player Resolver window is open.  
   Default: `True`
 
-* **High Rate Monitor Auto-Select in Table** (JSON: `GTA5_HIGH_RATE_MONITOR_AUTO_SELECT`)  
-  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
+* **Player High Rate Monitor Auto-Select in Table** (JSON: `GTA5_HIGH_RATE_MONITOR_AUTO_SELECT`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Automatically select flagged high-rate players in the connected-players table.  
   Default: `True`
 
-* **High Rate Monitor PPS Threshold** (JSON: `GTA5_HIGH_RATE_MONITOR_PPS_THRESHOLD`)  
-  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
+* **Player High Rate Monitor PPS Threshold** (JSON: `GTA5_HIGH_RATE_MONITOR_PPS_THRESHOLD`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Minimum Packets Per Second required to flag a player as high-rate traffic (20-50).  
   Default: `30`
 
-* **High Rate Monitor BPS Threshold** (JSON: `GTA5_HIGH_RATE_MONITOR_BPS_THRESHOLD`)  
-  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
+* **Player High Rate Monitor BPS Threshold** (JSON: `GTA5_HIGH_RATE_MONITOR_BPS_THRESHOLD`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Minimum bandwidth in kilobytes per second (KB/s) required to flag a player as high-rate traffic (3-500).  
   Default: `5`
 
-* **High Rate Monitor Duration** (JSON: `GTA5_HIGH_RATE_MONITOR_DURATION_THRESHOLD`)  
-  *Path: **Settings ➔ Preferences ➔ GTA V ➔ High Rate Monitor***  
+* **Player High Rate Monitor Duration** (JSON: `GTA5_HIGH_RATE_MONITOR_DURATION_THRESHOLD`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Number of consecutive seconds player traffic must exceed the active rate threshold in Smart mode or both thresholds in Manual mode (0-10, where 0 is immediate).  
   Default: `1`
 
