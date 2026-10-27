@@ -251,16 +251,6 @@ Enable this to hide those IPs; disable to see them in the session table.
   Background color used to highlight detected game and hosting servers in the player tables (supports standard SVG color names or hex codes).  
   Default: `purple`
 
-* **Rate Graph Always on Top** (JSON: `GUI_RATE_GRAPH_ALWAYS_ON_TOP`)  
-  *Path: **Settings ➔ Preferences ➔ Session ➔ Rate Graph***  
-  Keep rate graph windows above all other windows by default.  
-  Default: `True`
-
-* **Rate Graph Max History** (JSON: `GUI_RATE_GRAPH_MAX_HISTORY`)  
-  *Path: **Settings ➔ Preferences ➔ Session ➔ Rate Graph***  
-  Maximum number of seconds of rate history stored for the Rate Graph. Determines how far back in time you can scroll.  
-  Default: `3600`
-
 * **Direct Ping (Fast)** (JSON: `PINGER_LOCAL`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Player Pinging***  
   Choose whether to send ping requests directly from your PC or through third-party web servers. Direct Ping provides significantly faster response times with no third-party rate limits, but your public IP may be visible to the target. When disabled, ping requests are routed through external servers to help hide your IP, but may be slower and subject to server rate limits or downtime.  
@@ -474,12 +464,6 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 * **Enable Looky System** (JSON: `LOOKY_ENABLED`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System***  
   Master toggle for all Looky System features. Disabling this prevents any Looky System API calls.  
-  Default: `True`
-
-* **Restrict to GTA5 Process** (JSON: `LOOKY_EXCLUSIVE_GTA5_PROCESS`)  
-  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System***  
-  Only send captured player IPs to Looky System when they are confirmed GTA V traffic (the packets went through the GTA V process's own UDP sockets). This works whether the Target Process is GTA V or set to sniff all traffic. IP lookups opened outside the session tables (Leaderboard, Logs, UserIP Manager) still require the Target Process to be GTA V. When disabled, all captured non-third-party player IPs are sent.  
-  *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing), external process inspection is not possible, so this restriction is automatically bypassed and queries run for all captured non-third-party player IPs.  
   Default: `True`
 
 * **Game Version** (JSON: `LOOKY_GAME_VERSION`)  
