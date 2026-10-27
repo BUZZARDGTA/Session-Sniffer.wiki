@@ -286,10 +286,20 @@ Enable this to hide those IPs; disable to see them in the session table.
   Maximum rows per page in the disconnected-players table. 0 = show all.  
   Default: `0`
 
+* **Disconnected Players Enabled** (JSON: `GUI_DISCONNECTED_PLAYERS_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Disconnected Players***  
+  Enable tracking and displaying disconnected players in a separate table below connected players.  
+  Default: `True`
+
 * **Disconnected Timer** (JSON: `GUI_DISCONNECTED_PLAYERS_TIMER`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Disconnected Players***  
   Seconds of inactivity before a player is marked disconnected.  
   Default: `10`
+
+* **Disconnected Limit** (JSON: `GUI_DISCONNECTED_PLAYERS_LIMIT`)  
+  *Path: **Settings ➔ Preferences ➔ Session ➔ Disconnected Players***  
+  Maximum number of disconnected players retained in memory and in the table. Set to 0 for unlimited (0-20000).  
+  Default: `500`
 
 ### Columns Settings
 
