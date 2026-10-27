@@ -493,6 +493,11 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Your Looky System Bearer token. Required for all Looky System features — auto-resolve, manual lookups, and crawler requests.  
   Default: `None`
 
+* **Solo Session Suspend Duration** (JSON: `GTA5_SOLO_SESSION_DURATION`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Solo Public Session***  
+  Duration in seconds to suspend the GTA5 process to trigger a solo public session (6-60).  
+  Default: `8`
+
 * **Session Host Detection** (JSON: `GUI_SESSION_HOST_DETECTION`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host***  
   Detect and track the session host for the active game session.  
@@ -537,11 +542,6 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Relays***  
   Minimum bandwidth in kilobytes (KB) on the primary relay direction (Download or Upload) required for relay detection (1-1024).  
   Default: `5`
-
-* **Solo Session Suspend Duration** (JSON: `GTA5_SOLO_SESSION_DURATION`)  
-  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Solo Public Session***  
-  Duration in seconds to suspend the GTA5 process to trigger a solo public session (6-60).  
-  Default: `8`
 
 * **Player High Rate Monitor Mode** (JSON: `GTA5_HIGH_RATE_MONITOR_MODE`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
