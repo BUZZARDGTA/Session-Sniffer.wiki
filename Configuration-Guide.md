@@ -493,7 +493,7 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Your Looky System Bearer token. Required for all Looky System features — auto-resolve, manual lookups, and crawler requests.  
   Default: `None`
 
-* **Solo Session Suspend Duration** (JSON: `GTA5_SOLO_SESSION_DURATION`)  
+* **Solo Session Suspend Duration** (JSON: `SOLO_SESSION_DURATION`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Solo Public Session***  
   Duration in seconds to suspend the GTA5 process to trigger a solo public session (6-60).  
   Default: `8`
@@ -533,84 +533,84 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Minimum bandwidth in kilobytes (KB) on the primary relay direction (Download or Upload) required for relay detection (1-1024).  
   Default: `5`
 
-* **Player High Rate Monitor Mode** (JSON: `GTA5_HIGH_RATE_MONITOR_MODE`)  
+* **Player High Rate Monitor Mode** (JSON: `HIGH_RATE_MONITOR_MODE`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Detection method for high packet rate players:  
   * `Smart` — dynamically calculates the session average PPS across connected players and flags players exceeding it by at least 20% and 3 PPS (with a minimum floor of 20 PPS).  
   * `Manual` — uses fixed PPS and BPS thresholds.  
   Default: `Smart`
 
-* **Player High Rate Monitor Table Icon** (JSON: `GTA5_HIGH_RATE_MONITOR_ICON`)  
+* **Player High Rate Monitor Table Icon** (JSON: `HIGH_RATE_MONITOR_ICON`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Display the Player High Rate Monitor speedometer icon in the IP Address column for players exceeding rate thresholds.  
   Default: `True`
 
-* **Player High Rate Monitor Run in Background** (JSON: `GTA5_HIGH_RATE_MONITOR_RUN_IN_BACKGROUND`)  
+* **Player High Rate Monitor Run in Background** (JSON: `HIGH_RATE_MONITOR_RUN_IN_BACKGROUND`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   When enabled, the Player High Rate Monitor continuously tracks player packet rates in the background even when the Player Resolver window is closed. When disabled, player rate monitoring is only active while the Player Resolver window is open.  
   Default: `True`
 
-* **Player High Rate Monitor Auto-Select in Table** (JSON: `GTA5_HIGH_RATE_MONITOR_AUTO_SELECT`)  
+* **Player High Rate Monitor Auto-Select in Table** (JSON: `HIGH_RATE_MONITOR_AUTO_SELECT`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Automatically select flagged high-rate players in the connected-players table.  
   Default: `True`
 
-* **Player High Rate Monitor PPS Threshold** (JSON: `GTA5_HIGH_RATE_MONITOR_PPS_THRESHOLD`)  
+* **Player High Rate Monitor PPS Threshold** (JSON: `HIGH_RATE_MONITOR_PPS_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Minimum Packets Per Second required to flag a player as high-rate traffic (20-50).  
   Default: `30`
 
-* **Player High Rate Monitor BPS Threshold** (JSON: `GTA5_HIGH_RATE_MONITOR_BPS_THRESHOLD`)  
+* **Player High Rate Monitor BPS Threshold** (JSON: `HIGH_RATE_MONITOR_BPS_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Minimum bandwidth in kilobytes per second (KB/s) required to flag a player as high-rate traffic (3-500).  
   Default: `5`
 
-* **Player High Rate Monitor Duration** (JSON: `GTA5_HIGH_RATE_MONITOR_DURATION_THRESHOLD`)  
+* **Player High Rate Monitor Duration** (JSON: `HIGH_RATE_MONITOR_DURATION_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Number of consecutive seconds player traffic must exceed the active rate threshold in Smart mode or both thresholds in Manual mode (0-10, where 0 is immediate).  
   Default: `1`
 
-* **Player Identifier Table Icon** (JSON: `GTA5_PLAYER_IDENTIFIER_ICON`)  
+* **Player Identifier Table Icon** (JSON: `PLAYER_IDENTIFIER_ICON`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Display the Player Identifier target icon in the IP Address column for players identified by the tool.  
   Default: `True`
 
-* **Player Identifier Spike Z-Score** (JSON: `GTA5_PLAYER_IDENTIFIER_SPIKE_ZSCORE`)  
+* **Player Identifier Spike Z-Score** (JSON: `PLAYER_IDENTIFIER_SPIKE_ZSCORE`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Statistical sensitivity threshold (z-score) to detect traffic spikes during correlation (1.0-20.0).  
   Default: `3.0`
 
-* **Player Identifier Spike Duration** (JSON: `GTA5_PLAYER_IDENTIFIER_SPIKE_SECONDS`)  
+* **Player Identifier Spike Duration** (JSON: `PLAYER_IDENTIFIER_SPIKE_SECONDS`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Number of consecutive seconds a traffic burst must sustain to identify a player (1-30).  
   Default: `3`
 
-* **Player Identifier Baseline Duration** (JSON: `GTA5_PLAYER_IDENTIFIER_BASELINE_SECONDS`)  
+* **Player Identifier Baseline Duration** (JSON: `PLAYER_IDENTIFIER_BASELINE_SECONDS`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Duration in seconds to profile quiet background traffic before triggering player resolution (5-120).  
   Default: `10`
 
-* **Player Identifier Contamination Z-Score** (JSON: `GTA5_PLAYER_IDENTIFIER_CONTAMINATION_ZSCORE`)  
+* **Player Identifier Contamination Z-Score** (JSON: `PLAYER_IDENTIFIER_CONTAMINATION_ZSCORE`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Z-score threshold for detecting baseline contamination. Aborts baseline if an IP sustains this z-score (3.0-50.0).  
   Default: `10.0`
 
-* **Player Identifier Contamination Duration** (JSON: `GTA5_PLAYER_IDENTIFIER_CONTAMINATION_SECONDS`)  
+* **Player Identifier Contamination Duration** (JSON: `PLAYER_IDENTIFIER_CONTAMINATION_SECONDS`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Consecutive seconds an IP must stay above the contamination z-score to trigger a baseline abort (1-30).  
   Default: `5`
 
-* **Player Identifier Contamination Grace Period** (JSON: `GTA5_PLAYER_IDENTIFIER_CONTAMINATION_MIN_SAMPLES`)  
+* **Player Identifier Contamination Grace Period** (JSON: `PLAYER_IDENTIFIER_CONTAMINATION_MIN_SAMPLES`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Minimum samples collected before contamination checking activates (5-60).  
   Default: `15`
 
-* **Player Identifier Baseline Timeout** (JSON: `GTA5_PLAYER_IDENTIFIER_BASELINE_TIMEOUT`)  
+* **Player Identifier Baseline Timeout** (JSON: `PLAYER_IDENTIFIER_BASELINE_TIMEOUT`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Maximum time limit in seconds for the baseline phase before forcing baseline lock (10-300).  
   Default: `30`
 
-* **Player Identifier Session Drift Z-Score** (JSON: `GTA5_PLAYER_IDENTIFIER_SESSION_DRIFT_ZSCORE`)  
+* **Player Identifier Session Drift Z-Score** (JSON: `PLAYER_IDENTIFIER_SESSION_DRIFT_ZSCORE`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
   Aggregate z-score threshold across all tracked IPs for detecting session-wide traffic drift (1.0-30.0).  
   Default: `6.0`
