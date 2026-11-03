@@ -792,7 +792,7 @@ Each entry in the `entries` array of a UserIP `.json` database file is a structu
     "ip": "192.168.1.100",
     "is_looky": false,
     "notes": "Met in session",
-    "source": "Session",
+    "source": "Manual",
     "detections_count": 3,
     "added_at": "2026-10-15T12:30:00+02:00",
     "updated_at": "2026-10-15T12:45:00+02:00",
@@ -807,6 +807,6 @@ UserIP databases and the **UserIP Manager** support single IP addresses, IP rang
 - **IP Range**: `"192.168.1.1-192.168.1.50"`
 - **CIDR Block**: `"192.168.1.0/24"`
 - **Notes** (`"notes"`): Optional text note editable inline in the **UserIP Manager**, via the right-click **UserIP -> Edit Note…** menu on any known player in the session tables, and displayed directly in the **Usernames** column (when **Show UserIP Notes** is enabled), in the **Usernames** column hover tooltip, and in the UserIP detection dialog.
-- **Source** (`"source"`): Tracks how the entry was added (`"Manual"`, `"Session"`, `"Looky"`, `"Auto-IP"`, or `"Import"`).
+- **Source** (`"source"`): Tracks how the entry was added (`"Manual"`, `"Looky"`, `"Auto-IP"`, or `"Import"`).
 - **Detections** (`"detections_count"`): Automatically incremented each time the entry is matched in a live session.
 - **Timestamps** (`"added_at"`, `"updated_at"`, `"first_seen_at"`, `"last_seen_at"`): Stored as ISO-8601 strings with local timezone offset and displayed as sortable columns in the **UserIP Manager**, in the **Usernames** column hover tooltip, and in the **UserIP Detected** dialog.
