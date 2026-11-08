@@ -492,6 +492,11 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Duration in seconds to suspend the GTA5 process to trigger a solo public session (6-60).  
   Default: `6`
 
+* **Solo Session Hotkey** (JSON: `SOLO_SESSION_HOTKEY`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Solo Public Session***  
+  Global keyboard shortcut to trigger a Solo Public Session at any time (including while in-game). Leave empty to disable.  
+  Default: `None`
+
 * **Session Host Detection** (JSON: `GUI_SESSION_HOST_DETECTION`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host***  
   Detect and track the session host for the active game session.  
