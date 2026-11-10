@@ -87,37 +87,17 @@ For detailed explanations of each setting, **click to expand below:**
 
 ### Capture Settings
 
-* **Interface Name** (JSON: `CAPTURE_INTERFACE_NAME`)  
-  *Path: **Settings ➔ Preferences ➔ Capture ➔ Interface***  
-  Network interface name for packet capture.  
-  Default: `None`
-
-* **IP Address** (JSON: `CAPTURE_IP_ADDRESS`)  
-  *Path: **Settings ➔ Preferences ➔ Capture ➔ Interface***  
-  Local IP address to bind for capture.  
-  Default: `None`
-
-* **MAC Address** (JSON: `CAPTURE_MAC_ADDRESS`)  
-  *Path: **Settings ➔ Preferences ➔ Capture ➔ Interface***  
-  Local MAC address override for capture.  
-  Default: `None`
-
-* **ARP Spoofing** (JSON: `CAPTURE_ARP_SPOOFING`)  
-  *Path: **Network Interface Selection ➔ Enable ARP Spoofing***  
-  Enable ARP spoofing for packet interception.  
-  Default: `False`
-
 * **Feature Set** (JSON: `CAPTURE_FEATURE_SET`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
   - **GTA V**: Unlocks exclusive features for Grand Theft Auto V, including:
-    - **Session Host Detection**: Automatically detects and tracks the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host Detection**)*
+    - **Session Host Detection**: Automatically detects and tracks the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host ➔ Session Host Detection**)*
     - **Player Username Resolver**: Connects to the Looky System API to automatically look up and display in-game Rockstar usernames for player IPs in the table. *(Enable path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System ➔ Enable Looky System**)*  
     - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ GTA V ➔ Player Resolver**) containing a Player High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
-    - **Solo Public Session**: Suspend the GTA V process for ~8 seconds to force a private public lobby. *(Available via **Toolbar ➔ GTA V ➔ GTA5 Process ➔ Solo Public Session**)*
+    - **Solo Public Session**: Suspend the GTA V process (6 seconds by default) to force a private public lobby. *(Available via **Toolbar ➔ GTA V ➔ GTA5 Process ➔ Solo Public Session**)*
   - **RDR2**: Unlocks features for Red Dead Redemption 2, including:
-    - **Session Host Detection**: Automatically detects and tracks the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host Detection**)*
+    - **Session Host Detection**: Automatically detects and tracks the player who is currently hosting the session. *(Enable path: **Settings ➔ Preferences ➔ RDR2 ➔ Session Host ➔ Session Host Detection**)*
     - **Player Resolver Tool**: An automated toolkit (available via **Toolbar ➔ RDR2 ➔ Player Resolver**) containing a Player High Rate Monitor and a Player Identifier to help you pinpoint which IP belongs to a specific player.
-    - **Solo Public Session**: Suspend the RDR2 process for ~8 seconds to force a private public lobby. *(Available via **Toolbar ➔ RDR2 ➔ RDR2 Process ➔ Solo Public Session**)*
+    - **Solo Public Session**: Suspend the RDR2 process (6 seconds by default) to force a private public lobby. *(Available via **Toolbar ➔ RDR2 ➔ RDR2 Process ➔ Solo Public Session**)*
   Allowed values: `None, GTA V, RDR2`.  
   Default: `None`
 
@@ -127,7 +107,7 @@ For detailed explanations of each setting, **click to expand below:**
   - When set to `Disabled` (0) and not tracking by process name, the sniffer captures all local UDP traffic without process filtering.  
   - When set to a specific PID (> 0), only traffic for that PID is captured.  
   *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing or a secondary adapter), external process socket inspection is not possible, so this restriction is automatically bypassed.  
-  Default: `Disabled (0)`
+  Default: `0`
 
 * **Track Target Process By Name** (JSON: `CAPTURE_FILTER_PROCESS_TRACK_BY_NAME`)  
   *Path: **Settings ➔ Preferences ➔ Capture ➔ General***  
@@ -469,8 +449,6 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 ### GTA V Settings
 
-### Looky System Settings
-
 * **Enable Looky System** (JSON: `LOOKY_ENABLED`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Looky System***  
   Master toggle for all Looky System features. Disabling this prevents any Looky System API calls.  
@@ -537,6 +515,7 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Detection method for high packet rate players:  
   * `Smart` — dynamically calculates the session average PPS across connected players and flags players exceeding it by at least 20% and 3 PPS (with a minimum floor of 20 PPS).  
   * `Manual` — uses fixed PPS and BPS thresholds.  
+  Allowed values: `Smart, Manual`.  
   Default: `Smart`
 
 * **Player High Rate Monitor Table Icon** (JSON: `HIGH_RATE_MONITOR_ICON`)  
@@ -639,7 +618,7 @@ Disconnect your console from any current internet connection, then connect it to
 
 #### Step 3: Launch Session Sniffer and select your device
 1. Open the network interface selection screen:
-   - When launching Session Sniffer, this screen will appear automatically (unless you previously enabled **Remember Interface** / **Auto Connect**).
+   - When launching Session Sniffer, this screen will appear automatically (unless you previously enabled **Auto Connect**).
    - If the application is already running or has automatically connected to an interface, you can open it at any time from the toolbar via **Capture ➔ Change Interface**.
 2. Make sure the **Enable ARP Spoofing** option at the bottom is **unchecked**.
 3. In the interface table, look for the entry matching your console:
@@ -658,7 +637,7 @@ Use this method if your console or mobile device connects independently to the s
 
 1. Turn on your console or mobile device and make sure it is connected to the same Wi-Fi network or router as your PC.
 2. Open the network interface selection screen:
-   - When launching Session Sniffer, this screen will appear automatically (unless you previously enabled **Remember Interface** / **Auto Connect**).
+   - When launching Session Sniffer, this screen will appear automatically (unless you previously enabled **Auto Connect**).
    - If the application is already running or has automatically connected to an interface, you can open it at any time from the toolbar via **Capture ➔ Change Interface**.
 3. At the bottom of the interface selection screen, check the **Enable ARP Spoofing** option. (This allows you to view connected external devices on your local network, and automatically unchecks *Hide Neighbours*).
 4. If your device does not appear in the list right away, click the **Refresh ARP** button next to the options to sweep and ping your local network for active devices.
@@ -714,12 +693,11 @@ Looky System is tailored for GTA Online and is only active when the GTA V Featur
 
 ### 2. Enter your API Key
 * Go to the **GTA V** tab in the Settings dialog, under the **Looky System** group.
-* Check **Enable Looky System** (this is the master toggle).
+* Check **Enable Looky System** (this master toggle enables automatic background username resolution, manual lookups, and crawler requests).
 * Paste your token into the **API Key** text box.
 * Once pasted, the application will automatically run a background check to verify your token and display your subscription details, Rockstar ID, and API Access status in the **Account Information** panel.
 
 ### 3. Adjust Additional Options
-* **Auto-resolve Usernames**: Keep this checked to automatically look up player names in the background when their IP is detected and display them in the sniffer's **Usernames** column.
 * **Game Version**: Customize whether to query **Both** (recommended default), **Legacy**, or **Enhanced** database records for username lookups. (Crawler bot requests automatically detect and target the actively running game edition).
 
 ### 4. Save and Apply
