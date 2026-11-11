@@ -43,8 +43,13 @@ For detailed explanations of each setting, **click to expand below:**
   Hide neighbour entries (devices discovered via ARP on the local network).  
   Default: `False`
 
-* **Enabled** (JSON: `VOICE_NOTIFICATIONS_ENABLED`)  
-  *Path: **Settings ➔ Preferences ➔ General ➔ Voice Notifications***  
+* **Visual Notifications** (JSON: `VISUAL_NOTIFICATIONS_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ General ➔ Notifications***  
+  Enable or disable all visual popup notifications globally across the application (UserIP Detected, Detections Manager alerts, and Combo Rule popups).  
+  Default: `True`
+
+* **Voice Notifications** (JSON: `VOICE_NOTIFICATIONS_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ General ➔ Notifications***  
   Enable or disable all voice notifications globally across the application.  
   Default: `True`
 
