@@ -43,16 +43,6 @@ For detailed explanations of each setting, **click to expand below:**
   Hide neighbour entries (devices discovered via ARP on the local network).  
   Default: `False`
 
-* **Visual Notifications** (JSON: `VISUAL_NOTIFICATIONS_ENABLED`)  
-  *Path: **Settings ➔ Preferences ➔ General ➔ Notifications***  
-  Enable or disable all visual popup notifications globally across the application (UserIP Detected, Detections Manager alerts, and Combo Rule popups).  
-  Default: `True`
-
-* **Voice Notifications** (JSON: `VOICE_NOTIFICATIONS_ENABLED`)  
-  *Path: **Settings ➔ Preferences ➔ General ➔ Notifications***  
-  Enable or disable all voice notifications globally across the application.  
-  Default: `True`
-
 * **Show Discord Intro Popup** (JSON: `SHOW_DISCORD_POPUP`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ Application Popups***  
   Show the Discord intro popup on application startup.  
