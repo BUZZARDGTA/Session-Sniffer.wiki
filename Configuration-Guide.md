@@ -25,7 +25,7 @@ For detailed explanations of each setting, **click to expand below:**
 
 * **Language** (JSON: `GUI_LANGUAGE`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ Language***  
-  Display language for the application interface and embedded web panel when **Follow System Language** is disabled (`en`: English, `fr`: French, `es`: Spanish, `de`: German, `it`: Italian, `pt-BR`: Portuguese - Brazil, `ru`: Russian, `uk`: Ukrainian, `bg`: Bulgarian, `ja`: Japanese, `zh-CN`: Simplified Chinese). Takes effect immediately across open windows and web dashboard clients upon clicking **Save**.  
+  Display language for the application interface and embedded web panel when **Follow System Language** is disabled (`en`: English, `fr`: French, `es`: Spanish, `de`: German, `it`: Italian, `pt-BR`: Portuguese - Brazil, `ru`: Russian, `uk`: Ukrainian, `bg`: Bulgarian, `ja`: Japanese, `zh-CN`: Simplified Chinese). Applies live immediately across open windows and web dashboard clients when changed (click **Save** to persist it, or **Cancel** to revert to the previous language).  
   Allowed values: `en, fr, es, de, it, pt-BR, ru, uk, bg, ja, zh-CN`.  
   Default: `en`
 
