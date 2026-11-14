@@ -80,6 +80,13 @@ For detailed explanations of each setting, **click to expand below:**
   Automatically resolve and append player IPs to matching UserIP databases when detected from mod menu logs or Looky System on PC.  
   Default: `True`
 
+### Themes Settings
+
+* **Theme** (JSON: `GUI_THEME`)  
+  *Path: **Settings ➔ Preferences ➔ Themes ➔ Active Theme***  
+  Color theme for the application interface. Click any side-by-side preview card or choose from the built-in presets (`Dark`, `Light`, `Midnight`, `Dracula`, `Nord`, `Solarized Light`) to apply the theme live immediately across the application (click **Save** to persist it, or **Cancel** to revert to the previous theme), or create, duplicate, edit, import, and export custom themes via **Theme Manager…** (stored in `themes.json` in Roaming AppData).  
+  Default: `Dark`
+
 ### Capture Settings
 
 * **Feature Set** (JSON: `CAPTURE_FEATURE_SET`)  
