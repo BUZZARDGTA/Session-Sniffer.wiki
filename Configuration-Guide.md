@@ -18,6 +18,17 @@ For detailed explanations of each setting, **click to expand below:**
 
 ### General Settings
 
+* **Follow System Language** (JSON: `GUI_LANGUAGE_FOLLOW_SYSTEM`)  
+  *Path: **Settings ➔ Preferences ➔ General ➔ Language***  
+  Automatically match the application language to your operating system display language, falling back to `en` (English) if the system locale is not among the supported languages (including runtime OS locale changes while active). Uncheck this option to choose a language manually.  
+  Default: `True`
+
+* **Language** (JSON: `GUI_LANGUAGE`)  
+  *Path: **Settings ➔ Preferences ➔ General ➔ Language***  
+  Display language for the application interface and embedded web panel when **Follow System Language** is disabled (`en`: English, `fr`: French, `es`: Spanish, `de`: German, `pt-BR`: Portuguese - Brazil, `ru`: Russian, `ja`: Japanese, `zh-CN`: Simplified Chinese). Takes effect immediately across open windows and web dashboard clients upon clicking **Save**.  
+  Allowed values: `en, fr, es, de, pt-BR, ru, ja, zh-CN`.  
+  Default: `en`
+
 * **Always on Top** (JSON: `GUI_ALWAYS_ON_TOP`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ Application Window***  
   Keep the main application window above all other windows.  
