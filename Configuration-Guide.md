@@ -25,8 +25,8 @@ For detailed explanations of each setting, **click to expand below:**
 
 * **Language** (JSON: `GUI_LANGUAGE`)  
   *Path: **Settings ➔ Preferences ➔ General ➔ Language***  
-  Display language for the application interface and embedded web panel when **Follow System Language** is disabled (`en`: English, `fr`: French, `es`: Spanish, `de`: German, `it`: Italian, `pt-BR`: Portuguese - Brazil, `ru`: Russian, `uk`: Ukrainian, `bg`: Bulgarian, `ja`: Japanese, `zh-CN`: Simplified Chinese). Applies live immediately across open windows and web dashboard clients when changed (click **Save** to persist it, or **Cancel** to revert to the previous language).  
-  Allowed values: `en, fr, es, de, it, pt-BR, ru, uk, bg, ja, zh-CN`.  
+  Display language for the application interface and embedded web panel when **Follow System Language** is disabled (`en`: English, `ar`: Arabic, `bg`: Bulgarian, `ca`: Catalan, `cs`: Czech, `da`: Danish, `de`: German, `es`: Spanish, `fa`: Persian, `fi`: Finnish, `fr`: French, `gd`: Scottish Gaelic, `he`: Hebrew, `hr`: Croatian, `hu`: Hungarian, `it`: Italian, `ja`: Japanese, `ka`: Georgian, `kk`: Kazakh, `ko`: Korean, `lg`: Luganda, `lv`: Latvian, `nl`: Dutch, `nn`: Norwegian Nynorsk, `pl`: Polish, `pt-BR`: Portuguese - Brazil, `ru`: Russian, `sk`: Slovak, `sv`: Swedish, `tr`: Turkish, `uk`: Ukrainian, `zh-CN`: Simplified Chinese, `zh-TW`: Traditional Chinese). Applies live immediately across open windows and web dashboard clients when changed, including automatic right-to-left (`RTL`) layout mirroring for `ar`, `fa`, and `he` (click **Save** to persist it, or **Cancel** to revert to the previous language).  
+  Allowed values: `en, ar, bg, ca, cs, da, de, es, fa, fi, fr, gd, he, hr, hu, it, ja, ka, kk, ko, lg, lv, nl, nn, pl, pt-BR, ru, sk, sv, tr, uk, zh-CN, zh-TW`.  
   Default: `en`
 
 * **Always on Top** (JSON: `GUI_ALWAYS_ON_TOP`)  
