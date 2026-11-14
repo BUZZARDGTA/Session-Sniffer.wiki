@@ -82,9 +82,14 @@ For detailed explanations of each setting, **click to expand below:**
 
 ### Themes Settings
 
+* **Follow System Theme** (JSON: `GUI_THEME_FOLLOW_SYSTEM`)  
+  *Path: **Settings ➔ Preferences ➔ Themes ➔ Active Theme***  
+  Automatically apply the built-in `Dark` or `Light` theme to match your operating system color scheme (including on first launch and whenever the system switches between dark and light mode at runtime). Also accessible directly inside **Theme Manager…**. Uncheck this option or click any theme preview card to select a theme manually.  
+  Default: `True`
+
 * **Theme** (JSON: `GUI_THEME`)  
   *Path: **Settings ➔ Preferences ➔ Themes ➔ Active Theme***  
-  Color theme for the application interface. Click any side-by-side preview card or choose from the built-in presets (`Dark`, `Light`, `Midnight`, `Dracula`, `Nord`, `Solarized Light`) to apply the theme live immediately across the application (click **Save** to persist it, or **Cancel** to revert to the previous theme), or create, duplicate, edit, import, and export custom themes via **Theme Manager…** (stored in `themes.json` in Roaming AppData).  
+  Color theme for the application interface when **Follow System Theme** is disabled. Click any side-by-side preview card or choose from the built-in presets (`Dark`, `Light`, `Midnight`, `Dracula`, `Nord`, `Solarized Light`) to apply the theme live immediately across the application (click **Save** to persist it, or **Cancel** to revert to the previous theme), or create, duplicate, edit, import, and export custom themes via **Theme Manager…** (stored in `themes.json` in Roaming AppData).  
   Default: `Dark`
 
 ### Capture Settings
