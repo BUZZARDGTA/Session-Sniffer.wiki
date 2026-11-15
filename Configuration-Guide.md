@@ -703,11 +703,6 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Automatically select flagged high-rate players in the connected-players table.  
   Default: `True`
 
-* **Player High Rate Monitor Sound on Spike** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND`)  
-  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
-  Play a ding sound in open Player Rate Graph windows when packet rate (PPS) or bandwidth (KB/s) crosses its threshold line. Can also be toggled directly via the **Sound on Spike** checkbox inside any Player Rate Graph window.  
-  Default: `True`
-
 * **Player High Rate Monitor PPS Threshold** (JSON: `HIGH_RATE_MONITOR_PPS_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Minimum Packets Per Second required to flag a player as high-rate traffic (20-50).  
@@ -722,6 +717,58 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Number of consecutive seconds player traffic must exceed the active rate threshold in Smart mode or both thresholds in Manual mode (1-10).  
   Default: `3`
+
+* **Spike Sound Scope** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND_SCOPE`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
+  Controls where traffic spike alert sounds are active (**Spike Alerts** subsection; also accessible live inside the **Player High Rate Monitor** panel and any open **Player Rate Graph** window):  
+  * `Disabled` — mutes all traffic spike sounds.  
+  * `Open Graphs` — plays spike sounds only for players with an open **Player Rate Graph** window.  
+  * `Global` — plays spike sounds for any monitored connected player in the session, even without an open **Player Rate Graph** window.  
+  Allowed values: `Disabled, Open Graphs, Global`.  
+  Default: `Open Graphs`
+
+* **Spike Sound Behavior** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND_MODE`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
+  Playback behavior when a player triggers a traffic spike (**Spike Alerts** subsection; also accessible live inside the **Player High Rate Monitor** panel and any open **Player Rate Graph** window):  
+  * `Once on Spike` — plays once when traffic crosses above the threshold.  
+  * `Repeating` — repeats at **Spike Sound Repeat Interval** for as long as the spike persists.  
+  * `Start & End` — plays on spike start and plays a descending chime when traffic drops back below the threshold.  
+  * `Repeating + End` — repeats while spiking and plays a descending chime when the spike ends.  
+  * `Adaptive Geiger` — dynamically accelerates the repeat cadence from **Spike Sound Repeat Interval** down to rapid pulses as traffic climbs further above the threshold, switching to an urgent critical tone on heavy spikes (`≥ 2×` threshold).  
+  Allowed values: `Once on Spike, Repeating, Start & End, Repeating + End, Adaptive Geiger`.  
+  Default: `Repeating`
+
+* **Spike Sound Repeat Interval** (JSON: `HIGH_RATE_MONITOR_SPIKE_REPEAT_INTERVAL`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
+  Base interval in seconds between repeated spike sounds while a spike remains active (1-30; also used as the baseline cadence in `Adaptive Geiger` mode).  
+  Default: `2`
+
+* **Spike Sound Preset** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND_PRESET`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
+  Built-in audio tone played when a traffic spike is triggered (**Preview** button available in **Settings**, **Player High Rate Monitor**, and **Player Rate Graph** windows).  
+  Allowed values: `Ding, Radar Ping, Double Beep, Geiger Click, Siren Pulse`.  
+  Default: `Ding`
+
+* **Spike Trigger Condition** (JSON: `HIGH_RATE_MONITOR_SPIKE_TRIGGER_METRIC`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
+  Condition that activates spike alert sounds and visual graph highlights:  
+  * `Either (PPS or BPS)` — triggers immediately as soon as either PPS or KB/s reaches its threshold.  
+  * `Follow Monitor` — triggers only after sustaining the active **Player High Rate Monitor Mode** and **Duration** requirement.  
+  * `Both (PPS and BPS)` — triggers immediately when both PPS and KB/s reach their thresholds simultaneously.  
+  * `PPS Only` — triggers immediately when PPS reaches its threshold.  
+  * `BPS Only` — triggers immediately when KB/s reaches its threshold.  
+  Allowed values: `Either (PPS or BPS), Follow Monitor, Both (PPS and BPS), PPS Only, BPS Only`.  
+  Default: `Either (PPS or BPS)`
+
+* **Spike Visual Highlight** (JSON: `HIGH_RATE_MONITOR_SPIKE_VISUAL_ALERT`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
+  Highlight spiking **Player Rate Graph** panels with an alert border, danger-zone tint above the threshold line, and a live `SPIKE` badge showing streak duration and peak rate.  
+  Default: `True`
+
+* **Auto-Open Graph on Spike** (JSON: `HIGH_RATE_MONITOR_AUTO_OPEN_GRAPH`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
+  Automatically open a live **Player Rate Graph** window (without stealing active window focus) whenever a player becomes flagged by the **Player High Rate Monitor**. Can also be toggled directly via the **Auto-open Graphs** checkbox in the **Player High Rate Monitor** panel.  
+  Default: `False`
 
 * **Player Identifier Table Icon** (JSON: `PLAYER_IDENTIFIER_ICON`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player Identifier***  
