@@ -105,75 +105,155 @@ For detailed explanations of each setting, **click to expand below:**
 
 ### Shortcuts Settings
 
+* **Enable Shortcuts** (JSON: `SHORTCUTS_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ General***  
+  Master toggle for all global hotkeys and main window keyboard shortcuts. Uncheck to temporarily disable all shortcuts while keeping their assigned keybinds.  
+  Default: `True`
+
+* **Enable Focus Global Search** (JSON: `SHORTCUT_FOCUS_SEARCH_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
+  Enable or disable the Focus Global Search shortcut while keeping its assigned keybind.  
+  Default: `True`
+
 * **Focus Global Search** (JSON: `SHORTCUT_FOCUS_SEARCH`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
   Keyboard shortcut to focus the global search bar when the main window is active. Leave empty to disable.  
   Default: `Ctrl+F`
+
+* **Enable Merge / Split Tables** (JSON: `SHORTCUT_MERGE_TABLES_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
+  Enable or disable the Merge / Split Tables shortcut while keeping its assigned keybind.  
+  Default: `True`
 
 * **Merge / Split Tables** (JSON: `SHORTCUT_MERGE_TABLES`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
   Keyboard shortcut to merge or split the connected and disconnected player tables when the main window is active. Leave empty to disable.  
   Default: `Ctrl+M`
 
+* **Enable Open Settings** (JSON: `SHORTCUT_OPEN_SETTINGS_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
+  Enable or disable the Open Settings shortcut while keeping its assigned keybind.  
+  Default: `True`
+
 * **Open Settings** (JSON: `SHORTCUT_OPEN_SETTINGS`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
   Keyboard shortcut to open the Settings dialog when the main window is active. Leave empty to disable.  
   Default: `Ctrl+,`
+
+* **Enable Clear Connected Players** (JSON: `SHORTCUT_CLEAR_CONNECTED_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
+  Enable or disable the Clear Connected Players shortcut while keeping its assigned keybind.  
+  Default: `True`
 
 * **Clear Connected Players** (JSON: `SHORTCUT_CLEAR_CONNECTED`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
   Keyboard shortcut to clear all connected players when the main window is active. Leave empty to disable.  
   Default: `None`
 
+* **Enable Clear Disconnected Players** (JSON: `SHORTCUT_CLEAR_DISCONNECTED_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
+  Enable or disable the Clear Disconnected Players shortcut while keeping its assigned keybind.  
+  Default: `True`
+
 * **Clear Disconnected Players** (JSON: `SHORTCUT_CLEAR_DISCONNECTED`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
   Keyboard shortcut to clear all disconnected players when the main window is active. Leave empty to disable.  
   Default: `None`
+
+* **Enable Start / Stop Capture** (JSON: `TOGGLE_CAPTURE_HOTKEY_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Capture & Notifications***  
+  Enable or disable the Start / Stop Capture global hotkey while keeping its assigned keybind.  
+  Default: `True`
 
 * **Start / Stop Capture** (JSON: `TOGGLE_CAPTURE_HOTKEY`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Capture & Notifications***  
   Global keyboard shortcut to start or stop packet capture at any time (including while in-game). Leave empty to disable.  
   Default: `None`
 
+* **Enable Toggle Visual Notifications** (JSON: `TOGGLE_VISUAL_NOTIFICATIONS_HOTKEY_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Capture & Notifications***  
+  Enable or disable the Toggle Visual Notifications global hotkey while keeping its assigned keybind.  
+  Default: `True`
+
 * **Toggle Visual Notifications** (JSON: `TOGGLE_VISUAL_NOTIFICATIONS_HOTKEY`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Capture & Notifications***  
   Global keyboard shortcut to mute or enable visual popup notifications at any time (including while in-game). Leave empty to disable.  
   Default: `None`
+
+* **Enable Toggle Voice Notifications** (JSON: `TOGGLE_VOICE_NOTIFICATIONS_HOTKEY_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Capture & Notifications***  
+  Enable or disable the Toggle Voice Notifications global hotkey while keeping its assigned keybind.  
+  Default: `True`
 
 * **Toggle Voice Notifications** (JSON: `TOGGLE_VOICE_NOTIFICATIONS_HOTKEY`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Capture & Notifications***  
   Global keyboard shortcut to mute or enable voice notifications at any time (including while in-game). Leave empty to disable.  
   Default: `None`
 
+* **Enable Toggle All Notifications** (JSON: `TOGGLE_ALL_NOTIFICATIONS_HOTKEY_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Capture & Notifications***  
+  Enable or disable the Toggle All Notifications global hotkey while keeping its assigned keybind.  
+  Default: `True`
+
 * **Toggle All Notifications** (JSON: `TOGGLE_ALL_NOTIFICATIONS_HOTKEY`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Capture & Notifications***  
   Global keyboard shortcut to mute or enable all visual and voice notifications at any time (including while in-game). Leave empty to disable.  
   Default: `None`
+
+* **Enable Solo Public Session** (JSON: `SOLO_SESSION_HOTKEY_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Game Process & Session***  
+  Enable or disable the Solo Public Session global hotkey while keeping its assigned keybind.  
+  Default: `True`
 
 * **Solo Public Session** (JSON: `SOLO_SESSION_HOTKEY`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Game Process & Session***  
   Global keyboard shortcut to trigger a Solo Public Session at any time (including while in-game). Leave empty to disable.  
   Default: `None`
 
+* **Enable Suspend / Resume Process** (JSON: `SUSPEND_PROCESS_HOTKEY_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Game Process & Session***  
+  Enable or disable the Suspend / Resume Process global hotkey while keeping its assigned keybind.  
+  Default: `True`
+
 * **Suspend / Resume Process** (JSON: `SUSPEND_PROCESS_HOTKEY`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Game Process & Session***  
   Global keyboard shortcut to manually suspend or resume the active game process (GTA5 / RDR2) at any time (including while in-game). Press once to suspend, press again to resume. Leave empty to disable.  
   Default: `None`
+
+* **Enable Player Resolver** (JSON: `PLAYER_RESOLVER_HOTKEY_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Game Process & Session***  
+  Enable or disable the Player Resolver global hotkey while keeping its assigned keybind.  
+  Default: `True`
 
 * **Player Resolver** (JSON: `PLAYER_RESOLVER_HOTKEY`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Game Process & Session***  
   Global keyboard shortcut to open or focus the Player Resolver window (GTA V / RDR2). Leave empty to disable.  
   Default: `None`
 
+* **Enable Re-detect Host** (JSON: `REDETECT_HOST_HOTKEY_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Game Process & Session***  
+  Enable or disable the Re-detect Host global hotkey while keeping its assigned keybind.  
+  Default: `True`
+
 * **Re-detect Host** (JSON: `REDETECT_HOST_HOTKEY`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Game Process & Session***  
   Global keyboard shortcut to clear and immediately re-evaluate session host detection (GTA V / RDR2). Leave empty to disable.  
   Default: `None`
 
+* **Enable Request Crawler in My Session** (JSON: `LOOKY_CRAWLER_HOTKEY_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Looky System***  
+  Enable or disable the Request Crawler in My Session global hotkey while keeping its assigned keybind.  
+  Default: `True`
+
 * **Request Crawler in My Session** (JSON: `LOOKY_CRAWLER_HOTKEY`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Looky System***  
   Global keyboard shortcut to request the Looky System crawler bot in your current GTA5 session. Leave empty to disable.  
   Default: `None`
+
+* **Enable Rescan All Players** (JSON: `LOOKY_RESCAN_HOTKEY_ENABLED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Looky System***  
+  Enable or disable the Rescan All Players global hotkey while keeping its assigned keybind.  
+  Default: `True`
 
 * **Rescan All Players** (JSON: `LOOKY_RESCAN_HOTKEY`)  
   *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Looky System***  
