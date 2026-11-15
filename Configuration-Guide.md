@@ -682,7 +682,7 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Player High Rate Monitor Mode** (JSON: `HIGH_RATE_MONITOR_MODE`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
-  Detection method for high packet rate players:  
+  Detection method for high packet rate players (also editable live from any open **Player Rate Graph** window):  
   * `Smart` — dynamically calculates the session average PPS across connected players and flags players exceeding it by at least 20% and 3 PPS (with a minimum floor of 20 PPS).  
   * `Manual` — uses fixed PPS and BPS thresholds.  
   Allowed values: `Smart, Manual`.  
@@ -705,12 +705,12 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Player High Rate Monitor PPS Threshold** (JSON: `HIGH_RATE_MONITOR_PPS_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
-  Minimum Packets Per Second required to flag a player as high-rate traffic (20-50).  
+  Minimum Packets Per Second required to flag a player as high-rate traffic (20-50; also adjustable live in any open **Player Rate Graph** window or by dragging the dashed PPS threshold line directly on the graph, which automatically switches to `Manual` mode).  
   Default: `30`
 
 * **Player High Rate Monitor BPS Threshold** (JSON: `HIGH_RATE_MONITOR_BPS_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
-  Minimum bandwidth in kilobytes per second (KB/s) required to flag a player as high-rate traffic (3-500).  
+  Minimum bandwidth in kilobytes per second (KB/s) required to flag a player as high-rate traffic (3-500; also adjustable live in any open **Player Rate Graph** window or by dragging the dashed KB/s threshold line directly on the graph).  
   Default: `5`
 
 * **Player High Rate Monitor Duration** (JSON: `HIGH_RATE_MONITOR_DURATION_THRESHOLD`)  
@@ -734,13 +734,13 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   * `Repeating` — repeats at **Spike Sound Repeat Interval** for as long as the spike persists.  
   * `Start & End` — plays on spike start and plays a descending chime when traffic drops back below the threshold.  
   * `Repeating + End` — repeats while spiking and plays a descending chime when the spike ends.  
-  * `Adaptive Geiger` — dynamically accelerates the repeat cadence from **Spike Sound Repeat Interval** down to rapid pulses as traffic climbs further above the threshold, switching to an urgent critical tone on heavy spikes (`≥ 2×` threshold).  
+  * `Adaptive Geiger` — acts as a proximity and rate radar, continuously accelerating its pulse cadence (down to `~10 Hz`) and climbing across 5 rising-pitch detector tones based on live PPS/BPS and positive player approach velocity (`+ΔPPS/s`), engaging early during player approach on open **Player Rate Graph** windows.  
   Allowed values: `Once on Spike, Repeating, Start & End, Repeating + End, Adaptive Geiger`.  
   Default: `Repeating`
 
 * **Spike Sound Repeat Interval** (JSON: `HIGH_RATE_MONITOR_SPIKE_REPEAT_INTERVAL`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
-  Base interval in seconds between repeated spike sounds while a spike remains active (1-30; also used as the baseline cadence in `Adaptive Geiger` mode).  
+  Base interval in seconds between repeated spike sounds while a spike remains active (1-30; also used as the baseline cadence in `Adaptive Geiger` mode and adjustable live in any open **Player Rate Graph** window).  
   Default: `2`
 
 * **Spike Sound Preset** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND_PRESET`)  
@@ -762,7 +762,7 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Spike Visual Highlight** (JSON: `HIGH_RATE_MONITOR_SPIKE_VISUAL_ALERT`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
-  Highlight spiking **Player Rate Graph** panels with an alert border, danger-zone tint above the threshold line, and a live `SPIKE` badge showing streak duration and peak rate.  
+  Render a dynamic multi-stop heat color gradient (`Green/Cyan ➔ Lime ➔ Yellow ➔ Orange ➔ Crimson ➔ Rose-Magenta`) along **Player Rate Graph** curves and area fills, paired with a heat-interpolated frame, danger-zone tint above threshold, and live `RADAR` / `SPIKE` status badges (with `▲` approach trend indicator).  
   Default: `True`
 
 * **Auto-Open Graph on Spike** (JSON: `HIGH_RATE_MONITOR_AUTO_OPEN_GRAPH`)  
