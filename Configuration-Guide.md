@@ -103,6 +103,83 @@ For detailed explanations of each setting, **click to expand below:**
   Color theme for the application interface when **Follow System Theme** is disabled. Click any side-by-side preview card or choose from the built-in presets (`Dark`, `Light`, `Midnight`, `Dracula`, `Nord`, `Solarized Light`) to apply the theme live immediately across the application (click **Save** to persist it, or **Cancel** to revert to the previous theme), or create, duplicate, edit, import, and export custom themes via **Theme Manager…** (stored in `themes.json` in Roaming AppData).  
   Default: `Dark`
 
+### Shortcuts Settings
+
+* **Focus Global Search** (JSON: `SHORTCUT_FOCUS_SEARCH`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
+  Keyboard shortcut to focus the global search bar when the main window is active. Leave empty to disable.  
+  Default: `Ctrl+F`
+
+* **Merge / Split Tables** (JSON: `SHORTCUT_MERGE_TABLES`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
+  Keyboard shortcut to merge or split the connected and disconnected player tables when the main window is active. Leave empty to disable.  
+  Default: `Ctrl+M`
+
+* **Open Settings** (JSON: `SHORTCUT_OPEN_SETTINGS`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
+  Keyboard shortcut to open the Settings dialog when the main window is active. Leave empty to disable.  
+  Default: `Ctrl+,`
+
+* **Clear Connected Players** (JSON: `SHORTCUT_CLEAR_CONNECTED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
+  Keyboard shortcut to clear all connected players when the main window is active. Leave empty to disable.  
+  Default: `None`
+
+* **Clear Disconnected Players** (JSON: `SHORTCUT_CLEAR_DISCONNECTED`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Main Window***  
+  Keyboard shortcut to clear all disconnected players when the main window is active. Leave empty to disable.  
+  Default: `None`
+
+* **Start / Stop Capture** (JSON: `TOGGLE_CAPTURE_HOTKEY`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Capture & Notifications***  
+  Global keyboard shortcut to start or stop packet capture at any time (including while in-game). Leave empty to disable.  
+  Default: `None`
+
+* **Toggle Visual Notifications** (JSON: `TOGGLE_VISUAL_NOTIFICATIONS_HOTKEY`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Capture & Notifications***  
+  Global keyboard shortcut to mute or enable visual popup notifications at any time (including while in-game). Leave empty to disable.  
+  Default: `None`
+
+* **Toggle Voice Notifications** (JSON: `TOGGLE_VOICE_NOTIFICATIONS_HOTKEY`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Capture & Notifications***  
+  Global keyboard shortcut to mute or enable voice notifications at any time (including while in-game). Leave empty to disable.  
+  Default: `None`
+
+* **Toggle All Notifications** (JSON: `TOGGLE_ALL_NOTIFICATIONS_HOTKEY`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Capture & Notifications***  
+  Global keyboard shortcut to mute or enable all visual and voice notifications at any time (including while in-game). Leave empty to disable.  
+  Default: `None`
+
+* **Solo Public Session** (JSON: `SOLO_SESSION_HOTKEY`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Game Process & Session***  
+  Global keyboard shortcut to trigger a Solo Public Session at any time (including while in-game). Leave empty to disable.  
+  Default: `None`
+
+* **Suspend / Resume Process** (JSON: `SUSPEND_PROCESS_HOTKEY`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Game Process & Session***  
+  Global keyboard shortcut to manually suspend or resume the active game process (GTA5 / RDR2) at any time (including while in-game). Press once to suspend, press again to resume. Leave empty to disable.  
+  Default: `None`
+
+* **Player Resolver** (JSON: `PLAYER_RESOLVER_HOTKEY`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Game Process & Session***  
+  Global keyboard shortcut to open or focus the Player Resolver window (GTA V / RDR2). Leave empty to disable.  
+  Default: `None`
+
+* **Re-detect Host** (JSON: `REDETECT_HOST_HOTKEY`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Game Process & Session***  
+  Global keyboard shortcut to clear and immediately re-evaluate session host detection (GTA V / RDR2). Leave empty to disable.  
+  Default: `None`
+
+* **Request Crawler in My Session** (JSON: `LOOKY_CRAWLER_HOTKEY`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Looky System***  
+  Global keyboard shortcut to request the Looky System crawler bot in your current GTA5 session. Leave empty to disable.  
+  Default: `None`
+
+* **Rescan All Players** (JSON: `LOOKY_RESCAN_HOTKEY`)  
+  *Path: **Settings ➔ Preferences ➔ Shortcuts ➔ Looky System***  
+  Global keyboard shortcut to immediately refresh Looky System data for all eligible GTA5 players. Leave empty to disable.  
+  Default: `None`
+
 ### Capture Settings
 
 * **Feature Set** (JSON: `CAPTURE_FEATURE_SET`)  
@@ -487,11 +564,6 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Solo Public Session***  
   Duration in seconds to suspend the GTA5 process to trigger a solo public session (6-60).  
   Default: `6`
-
-* **Solo Session Hotkey** (JSON: `SOLO_SESSION_HOTKEY`)  
-  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Solo Public Session***  
-  Global keyboard shortcut to trigger a Solo Public Session at any time (including while in-game). Leave empty to disable.  
-  Default: `None`
 
 * **Session Host Detection** (JSON: `GUI_SESSION_HOST_DETECTION`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Session Host***  
