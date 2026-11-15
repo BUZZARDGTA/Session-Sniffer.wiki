@@ -551,6 +551,11 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Automatically select flagged high-rate players in the connected-players table.  
   Default: `True`
 
+* **Player High Rate Monitor Sound on Spike** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
+  Play a ding sound in open Player Rate Graph windows when packet rate (PPS) or bandwidth (KB/s) crosses its threshold line. Can also be toggled directly via the **Sound on Spike** checkbox inside any Player Rate Graph window.  
+  Default: `True`
+
 * **Player High Rate Monitor PPS Threshold** (JSON: `HIGH_RATE_MONITOR_PPS_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
   Minimum Packets Per Second required to flag a player as high-rate traffic (20-50).  
