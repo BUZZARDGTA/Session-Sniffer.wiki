@@ -682,8 +682,8 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Player High Rate Monitor Mode** (JSON: `HIGH_RATE_MONITOR_MODE`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
-  Detection method for high packet rate players (also editable live from any open **Player Rate Graph** window):  
-  * `Smart` — dynamically calculates the session average PPS across connected players and flags players exceeding it by at least 20% and 3 PPS (with a minimum floor of 20 PPS).  
+  Detection method for high packet rate players (each open **Player Rate Graph** window can also temporarily override its own thresholds without modifying global settings):  
+  * `Smart` — dynamically calculates outlier-resistant session median + interquartile dispersion for PPS and BPS across non-idle connected players (excluding `0 PPS` disconnecting/idle entries) and flags players exceeding both dynamic thresholds (`41 PPS` and `6 KB/s` minimum floors).  
   * `Manual` — uses fixed PPS and BPS thresholds.  
   Allowed values: `Smart, Manual`.  
   Default: `Smart`
@@ -705,17 +705,17 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Player High Rate Monitor PPS Threshold** (JSON: `HIGH_RATE_MONITOR_PPS_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
-  Minimum Packets Per Second required to flag a player as high-rate traffic (20-50; also adjustable live in any open **Player Rate Graph** window or by dragging the dashed PPS threshold line directly on the graph, which automatically switches to `Manual` mode).  
+  Minimum Packets Per Second required to flag a player as high-rate traffic (20-50; can also be overridden locally in any open **Player Rate Graph** window or by dragging its dashed PPS threshold line, which switches that graph to `Manual` mode without modifying global settings).  
   Default: `30`
 
 * **Player High Rate Monitor BPS Threshold** (JSON: `HIGH_RATE_MONITOR_BPS_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
-  Minimum bandwidth in kilobytes per second (KB/s) required to flag a player as high-rate traffic (3-500; also adjustable live in any open **Player Rate Graph** window or by dragging the dashed KB/s threshold line directly on the graph).  
+  Minimum bandwidth in kilobytes per second (KB/s) required to flag a player as high-rate traffic (3-500; can also be overridden locally in any open **Player Rate Graph** window or by dragging its dashed KB/s threshold line, which switches that graph to `Manual` mode without modifying global settings).  
   Default: `5`
 
 * **Player High Rate Monitor Duration** (JSON: `HIGH_RATE_MONITOR_DURATION_THRESHOLD`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
-  Number of consecutive seconds player traffic must exceed the active rate threshold in Smart mode or both thresholds in Manual mode (1-10).  
+  Number of consecutive seconds player traffic must exceed both active PPS and BPS thresholds in Smart or Manual mode (1-10).  
   Default: `3`
 
 * **Spike Sound Scope** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND_SCOPE`)  
