@@ -745,9 +745,14 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Spike Sound Preset** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND_PRESET`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
-  Built-in audio tone played when a traffic spike is triggered (**Preview** button available in **Settings**, **Player High Rate Monitor**, and **Player Rate Graph** windows).  
+  Built-in audio tone played when a traffic spike is triggered (**Preview** button available in **Settings**).  
   Allowed values: `Ding, Radar Ping, Double Beep, Geiger Click, Siren Pulse`.  
   Default: `Ding`
+
+* **Spike Sound Volume** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND_VOLUME`)  
+  *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
+  Playback volume percentage for traffic spike alert sounds (0-100%; `0%` mutes audio playback; **Spike Alerts** subsection; also adjustable live via the volume slider inside the **Player High Rate Monitor** panel and any open **Player Rate Graph** window).  
+  Default: `100`
 
 * **Spike Trigger Condition** (JSON: `HIGH_RATE_MONITOR_SPIKE_TRIGGER_METRIC`)  
   *Path: **Settings ➔ Preferences ➔ GTA V ➔ Player High Rate Monitor***  
