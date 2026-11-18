@@ -34,6 +34,14 @@ Prefer to build a standalone executable manually?
 
 ---
 
+# 🎮 Supported Games and Softwares
+
+Check tested compatibility and per-title P2P behavior:  
+- **[Supported Games and Softwares](Supported-Games-and-Softwares)**  
+  Browse officially tested P2P video games and applications across PC, PlayStation, Xbox, and mobile.
+
+---
+
 # ⚙️ Configuration Guide
 
 Customize the script to suit your needs:  
