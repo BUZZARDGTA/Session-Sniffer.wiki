@@ -78,7 +78,7 @@ For detailed explanations of each setting, **click to expand below:**
 
 * **Backup Retention Limit** (JSON: `USERIP_BACKUP_RETENTION_LIMIT`)  
   *Path: **Settings ➔ Open Settings ➔ General ➔ UserIP Databases***  
-  Maximum number of UserIP database backup archives to retain in Roaming AppData. Set to 0 to keep all backups.  
+  Maximum number of UserIP database backup archives to retain in Roaming AppData. Set to 0 to keep all backups (0-100).  
   Default: `10`
 
 * **Synchronize Known Alt Accounts** (JSON: `USERIP_SYNC_KNOWN_ALTS`)  
@@ -281,7 +281,7 @@ For detailed explanations of each setting, **click to expand below:**
   *Path: **Settings ➔ Open Settings ➔ Capture ➔ General***  
   When running locally on this PC, restrict the packet sniffer to only capture network traffic belonging directly to the specified Process ID (PID) by matching its active local UDP socket ports. Use the **Specific Process** option to pick a running process, or the browse button to open the advanced process selector. All background noise and other applications on your computer will be completely ignored.  
   - When set to `Disabled` (0) and not tracking by process name, the sniffer captures all local UDP traffic without process filtering.  
-  - When set to a specific PID (> 0), only traffic for that PID is captured.  
+  - When set to a specific PID (> 0), only traffic for that PID is captured (0-4194304).  
   *Note:* Only applies to local PC captures. When scanning an external device (such as a console via ARP spoofing or a secondary adapter), external process socket inspection is not possible, so this restriction is automatically bypassed.  
   Default: `0`
 
@@ -414,32 +414,32 @@ Enable this to hide those IPs; disable to see them in the session table.
 
 * **Ping Count** (JSON: `PING_COUNT`)  
   *Path: **Settings ➔ Open Settings ➔ Session ➔ Player Pinging***  
-  Number of ping requests to send when probing a player or target. Set to 0 for continuous pinging until manually stopped.  
+  Number of ping requests to send when probing a player or target. Set to 0 for continuous pinging until manually stopped (0-10000).  
   Default: `4`
 
 * **Ping Interval** (JSON: `PING_INTERVAL_MS`)  
   *Path: **Settings ➔ Open Settings ➔ Session ➔ Player Pinging***  
-  Delay in milliseconds between consecutive ping requests.  
+  Delay in milliseconds between consecutive ping requests (50-10000).  
   Default: `250`
 
 * **Ping Timeout** (JSON: `PING_TIMEOUT_MS`)  
   *Path: **Settings ➔ Open Settings ➔ Session ➔ Player Pinging***  
-  Maximum time in milliseconds to wait for a probe response before considering the request lost or timed out.  
+  Maximum time in milliseconds to wait for a probe response before considering the request lost or timed out (100-10000).  
   Default: `1000`
 
 * **Ping Payload Size** (JSON: `PING_PAYLOAD_BYTES`)  
   *Path: **Settings ➔ Open Settings ➔ Session ➔ Player Pinging***  
-  Size of the ping payload in bytes sent with ICMP and UDP probes.  
+  Size of the ping payload in bytes sent with ICMP and UDP probes (0-65500).  
   Default: `32`
 
 * **Connected Rows Per Page** (JSON: `GUI_CONNECTED_TABLE_ROWS_PER_PAGE`)  
   *Path: **Settings ➔ Open Settings ➔ Session ➔ Table Pagination***  
-  Maximum rows per page in the connected-players table. 0 = show all.  
+  Maximum rows per page in the connected-players table. 0 = show all (0-5000).  
   Default: `0`
 
 * **Disconnected Rows Per Page** (JSON: `GUI_DISCONNECTED_TABLE_ROWS_PER_PAGE`)  
   *Path: **Settings ➔ Open Settings ➔ Session ➔ Table Pagination***  
-  Maximum rows per page in the disconnected-players table. 0 = show all.  
+  Maximum rows per page in the disconnected-players table. 0 = show all (0-5000).  
   Default: `0`
 
 * **Disconnected Players Enabled** (JSON: `GUI_DISCONNECTED_PLAYERS_ENABLED`)  
@@ -449,7 +449,7 @@ Enable this to hide those IPs; disable to see them in the session table.
 
 * **Disconnected Timer** (JSON: `GUI_DISCONNECTED_PLAYERS_TIMER`)  
   *Path: **Settings ➔ Open Settings ➔ Session ➔ Disconnected Players***  
-  Seconds of inactivity before a player is marked disconnected.  
+  Seconds of inactivity before a player is marked disconnected (minimum 3).  
   Default: `10`
 
 * **Disconnected Limit** (JSON: `GUI_DISCONNECTED_PLAYERS_LIMIT`)  
@@ -551,7 +551,7 @@ Enable this to hide those IPs; disable to see them in the session table.
 
 * **Refresh Interval** (JSON: `DISCORD_WEBHOOK_REFRESH_INTERVAL`)  
   *Path: **Settings ➔ Open Settings ➔ Discord ➔ Webhook***  
-  Seconds between webhook updates. Lower values risk Discord rate limits (minimum 5).  
+  Seconds between webhook updates. Lower values risk Discord rate limits (5-300).  
   Default: `15`
 
 * **Include Connected Table** (JSON: `DISCORD_WEBHOOK_INCLUDE_CONNECTED`)  
@@ -566,17 +566,17 @@ Enable this to hide those IPs; disable to see them in the session table.
 
 * **Max Rows Per Table** (JSON: `DISCORD_WEBHOOK_MAX_ROWS_PER_TABLE`)  
   *Path: **Settings ➔ Open Settings ➔ Discord ➔ Webhook***  
-  Maximum rows shown per table (extra rows are summarized as "… and N more").  
+  Maximum rows shown per table (extra rows are summarized as "… and N more") (1-100).  
   Default: `25`
 
 * **Max Connected Players** (JSON: `DISCORD_WEBHOOK_MAX_CONNECTED_PLAYERS`)  
   *Path: **Settings ➔ Open Settings ➔ Discord ➔ Webhook***  
-  Maximum number of connected players sent to the webhook. Set to 0 to include all players.  
+  Maximum number of connected players sent to the webhook. Set to 0 to include all players (0-100).  
   Default: `0`
 
 * **Max Disconnected Players** (JSON: `DISCORD_WEBHOOK_MAX_DISCONNECTED_PLAYERS`)  
   *Path: **Settings ➔ Open Settings ➔ Discord ➔ Webhook***  
-  Maximum number of disconnected players sent to the webhook. Set to 0 to include all players.  
+  Maximum number of disconnected players sent to the webhook. Set to 0 to include all players (0-100).  
   Default: `0`
 
 * **Output Format** (JSON: `DISCORD_WEBHOOK_FORMAT`)  
