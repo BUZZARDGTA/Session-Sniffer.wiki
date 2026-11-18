@@ -42,10 +42,10 @@ venv\Scripts\pyinstaller "Session_Sniffer.spec"
 
 **5. Retrieve the output**
 
-The compiled executable will be located at:
+The compiled executable will be located at (`.github\workflows\dist\Session_Sniffer.exe` from the repository root):
 
 ```
-.github\workflows\dist\Session_Sniffer.exe
+dist\Session_Sniffer.exe
 ```
 
 ---
@@ -86,22 +86,22 @@ venv/bin/pyinstaller "Session_Sniffer.spec"
 
 **6. Retrieve the output and grant permissions**
 
-The compiled executable will be located at:
+The compiled executable will be located at (`.github/workflows/dist/Session_Sniffer` from the repository root):
 
 ```
-.github/workflows/dist/Session_Sniffer
+dist/Session_Sniffer
 ```
 
 Grant capture permissions to the standalone binary:
 
 ```bash
-sudo setcap cap_net_raw,cap_net_admin,cap_sys_ptrace=eip .github/workflows/dist/Session_Sniffer
+sudo setcap cap_net_raw,cap_net_admin,cap_sys_ptrace=eip dist/Session_Sniffer
 ```
 
 Launch the compiled application:
 
 ```bash
-./.github/workflows/dist/Session_Sniffer
+./dist/Session_Sniffer
 ```
 
 ---
@@ -141,23 +141,23 @@ venv/bin/pyinstaller "Session_Sniffer.spec"
 
 **6. Retrieve the output and grant permissions**
 
-The compiled executable will be located at:
+The compiled executable will be located at (`.github/workflows/dist/Session_Sniffer_macOS` from the repository root):
 
 ```
-.github/workflows/dist/Session_Sniffer_macOS
+dist/Session_Sniffer_macOS
 ```
 
 Make the binary executable and grant capture permissions:
 
 ```bash
-chmod +x .github/workflows/dist/Session_Sniffer_macOS
+chmod +x dist/Session_Sniffer_macOS
 sudo chmod 666 /dev/bpf*
 ```
 
 Launch the compiled application:
 
 ```bash
-./.github/workflows/dist/Session_Sniffer_macOS
+./dist/Session_Sniffer_macOS
 ```
 
 ---
