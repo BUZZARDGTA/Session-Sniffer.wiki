@@ -56,7 +56,7 @@ dist\Session_Sniffer.exe
 
 ```bash
 sudo apt update
-sudo apt install libpcap-dev python3-venv
+sudo apt install libpcap0.8 python3-venv
 ```
 
 **2. Navigate to the workflows directory**

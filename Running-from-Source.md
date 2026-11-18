@@ -7,9 +7,9 @@ Use this method if you want to run the application directly from Python source c
 - **Python**: Python 3.14 (see `pyproject.toml`)
 - **Packet Capture Driver / Library**:
   - **Windows**: Install **[Npcap](https://npcap.com/)**
-  - **Linux**: Install **`libpcap`** and **`python3-venv`**:
+  - **Linux** *(Ubuntu 22.04+ / Debian 12+ x64)*: Install **`libpcap`** and **`python3-venv`**:
     ```bash
-    sudo apt update && sudo apt install libpcap-dev python3-venv
+    sudo apt update && sudo apt install libpcap0.8 python3-venv
     ```
   - **macOS**: Built-in **`libpcap`** (pre-installed at `/usr/lib/libpcap.A.dylib`)
 

@@ -1,6 +1,6 @@
 # ⬇️ Download & Install
 
-Session Sniffer runs on **Windows**, **Linux** (Ubuntu 22.04+ / Debian-based x64), and **macOS** (14+ / Apple Silicon ARM64).
+Session Sniffer runs on **Windows**, **Linux** (Ubuntu 24.04+ / Debian 13+ x64 for the standalone binary, or Ubuntu 22.04+ / Debian 12+ when running from source), and **macOS** (14+ / Apple Silicon ARM64).
 
 > [!TIP]
 > Looking to run from source? See the **[Running from Source](Running-from-Source)** page, or compile manually on the **[Building from Source](Building-from-Source)** page.
@@ -25,7 +25,7 @@ The simplest way to get Session Sniffer running on Linux is to grab the latest p
 [**Download Session_Sniffer**](https://github.com/BUZZARDGTA/Session-Sniffer/releases/latest/download/Session_Sniffer)
 
 > [!IMPORTANT]
-> **Requirements**: Ubuntu 22.04+ / Debian-based (x64) and **`libpcap`** (`sudo apt install libpcap-dev`).
+> **Requirements**: Ubuntu 24.04+ / Debian 13+ (x64) and **`libpcap`** (`sudo apt install libpcap0.8`). *(On Ubuntu 22.04+ / Debian 12+, see **[Running from Source](Running-from-Source)**).*
 
 ### Step-by-Step Setup
 
