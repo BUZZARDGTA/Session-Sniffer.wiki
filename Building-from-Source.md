@@ -24,20 +24,20 @@ cd .github\workflows
 **2. Create a virtual environment**
 
 ```cmd
-python -m venv --upgrade-deps venv
+python -m venv --upgrade-deps .venv
 ```
 
 **3. Install the project dependencies and PyInstaller**
 
 ```cmd
-venv\Scripts\pip install "..\.."
-venv\Scripts\pip install pyinstaller
+.venv\Scripts\pip install "..\.."
+.venv\Scripts\pip install pyinstaller==6.22.3
 ```
 
 **4. Build with PyInstaller**
 
 ```cmd
-venv\Scripts\pyinstaller "Session_Sniffer.spec"
+.venv\Scripts\pyinstaller "Session_Sniffer.spec"
 ```
 
 **5. Retrieve the output**
@@ -68,20 +68,20 @@ cd .github/workflows
 **3. Create a virtual environment**
 
 ```bash
-python3 -m venv --upgrade-deps venv
+python3 -m venv --upgrade-deps .venv
 ```
 
 **4. Install project dependencies and PyInstaller**
 
 ```bash
-venv/bin/pip install "../.."
-venv/bin/pip install pyinstaller
+.venv/bin/pip install "../.."
+.venv/bin/pip install pyinstaller==6.22.3
 ```
 
 **5. Build with PyInstaller**
 
 ```bash
-venv/bin/pyinstaller "Session_Sniffer.spec"
+.venv/bin/pyinstaller "Session_Sniffer.spec"
 ```
 
 **6. Retrieve the output and grant permissions**
@@ -123,20 +123,20 @@ cd .github/workflows
 **3. Create a virtual environment**
 
 ```bash
-python3 -m venv --upgrade-deps venv
+python3 -m venv --upgrade-deps .venv
 ```
 
 **4. Install project dependencies and PyInstaller**
 
 ```bash
-venv/bin/pip install "../.."
-venv/bin/pip install pyinstaller
+.venv/bin/pip install "../.."
+.venv/bin/pip install pyinstaller==6.22.3
 ```
 
 **5. Build with PyInstaller**
 
 ```bash
-venv/bin/pyinstaller "Session_Sniffer.spec"
+.venv/bin/pyinstaller "Session_Sniffer.spec"
 ```
 
 **6. Retrieve the output and grant permissions**
