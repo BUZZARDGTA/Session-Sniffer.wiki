@@ -4,7 +4,7 @@
 
 **Welcome to the complete documentation for Session Sniffer.**
 
-This wiki helps you get started, configure the script, troubleshoot any issues along the way, and provide tips and tricks to enhance your experience.
+This wiki helps you get started, configure Session Sniffer, troubleshoot any issues along the way, and provide tips and tricks to enhance your experience.
 
 </div>
 
@@ -44,7 +44,7 @@ Check tested compatibility and per-title P2P behavior:
 
 # ⚙️ Configuration Guide
 
-Customize the script to suit your needs:  
+Customize Session Sniffer to suit your needs:  
 - **[Configuration Guide](Configuration-Guide)**  
   Learn about available settings, configuration files, and how to enable advanced features.
 
