@@ -7,9 +7,9 @@
 You can configure all preferences directly within the application by opening the **Settings** dialog (**Settings -> Preferences** or the settings toolbar button). Settings changed within the app take effect immediately (options that require a capture restart will automatically restart the capture engine).
 
 The settings file is stored at:  
-- **Windows**: `%AppData%\Session-Sniffer\settings.json`  
-- **Linux**: `~/.config/Session-Sniffer/settings.json`  
-- **macOS**: `~/Library/Application Support/Session-Sniffer/settings.json`
+- **Windows**: `%AppData%\Session Sniffer\settings.json`  
+- **Linux**: `~/.config/Session Sniffer/settings.json`  
+- **macOS**: `~/Library/Application Support/Session Sniffer/settings.json`
 
 For detailed explanations of each setting, **click to expand below:**
 
@@ -375,9 +375,9 @@ Enable this to hide those IPs; disable to see them in the session table.
 * **Sessions Logging** (JSON: `GUI_SESSIONS_LOGGING`)  
   *Path: **Settings ➔ Preferences ➔ Session ➔ Sessions Logging***  
   Log session data to the session logging directory:  
-  - **Windows**: `%LocalAppData%\Session-Sniffer\Logging\Sessions\`  
-  - **Linux**: `~/.local/share/Session-Sniffer/Logging/Sessions/`  
-  - **macOS**: `~/Library/Application Support/Session-Sniffer/Logging/Sessions/`  
+  - **Windows**: `%LocalAppData%\Session Sniffer\Logging\Sessions\`  
+  - **Linux**: `~/.local/share/Session Sniffer/Logging/Sessions/`  
+  - **macOS**: `~/Library/Application Support/Session Sniffer/Logging/Sessions/`  
   Default: `True`
 
 * **Delete Empty Files** (JSON: `GUI_SESSIONS_LOGGING_DELETE_EMPTY_FILES`)  
@@ -838,7 +838,7 @@ Use this method if your console or mobile device connects to the internet direct
 #### Step 1: Share your PC's internet connection
 You can do this using either an Ethernet cable or Wi-Fi (choose one):
 - **Ethernet Cable**: Connect an Ethernet cable between your PC and your console. (See this [video tutorial demonstrating the setup](https://www.youtube.com/watch?v=HjILE_bnl0E)).
-- **Wi-Fi Hotspot**: Enable the **Mobile hotspot** / Wi-Fi sharing feature in your operating system settings (Windows Settings, Linux Network Settings, or macOS System Settings ➔ General ➔ Sharing ➔ Internet Sharing) to share your PC's internet connection wirelessly.
+- **Wi-Fi Hotspot**: Enable the **Mobile hotspot** / Wi-Fi sharing feature (directly via **Capture ➔ Hotspot & Sharing** on Windows, or in your operating system settings: Windows Settings, Linux Network Settings, or macOS System Settings ➔ General ➔ Sharing ➔ Internet Sharing) to share your PC's internet connection wirelessly.
 
 #### Step 2: Connect the console to the shared network
 Disconnect your console from any current internet connection, then connect it to the network you just created—either the PC's Wi-Fi hotspot or via the Ethernet cable connected to your PC.
@@ -882,9 +882,9 @@ Upon startup, it automatically checks for updates and downloads the latest versi
 If this repository becomes unavailable, you must manually download the following databases: `GeoLite2-ASN.mmdb`, `GeoLite2-City.mmdb`, and `GeoLite2-Country.mmdb`.  
 To do this, sign up for a free GeoLite2 account on the official [MaxMind](https://www.maxmind.com/) website.  
 Once downloaded, place the files into the GeoLite2 Databases directory:  
-- **Windows**: `%LocalAppData%\Session-Sniffer\GeoLite2 Databases\`  
-- **Linux**: `~/.local/share/Session-Sniffer/GeoLite2 Databases/`  
-- **macOS**: `~/Library/Application Support/Session-Sniffer/GeoLite2 Databases/`
+- **Windows**: `%LocalAppData%\Session Sniffer\GeoLite2 Databases\`  
+- **Linux**: `~/.local/share/Session Sniffer/GeoLite2 Databases/`  
+- **macOS**: `~/Library/Application Support/Session Sniffer/GeoLite2 Databases/`
 
 > [!NOTE]
 > MaxMind's strict [license](https://www.maxmind.com/en/site-license-overview) prevents public distribution of these databases, so they must be obtained directly from their website.
@@ -915,7 +915,7 @@ To configure and enable Looky System:
 
 ### 1. Enable the GTA V Feature Set
 Looky System is tailored for GTA Online and is only active when the GTA V Feature Set is enabled.
-* Go to **Settings ➔ Capture**.
+* Go to **Settings ➔ Preferences ➔ Capture**.
 * Under the **General** group, change **Feature Set** to `GTA V`.
 
 ### 2. Enter your API Key
@@ -948,7 +948,7 @@ By default, these `.json` database files are generated the first time the applic
 * `Searchlist.json`: Highlights users in blue and tracks whose IPs you are searching for.
 
 
-You can create, import, export, and delete UserIP database files, as well as customize their settings and manage entries (including inline-editable **Notes**), directly within the application using the **UserIP Manager** (accessed via **Settings -> UserIP Manager** or by right-clicking any player in the table). These database files are stored inside the `UserIP Databases` directory in Roaming AppData. Automated and manual backups of all UserIP databases are stored inside the `UserIP Databases Backups` directory as ZIP archives.
+You can create, import, export, and delete UserIP database files, as well as customize their settings and manage entries (including inline-editable **Notes**), directly within the application using the **UserIP Manager** (accessed via **Tools ➔ UserIP Manager** or by right-clicking any player in the table). These database files are stored inside the `UserIP Databases` directory in Roaming AppData. Automated and manual backups of all UserIP databases are stored inside the `UserIP Databases Backups` directory as ZIP archives.
 
 ## UserIP Settings
 
