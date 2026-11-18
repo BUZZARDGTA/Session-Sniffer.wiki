@@ -23,12 +23,12 @@ Efforts have been made to minimize this occurrence by optimizing the internal ca
 If you have other Peer-To-Peer (P2P) applications running, such as a BitTorrent client, they may contribute to this issue.  
 To mitigate this, it is recommended to close all other P2P applications while using the script.
 
-Additionally, you can enhance the filtering process by enabling third-party server filters in your preferences dialog (**Settings -> Preferences -> Capture -> Third-Party Providers**).  
-You can also adjust the **Feature Set** in your preferences (**Settings -> Preferences -> Capture -> General**) to correspond to the program or game you are scanning.  
+Additionally, you can enhance the filtering process by enabling third-party server filters under **Third-Party Providers** in your preferences dialog (**Settings ➔ Preferences ➔ Capture ➔ IP Filters**).  
+You can also adjust the **Feature Set** in your preferences (**Settings ➔ Preferences ➔ Capture ➔ General**) to correspond to the program or game you are scanning.  
 These configurations help minimize the display of unrelated IPs.  
 Read [📖 Settings Details](https://github.com/BUZZARDGTA/Session-Sniffer/wiki/Configuration-Guide#editing-settings) for more information about these settings.
 
-Furthermore, if none of these solutions worked, you can manually block IPs by adding a custom BPF filter under the **Custom Capture Filter** option in your preferences (**Settings -> Preferences -> Capture -> Advanced**).
+Furthermore, if none of these solutions worked, you can manually block IPs by adding a custom BPF filter under the **Custom Capture Filter** option in your preferences (**Settings ➔ Preferences ➔ Capture ➔ IP Filters**).
 For example:
 
 ```
