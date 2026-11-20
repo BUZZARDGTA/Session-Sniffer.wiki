@@ -7,7 +7,7 @@ Use this method to produce a standalone executable (`Session_Sniffer.exe` on Win
 
 ## Prerequisites
 
-See the [Requirements](https://github.com/BUZZARDGTA/Session-Sniffer#%EF%B8%8F-requirements) section in the README.
+See the [Download](https://github.com/BUZZARDGTA/Session-Sniffer#-download) section in the README and the **[Running from Source](Running-from-Source#1-prerequisites)** prerequisites.
 
 ---
 
