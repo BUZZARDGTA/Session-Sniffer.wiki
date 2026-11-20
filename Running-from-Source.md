@@ -39,7 +39,7 @@ uv sync --extra dev
 > [!NOTE]
 > - **Linux**: Grant raw capture capabilities to Python in `.venv`:
 >   ```bash
->   sudo setcap cap_net_raw,cap_net_admin=eip $(readlink -f .venv/bin/python)
+>   sudo setcap cap_net_raw,cap_net_admin,cap_sys_ptrace=eip $(readlink -f .venv/bin/python)
 >   ```
 > - **macOS**: Grant read and write permissions to BPF packet capture devices:
 >   ```bash
@@ -72,7 +72,7 @@ python -m venv --upgrade-deps .venv
 ```bash
 python3 -m venv --upgrade-deps .venv
 .venv/bin/pip install -e .
-sudo setcap cap_net_raw,cap_net_admin=eip $(readlink -f .venv/bin/python)
+sudo setcap cap_net_raw,cap_net_admin,cap_sys_ptrace=eip $(readlink -f .venv/bin/python)
 .venv/bin/python -m session_sniffer
 ```
 
