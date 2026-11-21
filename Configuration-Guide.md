@@ -600,27 +600,27 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Enable Web Server** (JSON: `WEBSERVER_ENABLED`)  
   *Path: **Settings ➔ Open Settings ➔ Web Server ➔ Connection***  
-  Enable local web server for browser access to live session data.  
+  Turn on the built-in web server to view live session data in a browser on this PC, your phone, or other devices.  
   Default: `False`
 
-* **Host** (JSON: `WEBSERVER_HOST`)  
+* **Network Access** (JSON: `WEBSERVER_HOST`)  
   *Path: **Settings ➔ Open Settings ➔ Web Server ➔ Connection***  
-  IP address to bind the web server to (0.0.0.0 = all interfaces).  
+  Choose whether only this PC can open the web panel (`127.0.0.1` — **This PC Only (Private)**), any device on your local network (`0.0.0.0` — **Local Network (Phone & Other Devices)**), or a specific IPv4 address assigned to this PC (**Specific IP Address (Advanced)**).  
   Default: `0.0.0.0`
 
 * **Port** (JSON: `WEBSERVER_PORT`)  
   *Path: **Settings ➔ Open Settings ➔ Web Server ➔ Connection***  
-  Port number for the web server (1-65535).  
+  Network port used by the web server (1-65535). Port 80 lets you omit the port from the URL; use 8080 or 8081 if port 80 is already in use.  
   Default: `80`
 
 * **Username** (JSON: `WEBSERVER_USERNAME`)  
   *Path: **Settings ➔ Open Settings ➔ Web Server ➔ Authentication***  
-  Optional HTTP Basic Auth username. Leave empty to disable authentication.  
+  Optional login username required to open the web panel. Leave empty to allow access without a password.  
   Default: `None`
 
 * **Password** (JSON: `WEBSERVER_PASSWORD`)  
   *Path: **Settings ➔ Open Settings ➔ Web Server ➔ Authentication***  
-  Optional HTTP Basic Auth password. Authentication is enabled only when both username and password are set.  
+  Optional login password required to open the web panel. Authentication is enabled only when both username and password are set.  
   Default: `None`
 
 ### GTA V Settings
