@@ -36,7 +36,7 @@ For detailed explanations of each setting, **click to expand below:**
 
 * **Remember Window & Tables Layout** (JSON: `GUI_REMEMBER_WINDOW_LAYOUT`)  
   *Path: **Settings ➔ Open Settings ➔ General ➔ Application Window***  
-  Save and restore the main window tables layout (connected/disconnected splitter and column widths) and the UserIP Manager window geometry and splitter across application launches.  
+  Save and restore the main window tables layout (connected/disconnected splitter, column widths, and column order), the UserIP Manager window geometry, splitter, and table columns, and the Logs Manager CSV table columns across application launches.  
   Default: `False`
 
 * **Auto Connect** (JSON: `GUI_INTERFACE_SELECTION_AUTO_CONNECT`)  
