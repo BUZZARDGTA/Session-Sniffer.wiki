@@ -6,7 +6,7 @@
 
 This wiki helps you get started, configure Session Sniffer, troubleshoot any issues along the way, and provide tips and tricks to enhance your experience.
 
-🌐 **[Official Website](https://sessionsniffer.com)** • **[Live Theme Studio](https://sessionsniffer.com/themes)** • **[Supported Games](https://sessionsniffer.com/games)** • **[Project History](https://sessionsniffer.com/history)**
+🌐 **[Official Website](https://sessionsniffer.com)** • **[Supported Games](https://sessionsniffer.com/#games)** • **[Interactive UI Demo](https://sessionsniffer.com/demo)** • **[Project History](https://sessionsniffer.com/history)**
 
 </div>
 
@@ -39,7 +39,7 @@ Prefer to build a standalone executable manually?
 # 🎮 Supported Games and Softwares
 
 Check tested compatibility and per-title P2P behavior:  
-- **[Supported Games and Softwares](Supported-Games-and-Softwares)**  
+- **[Supported Games and Softwares](https://sessionsniffer.com/#games)**  
   Browse officially tested P2P video games and applications across PC, PlayStation, Xbox, and mobile.
 
 ---
