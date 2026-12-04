@@ -36,7 +36,7 @@ For detailed explanations of each setting, **click to expand below:**
 
 * **Remember Window & Tables Layout** (JSON: `GUI_REMEMBER_WINDOW_LAYOUT`)  
   *Path: **Settings ➔ Open Settings ➔ General ➔ Application Window***  
-  Save and restore window positions, sizes, maximized states, splitters, active tabs, **Always on Top** toggles, collapsible panels, and table layouts (column widths, visual column order, hidden columns, and sorting) across windows and application launches — including the main window (geometry, connected/disconnected vertical splitter, collapsed/expanded table sections, table merge/split state, and connected/disconnected column widths and order; main-table sorting and pagination remain controlled by **Settings**), **UserIP Databases Manager** (geometry, splitter, **Database Settings** drawer state, account grouping, and table columns/sorting), **Logs Manager** (geometry, active tab, **Sessions Logging** splitter, and CSV table widths, order, hidden columns, and sorting), **Interface Selection**, **Most Seen Players**, **Player Resolver**, **Port Scanner**, **Ping Diagnostics**, **Settings** (geometry and active tab), **Detections Manager** (geometry and active tab), **Theme Manager**, **Target Process**, **UserIP Conflict Resolver**, **Session Host Diagnostics**, Looky **UserIP Refresh Review** (geometry and review tree columns/sorting), statistics & **Player Joins** windows (cascading multi-instance joins windows), per-player **Rate Graph** windows (window size, **Always on Top**, and **Max History** without stacking positions), and single-instance live graphs (**Capture Statistics** including **All time** latency, **Session Rate**, **PPS**, **BPS**, and **Packets Latency**, including **Max History**). Saved layouts are stored locally in `gui_state.json`, automatically clamp and recenter on-screen if a previously used monitor is disconnected, and can be cleared at any time with the **Reset Saved Layout…** button next to this setting.  
+  Save and restore window positions, sizes, maximized states, splitters, active tabs, **Always on Top** toggles, collapsible panels, and table layouts (column widths, visual column order, hidden columns, and sorting) across windows and application launches — including the main window (geometry, connected/disconnected vertical splitter, collapsed/expanded table sections, table merge/split state, and connected/disconnected column widths and order; main-table sorting and pagination remain controlled by **Settings**), **UserIP Databases Manager** (geometry, splitter, **Database Settings** drawer state, account grouping, and table columns/sorting), **Logs Manager** (geometry, active tab, **Sessions Logging** splitter, and CSV table widths, order, hidden columns, and sorting), **Interface Selection**, **Most Seen Players**, **Player Resolver**, **Port Scanner**, **Ping Diagnostics**, **Settings** (geometry and active tab), **Detections Manager** (geometry and active tab), **Theme Manager**, **Target Process**, **UserIP Conflict Resolver**, **Session Host Diagnostics**, Looky **UserIP Refresh Review** (geometry and review tree columns/sorting), statistics & **Player Joins** windows (cascading multi-instance joins windows), per-player **Rate Graph** windows (window size and **Always on Top** without stacking positions), and single-instance live graphs (**Capture Statistics** including **All time** latency, **Session Rate**, **PPS**, **BPS**, and **Packets Latency**). Saved layouts are stored locally in `gui_state.json`, automatically clamp and recenter on-screen if a previously used monitor is disconnected, and can be cleared at any time with the **Reset Saved Layout…** button next to this setting.  
   Default: `False`
 
 * **Auto Connect** (JSON: `GUI_INTERFACE_SELECTION_AUTO_CONNECT`)  
@@ -719,14 +719,10 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
   Number of consecutive seconds player traffic must exceed both active PPS and BPS thresholds in Smart or Manual mode (1-10).  
   Default: `3`
 
-* **Spike Sound Scope** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND_SCOPE`)  
+* **Spike Sound Alerts** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND_ENABLED`)  
   *Path: **Settings ➔ Open Settings ➔ GTA V ➔ Player High Rate Monitor***  
-  Controls where traffic spike alert sounds are active (**Spike Alerts** subsection; also accessible live inside the **Player High Rate Monitor** panel and any open **Player Rate Graph** window):  
-  * `Disabled` — mutes all traffic spike sounds.  
-  * `Open Graphs` — plays spike sounds only for players with an open **Player Rate Graph** window.  
-  * `Global` — plays spike sounds for any monitored connected player in the session, even without an open **Player Rate Graph** window.  
-  Allowed values: `Disabled, Open Graphs, Global`.  
-  Default: `Open Graphs`
+  Play spike alert sounds for players with an open **Player Rate Graph** window when their traffic exceeds the threshold (**Spike Alerts** subsection; also toggleable live via the **Spike Sound** checkbox inside the **Player High Rate Monitor** panel and any open **Player Rate Graph** window).  
+  Default: `True`
 
 * **Spike Sound Behavior** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND_MODE`)  
   *Path: **Settings ➔ Open Settings ➔ GTA V ➔ Player High Rate Monitor***  
@@ -741,7 +737,7 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Spike Sound Repeat Interval** (JSON: `HIGH_RATE_MONITOR_SPIKE_REPEAT_INTERVAL`)  
   *Path: **Settings ➔ Open Settings ➔ GTA V ➔ Player High Rate Monitor***  
-  Base interval in seconds between repeated spike sounds while a spike remains active (1-30; also used as the baseline cadence in `Adaptive Geiger` mode and adjustable live in any open **Player Rate Graph** window).  
+  Base interval in seconds between repeated spike sounds while a spike remains active (1-30; also used as the baseline cadence in `Adaptive Geiger` mode).  
   Default: `2`
 
 * **Spike Sound Preset** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND_PRESET`)  
@@ -752,7 +748,7 @@ Mobile: per-player markdown blocks rendered inside a Discord embed (readable on 
 
 * **Spike Sound Volume** (JSON: `HIGH_RATE_MONITOR_SPIKE_SOUND_VOLUME`)  
   *Path: **Settings ➔ Open Settings ➔ GTA V ➔ Player High Rate Monitor***  
-  Playback volume percentage for traffic spike alert sounds (0-100%; `0%` mutes audio playback; **Spike Alerts** subsection; also adjustable live via the volume slider inside the **Player High Rate Monitor** panel and any open **Player Rate Graph** window).  
+  Playback volume percentage for traffic spike alert sounds (0-100%; `0%` mutes audio playback; **Spike Alerts** subsection; also adjustable live via the clickable mute icon, mouse wheel, and volume slider inside the **Player High Rate Monitor** panel and any open **Player Rate Graph** window).  
   Default: `100`
 
 * **Spike Trigger Condition** (JSON: `HIGH_RATE_MONITOR_SPIKE_TRIGGER_METRIC`)  
