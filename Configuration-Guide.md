@@ -104,6 +104,12 @@ For detailed explanations of each setting, **click to expand below:**
   Allowed values: `Dark, Light, Midnight, Dracula, Nord, Solarized Light` (plus any custom theme names defined in `themes.json`).  
   Default: `Dark`
 
+* **Christmas Snowfall** (JSON: `GUI_CHRISTMAS_SNOWFALL`)  
+  *Path: **Settings ➔ Open Settings ➔ Themes ➔ Seasonal Effects***  
+  Display falling snow across the main window menu bar and dashboard header, tinted automatically to stay legible on both dark and light themes. `Auto (December)` activates snowfall automatically during December, `Always On` keeps snowfall active year-round, and `Disabled` turns it off completely. Changes preview live immediately (click **Save** to persist, or **Cancel** to revert to the previous setting).  
+  Allowed values: `Auto (December), Always On, Disabled`.  
+  Default: `Auto (December)`
+
 ### Shortcuts Settings
 
 * **Enable Shortcuts** (JSON: `SHORTCUTS_ENABLED`)  
